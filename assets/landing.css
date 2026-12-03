@@ -42,17 +42,12 @@ a { color:inherit; text-decoration:none; }
 
 .landing-actions { position:absolute; z-index:2; right:clamp(25px,5.1vw,90px); bottom:clamp(35px,8vh,105px);
   display:flex; flex-direction:column; align-items:flex-end; gap:0; width:max-content; }
-.landing-actions button { display:block; min-height:44px; width:max-content; padding:7px 0;
+.landing-actions button, .landing-actions .action-link { display:block; min-height:44px; width:max-content; padding:7px 0;
   border:0; border-radius:0; outline-offset:5px; background:none; box-shadow:none; appearance:none; color:var(--ivory);
   font:400 clamp(16px,1.28vw,20px)/1.45 var(--serif); letter-spacing:-.04em; text-align:right;
   transition:color .2s ease; }
-.landing-actions button:not(:disabled):hover { color:var(--gold); }
+.landing-actions button:not(:disabled):hover, .landing-actions .action-link:hover { color:var(--gold); }
 .landing-actions button:disabled { cursor:default; opacity:1; }
-.records-list { list-style:none; margin:2px 0 12px; padding:0; display:flex; flex-direction:column; align-items:flex-end; gap:3px; }
-.records-list li { padding:3px 0; color:var(--gold); font:400 clamp(14px,1.12vw,17px)/1.6 var(--sans); letter-spacing:.03em; }
-.records-list a { display:inline-block; color:inherit; padding:4px 0; transition:color .2s ease; }
-.records-list a:hover { color:var(--ivory); }
-#records-toggle[aria-expanded="true"] { color:var(--gold); }
 
 .notice { max-width:calc(100vw - 32px); border:0; padding:0; background:transparent; color:#232820; }
 .notice::backdrop { background:rgba(0,0,0,.67); backdrop-filter:blur(5px); }
@@ -75,7 +70,7 @@ a { color:inherit; text-decoration:none; }
   .title-typed { font-size:clamp(37px,9.8vw,48px); min-width:3.05em; }
   .hero-subtitle { margin-top:23px; font-size:clamp(13px,3.6vw,17px); line-height:1.9; }
   .landing-actions { right:23px; bottom:clamp(22px,5vh,55px); }
-  .landing-actions button { min-height:44px; font-size:16px; padding:7px 0; }
+  .landing-actions button, .landing-actions .action-link { min-height:44px; font-size:16px; padding:7px 0; }
 }
 @media(max-width:360px) {
   .hero-message h1 { gap:10px; }
