@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="숫자 올라가기(count up · number ticker): 숫자를 0에서 목표 값까지 빠르게 세어 올라가다가 끝에서 천천히 멈추게 보여주는 거예요. 비교 영상과 복사용 프롬프트.">
+  <meta name="robots" content="index,follow">
+  <title>숫자 올라가기 — 이렇게 쓰면 이렇게 나옵니다 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/terms/count-up/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="숫자 올라가기 — 이렇게 쓰면 이렇게 나옵니다">
+  <meta property="og:description" content="&#x27;1만 2천 명&#x27;은 그냥 띄우면 읽고 끝, 0부터 올라가면 &#x27;와&#x27; 해요.">
+  <meta property="og:url" content="https://dechive.app/library/terms/count-up/">
+  <meta property="og:image" content="https://dechive.app/library/files/terms/count-up-principle.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261212d">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261212d" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/terms/">← 구도 라이브러리</a>
+      <p class="eyebrow">E17 · 움직임 (모션그래픽 핵심)</p>
+      <h1>숫자 올라가기 <span class="en">count up · number ticker</span></h1>
+      <p class="lib-lead">&#x27;1만 2천 명&#x27;은 그냥 띄우면 읽고 끝, 0부터 올라가면 &#x27;와&#x27; 해요.</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term">
+
+      <div class="formula">
+        <p class="label">프롬프트 끝에 이것만 붙이세요</p>
+        <p class="say">"숫자는 0부터 목표 값까지 2초 동안 올라가는 카운트업(count up)으로, 끝에서 천천히 멈추게(ease-out), 쉼표 넣고 자릿수 폭 고정"</p>
+        <button type="button" class="copy-say" data-copy="숫자는 0부터 목표 값까지 2초 동안 올라가는 카운트업(count up)으로, 끝에서 천천히 멈추게(ease-out), 쉼표 넣고 자릿수 폭 고정">복사</button>
+      </div>
+
+      <p class="what"><b>숫자 올라가기</b> = 숫자를 0에서 목표 값까지 빠르게 세어 올라가다가 끝에서 천천히 멈추게 보여주는 거예요.</p>
+
+      <section class="pair">
+        <figure class="stage r45"><video src="/library/files/terms/count-up-principle.mp4" poster="/library/files/terms/count-up-principle.jpg" class="ratio-45" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>원리</h2>
+          <p class="cap">같은 &#x27;12,480&#x27;이에요. 위는 그냥 나타나고, 아래는 0부터 올라가다 멈추며 노랗게 톡.</p>
+          <ul class="points"><li><b>그냥 띄우기</b><span>숫자가 크다는 게 안 느껴져요.</span></li><li><b>숫자 올라가기</b><span>올라가는 시간만큼 &#x27;많다&#x27;가 쌓여요. 끝에서 느려져야 숫자를 읽을 수 있어요.</span></li></ul>
+          
+        </div>
+      </section>
+
+      <section class="pair">
+        <figure class="stage r916"><video src="/library/files/terms/count-up-shorts.mp4" poster="/library/files/terms/count-up-shorts.jpg" class="ratio-916" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>쇼츠에 쓰면</h2>
+          <p class="cap">&#x27;우리 가게 1년&#x27; 숫자 세 개를 그냥 띄울 때와 0.35초씩 차례로 올라갈 때.</p>
+          <ul class="points"><li><b>소수점</b><span>별점 4.9처럼 소수는 소수 한 자리까지 같이 올라가게.</span></li><li><b>폭 고정</b><span>자릿수 폭을 고정(tabular-nums)해야 숫자가 좌우로 덜덜 떨지 않아요.</span></li></ul>
+        </div>
+      </section>
+
+      <section class="use-avoid">
+        <div class="use"><h3>이럴 때 쓰세요</h3><ul><li>판매량, 손님 수, 조회수, 기간 같은 성과 숫자</li><li>가격 할인 &#x27;30,000 → 19,900&#x27;</li></ul></div>
+        <div class="avoid"><h3>이럴 땐 피하세요</h3><ul><li>실제가 아닌 숫자를 만들어 넣지 마세요. 가게 홍보라면 진짜 숫자만</li><li>숫자 여러 개를 동시에 올리면 하나도 안 읽혀요. 차례로</li></ul></div>
+      </section>
+
+      <section class="prompts">
+        <h2>직접 해 보기</h2>
+        <p class="cap">claude.ai나 Claude Code에 그대로 붙여넣으세요. 영상 파일로 받으려면 Claude Code에서 끝에 "mp4로 저장해줘"를 붙이세요. <a href="/library/motion-graphics/">자세히</a></p>
+        <details class="prompt" open><summary>원리 영상 프롬프트</summary><div class="code"><pre><code>같은 숫자 &#x27;12,480 (이번 달 손님 수)&#x27;를 위아래로 비교하는 애니메이션을 HTML로 만들어줘.
+- 위: 그냥 나타남
+- 아래: 0부터 12,480까지 2.2초 동안 올라감(ease-out, 끝에서 천천히), 쉼표 표시, 숫자 폭 고정(font-variant-numeric: tabular-nums)
+- 다 올라가면 노란색으로 바뀌며 살짝 커졌다 돌아옴
+- 진한 배경, 세로 4:5 화면, 5초마다 반복</code></pre></div></details><details class="prompt"><summary>쇼츠 장면 프롬프트</summary><div class="code"><pre><code>세로 쇼츠(9:16) &#x27;우리 가게 1년&#x27; 장면을 HTML 애니메이션으로 만들어줘.
+- 카드 세 줄: 내린 커피 38,420잔 / 단골 손님 1,260명 / 별점 4.9 / 5
+- 숫자는 0부터 0.35초 간격으로 차례로 올라감(ease-out), 별점은 소수 한 자리까지
+- 진한 남색 그라데이션 배경, 위쪽에 제목</code></pre></div></details>
+      </section>
+
+      <nav class="term-nav"><a href="/library/terms/kinetic-typography/"><small>← 이전</small>키네틱 타이포</a><a class="next" href="/library/terms/pop/"><small>다음 →</small>팝</a></nav>
+      <p class="source">영상은 모두 Claude가 만든 HTML 애니메이션을 녹화한 것이에요. 확인 2026-12-12.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
