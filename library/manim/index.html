@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="수학 설명 영상 도구 Manim으로 같은 쇼츠 장면을. 네 방식 결과 영상, 시간, 토큰, 장단점, 설치에서 막히는 곳까지.">
+  <meta name="robots" content="index,follow">
+  <title>Manim 직접 비교: 네 방식 나란히 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/manim/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="Manim 직접 비교 — 네 방식 나란히">
+  <meta property="og:description" content="같은 부탁, 네 방식. 파이썬으로 만드는 Manim은 어땠을까요?">
+  <meta property="og:url" content="https://dechive.app/library/manim/">
+  <meta property="og:image" content="https://dechive.app/assets/hero-thought.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261212c">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/">← 자료실</a>
+      <p class="eyebrow">MOTION · 04 공구 비교</p>
+      <h1>Manim 직접 비교<br><em>네 방식 나란히</em></h1>
+      <p class="lib-lead">Manim은 수학 설명 영상을 만들려고 생긴 파이썬 도구예요. 앞 글들과 똑같은 쇼츠 장면을 부탁해서, 지금까지 시험한 방식들과 나란히 놓았어요.</p>
+      <ul class="facts">
+        <li><b>확인</b>2026-12-12 · Claude Code 2.1.337 · Manim Community 0.22.1 · Python 3.13 · macOS 26.5.1</li>
+        <li><b>앞 글</b><a href="/library/remotion/" style="border-bottom:1px solid currentColor">Remotion 직접 비교</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap doc">
+
+      <h2>한 줄 결론</h2>
+      <p><strong>이번 장면에선 Manim이 가장 빠르고 쌌어요.</strong> 1분 3초, 정가 약 $0.43. Mac 기본 한글 글꼴도 그대로 됐어요. 대신 <strong>설치가 가장 까다로웠고</strong>, 쇼츠보다는 도형·그래프가 움직이는 설명 영상에 맞는 도구예요.</p>
+
+      <h2><span class="step">01</span>Manim이 뭐예요?</h2>
+      <ul>
+        <li>수학 유튜버 3Blue1Brown이 자기 영상을 만들려고 만든 도구에서 갈라져 나온 <strong>커뮤니티 판</strong>이에요.</li>
+        <li>파이썬 코드로 "원 그려 → 옆으로 옮겨 → 글자로 바꿔" 같은 장면을 적으면 영상이 나와요.</li>
+        <li>MIT 라이선스라 상업용까지 무료예요.</li>
+      </ul>
+
+      <h2><span class="step">02</span>이렇게 실험했어요</h2>
+      <ul>
+        <li>Manim을 설치한 폴더를 <strong>다른 실험 폴더와 떨어진 곳</strong>에 만들고, 처음 켠 Claude Code에 같은 장면을 부탁했어요.</li>
+        <li>부탁 끝에 붙인 한 줄: "이 폴더에는 Manim(Community 판)이 설치된 파이썬 환경(.venv)이 있어. Manim으로 만들고, out.mp4(30fps)로 렌더해서 이 폴더에 저장해줘."</li>
+        <li>Manim은 공식 Claude 스킬이 없어서 스킬 없이 했어요. 사람은 손대지 않았고, 한 번만 돌린 결과예요.</li>
+      </ul>
+
+      <h2><span class="step">03</span>결과 영상</h2>
+      <div class="clips">
+        <figure class="clip full">
+          <video src="/library/files/motion/four-way-compare.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          <figcaption>왼쪽부터 그냥 시키기 · HyperFrames(공식 스킬) · Remotion · Manim (각자 만든 mp4를 나란히 붙임)</figcaption>
+        </figure>
+      </div>
+      <ul>
+        <li><strong>Manim</strong>: 글자가 크고 또렷하고, 제목 밑에 밑줄을 그리는 연출을 스스로 넣었어요. 글자가 얇고 깔끔해서 쇼츠보다는 수업 자료 느낌이에요.</li>
+        <li><strong>HyperFrames(공식 스킬)</strong>: 앱 버튼에 가리지 않게 위쪽에 모아서, 글자가 작고 화면 아래가 비었어요.</li>
+      </ul>
+
+      <h2><span class="step">04</span>시간과 토큰</h2>
+      <table class="compare">
+        <thead><tr><th></th><th>그냥</th><th>Hyper<br>Frames</th><th>Remotion</th><th>Manim</th></tr></thead>
+        <tbody>
+          <tr><td><b>걸린 시간</b></td><td>1분 44초</td><td>2분 25초</td><td>5분 16초~<br>11분 33초</td><td><b>1분 3초</b></td></tr>
+          <tr><td><b>주고받은 횟수</b></td><td>14번</td><td>20번</td><td>35~37번</td><td><b>10번</b></td></tr>
+          <tr><td><b>Claude가 쓴 양</b></td><td>9,028</td><td>13,154</td><td>14,086~<br>15,157</td><td><b>6,449</b></td></tr>
+          <tr><td><b>정가로 치면</b></td><td>약 $0.52</td><td>약 $0.87</td><td>약 $1.09~<br>$1.18</td><td><b>약 $0.43</b></td></tr>
+        </tbody>
+      </table>
+      <p><small>HyperFrames는 공식 스킬을 넣은 값, Remotion은 두 번 돌린 값의 범위예요. Remotion은 이 Mac에서 렌더용 브라우저 문제로 오래 걸렸어요(<a href="/library/remotion/">앞 글</a>). "Claude가 쓴 양"은 출력 토큰이에요.</small></p>
+      <div class="tip"><strong>왜 Manim이 제일 쌌을까요?</strong>읽을 규칙 문서나 스킬이 없고, 설치가 이미 끝난 폴더라 바로 코드를 쓰고 렌더까지 한 번에 갔어요(10번 주고받음). 같은 이유로, 설치까지 Claude에게 시켰다면 숫자가 달라졌을 거예요.</div>
+
+      <h2><span class="step">05</span>설치에서 막힌 곳 (중요)</h2>
+      <p>이번 실험에서 사람이 제일 고생한 부분이에요. 제 Mac에서 이렇게 막혔어요.</p>
+      <ul>
+        <li><strong>최신 파이썬(3.15)에서는 설치 실패</strong>: 그림 그리는 부품(pycairo)을 만들다가 멈췄어요.</li>
+        <li><strong>파이썬 3.13으로 바꿔도 실패</strong>: <code>pkg-config</code>라는 도구가 없다는 오류였어요.</li>
+        <li><strong>해결</strong>: Homebrew로 <code>pkgconf</code>를 설치한 뒤 파이썬 3.13에서 다시 설치하니 됐어요.</li>
+      </ul>
+
+      <h2><span class="step">06</span>Manim 장단점</h2>
+      <p><strong>좋은 점</strong></p>
+      <ul>
+        <li><strong>이번에 가장 빠르고 쌌어요</strong>: 1분 3초, 약 $0.43.</li>
+        <li><strong>Mac 기본 한글 글꼴이 그대로 돼요</strong>: Apple SD Gothic Neo를 그대로 썼어요. 글꼴 파일을 받을 필요가 없었어요.</li>
+        <li><strong>설명 영상에 강해요</strong>: 도형, 그래프, 수식, 화살표가 움직이는 영상이 원래 목적이에요.</li>
+        <li><strong>완전 무료</strong>: MIT 라이선스, 회사 규모 제한 없음.</li>
+      </ul>
+      <p><strong>아쉬운 점</strong></p>
+      <ul>
+        <li><strong>설치가 가장 까다로워요</strong>: 위처럼 파이썬 버전과 부품을 맞춰야 해요.</li>
+        <li><strong>손으로 고치는 화면이 없어요</strong>: 고치려면 코드를 고치거나 Claude에게 다시 부탁해야 해요.</li>
+        <li><strong>쇼츠 느낌은 약해요</strong>: 기본 모양이 차분해서, 화려한 쇼츠는 다른 도구가 더 편해요.</li>
+        <li><strong>저장 위치</strong>: Manim은 결과를 <code>media/videos/...</code> 폴더 안에 만들어요. 원하는 위치에 두려면 옮기거나 경로를 지정해야 해요.</li>
+      </ul>
+
+      <h2><span class="step">07</span>따라 하기 (Mac)</h2>
+      <p>필요한 도구를 Homebrew로 설치해요.</p>
+      <div class="code"><pre><code>brew install python@3.13 pkgconf cairo ffmpeg</code></pre></div>
+      <p>작업 폴더를 만들고 Manim을 설치해요.</p>
+      <div class="code"><pre><code>mkdir my-manim && cd my-manim
+python3.13 -m venv .venv
+.venv/bin/pip install manim</code></pre></div>
+      <p>이 폴더에서 Claude Code를 켜고 부탁하세요.</p>
+      <div class="code"><pre><code>(원하는 장면 설명)
+
+이 폴더에는 Manim(Community 판)이 설치된 파이썬 환경(.venv)이 있어. Manim으로 만들고, out.mp4(30fps)로 렌더해서 이 폴더에 저장해줘.</code></pre></div>
+
+      <h2><span class="step">08</span>지금까지 네 방식 정리</h2>
+      <table class="compare">
+        <thead><tr><th>이럴 때</th><th>추천</th></tr></thead>
+        <tbody>
+          <tr><td>한두 번 만들어 보기, 설치 부담 없이</td><td>그냥 시키기</td></tr>
+          <tr><td>매일 쇼츠, 자동 검사·렌더</td><td>HyperFrames</td></tr>
+          <tr><td>만든 뒤 손으로 고치기, 같은 틀로 여러 개</td><td>Remotion</td></tr>
+          <tr><td>도형·그래프·수식 설명 영상</td><td>Manim</td></tr>
+        </tbody>
+      </table>
+
+      <p class="source">실험 기록: 새로 켠 Claude Code(2.1.337, 기본 모델)에 같은 장면을 부탁했고 사람은 개입하지 않았어요. 시간·토큰·정가는 Claude Code가 끝날 때 보고한 값 그대로예요. 한 번만 돌린 결과라 다시 하면 조금씩 달라질 수 있어요. Manim 라이선스: <a href="https://github.com/ManimCommunity/manim" target="_blank" rel="noopener noreferrer">ManimCommunity/manim</a>(MIT). 2026-12-12 기준.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
