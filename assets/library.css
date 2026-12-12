@@ -242,3 +242,29 @@ button{font:inherit;cursor:pointer}
 .tg-head .letter{display:inline-grid;place-items:center;width:28px;height:28px;background:var(--type,#2a2622);color:var(--paper);font:700 13px/1 var(--sans);border-radius:6px;align-self:center}
 .tg-head small{color:var(--muted);font:400 14px/1.4 var(--serif)}
 .tg-head em{margin-left:auto;font:500 13px/1 var(--sans);font-style:normal;color:var(--muted)}
+/* 스킬 사전 (20261213a) */
+.scards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+@media(max-width:960px){.scards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.scards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.scards{grid-template-columns:1fr}}
+.scard a{position:relative;display:flex;flex-direction:column;height:100%;padding:18px 18px 20px;background:#fbf8f2;border:1px solid var(--paper-line);border-top:4px solid var(--gold-deep);border-radius:8px;transition:transform .2s,border-color .2s}
+.scard a:hover{transform:translateY(-2px);border-color:var(--gold-deep)}
+.scard.cat-start a{border-top-color:#5d8fb8}.scard.cat-build a{border-top-color:#2a2622}.scard.cat-design a{border-top-color:#e07a4f}.scard.cat-video a{border-top-color:#e0384f}.scard.cat-docs a{border-top-color:#6b9a7a}.scard.cat-grow a{border-top-color:#b98a2a}
+.scard .scat{color:var(--muted);font:600 12px/1 var(--sans);letter-spacing:.04em}
+.scard .badge{position:absolute;top:16px;right:16px}
+.scard h3{margin:12px 0 6px;font:600 19px/1.35 var(--sans);letter-spacing:-.02em}
+.scard p{margin:0;color:var(--muted);font:400 14px/1.6 var(--serif)}
+.badge{display:inline-block;padding:3px 9px;border-radius:20px;font:600 11px/1.4 var(--sans);vertical-align:middle}
+.badge.tried{background:#2a2622;color:#ffd84d}.badge.checked{background:#e8e0d2;color:#5a5247}
+.skill .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 18px;color:var(--muted);font:500 13px/1.5 var(--sans)}
+.skill .aka{margin:22px 0;padding:16px 18px;background:#fbf8f2;border:1px dashed var(--paper-line);border-radius:8px}
+.skill .aka .label{margin:0 0 6px;font:600 13px/1.4 var(--sans);color:var(--gold-deep)}
+.skill .aka ul{margin:0;padding-left:18px;font:400 15px/1.7 var(--serif)}
+.skill .aka-note{margin:8px 0 0;font:600 14px/1.5 var(--sans)}
+.use-avoid.one{grid-template-columns:1fr}
+.cmd{position:relative;margin:0 0 14px}
+.cmd-label{margin:0 0 6px;color:var(--muted);font:500 13px/1.4 var(--sans)}
+.cmd pre{margin:0;padding:14px 76px 14px 16px;background:#1f1b17;color:#f3e9d8;border-radius:8px;overflow-x:auto;font:400 14px/1.6 ui-monospace,Menlo,monospace;white-space:pre-wrap;word-break:break-all}
+.cmd .copy-say{position:absolute;right:10px;bottom:10px}
+.status-note{margin:26px 0 8px;font:400 15px/1.7 var(--serif)}
+.cmd .copy-say{top:auto;transform:none}

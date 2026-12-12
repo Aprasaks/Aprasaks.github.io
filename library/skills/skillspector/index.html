@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="SkillSpector: 남이 만든 스킬 안에 숨겨 둔 지시문, 키를 빼돌리는 코드 같은 걸 찾아 주는 검사기예요. 엔비디아가 무료로 공개했어요. 모르는 스킬을 깔기 전에 한 번 돌려 보세요.">
+  <meta name="robots" content="index,follow">
+  <title>SkillSpector — 깔기 전에 스킬 안에 숨은 위험한 코드를 검사해 주는 도구 | DECHIVE 스킬 사전</title>
+  <link rel="canonical" href="https://dechive.app/library/skills/skillspector/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="SkillSpector — DM 없이 설치법까지">
+  <meta property="og:description" content="깔기 전에 스킬 안에 숨은 위험한 코드를 검사해 주는 도구">
+  <meta property="og:url" content="https://dechive.app/library/skills/skillspector/">
+  <meta property="og:image" content="https://dechive.app/assets/hero-thought.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213a">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261213a" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
+      <p class="eyebrow">SKILL · 시작</p>
+      <h1>SkillSpector</h1>
+      <p class="lib-lead">깔기 전에 스킬 안에 숨은 위험한 코드를 검사해 주는 도구</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term skill">
+      <p class="meta"><span class="badge checked">확인만</span><span>확인 2026-12-13</span><span>★ 29,526</span><span>Apache-2.0</span></p>
+      <p class="what">남이 만든 스킬 안에 숨겨 둔 지시문, 키를 빼돌리는 코드 같은 걸 찾아 주는 검사기예요. 엔비디아가 무료로 공개했어요. 모르는 스킬을 깔기 전에 한 번 돌려 보세요.</p>
+      <div class="aka"><p class="label">인스타·스레드에서 이렇게 불려요</p><ul><li>클로드 스킬 깔기 전 검사</li></ul><p class="aka-note">DM 안 보내도 돼요. 필요한 건 이 페이지에 다 있어요.</p></div>
+      <section class="use-avoid one"><div class="use"><h3>이럴 때 쓰세요</h3><ul><li>처음 보는 사람이 만든 스킬을 깔기 전</li><li>팀에 스킬을 나눠 주기 전</li></ul></div></section>
+      <section class="prompts">
+        <h2>설치</h2>
+        <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
+        <div class="cmd"><p class="cmd-label">설치 (uv 필요, 파이썬 3.13)</p><pre><code>uv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git</code></pre><button type="button" class="copy-say" data-copy="uv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git">복사</button></div>
+      </section>
+      <section class="prompts">
+        <h2>설치하고 첫 부탁</h2>
+        <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>SkillSpector로 ~/.claude/skills 안의 스킬을 전부 검사하고, 걸린 게 있으면 어떤 위험인지 쉬운 말로 알려 줘.</code></pre><button type="button" class="copy-say" data-copy="SkillSpector로 ~/.claude/skills 안의 스킬을 전부 검사하고, 걸린 게 있으면 어떤 위험인지 쉬운 말로 알려 줘.">복사</button></div>
+      </section>
+      <p class="status-note"><span class="badge checked">확인만</span> 저장소와 README의 설치 방법까지 확인했어요. 직접 돌려 본 결과 화면은 아직 없어요. 써 보면 영상으로 채울게요.</p>
+      <p class="source">공식 저장소: <a href="https://github.com/NVIDIA/SkillSpector" rel="noopener">github.com/NVIDIA/SkillSpector</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
+      <nav class="term-nav"><a href="/library/skills/find-skills/"><small>← 이전</small>skills (find-skills)</a><a class="next" href="/library/skills/superpowers/"><small>다음 →</small>Superpowers</a></nav>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
