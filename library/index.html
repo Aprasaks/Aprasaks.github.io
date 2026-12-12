@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171714">
-  <meta name="description" content="DECHIVE 자료실 — 보고 그대로 따라 하는 AI 실전. 복사해서 쓰는 프롬프트와 실제로 만든 결과 영상.">
+  <meta name="description" content="DECHIVE 자료실 — Claude로 모션그래픽·영상 만들기. 구도 라이브러리, 도구 비교, 복사해서 쓰는 프롬프트와 실제로 만든 결과 영상.">
   <meta name="robots" content="index,follow">
   <title>자료실 | DECHIVE</title>
   <link rel="canonical" href="https://dechive.app/library/">
@@ -19,70 +19,119 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261212c">
+  <link rel="stylesheet" href="/assets/library.css?v=20261212d">
   <link rel="stylesheet" href="/assets/site-header.css">
-  <script src="/assets/library.js" defer></script>
+  <script src="/assets/library.js?v=20261212d" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero">
+  <section class="lib-hero lib-hero-short">
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
     </header>
     <div class="wrap">
-      <p class="eyebrow">LIBRARY · PRACTICE</p>
-      <h1>자료실<br><em>보고 따라 하는 AI 실전</em></h1>
-      <p class="lib-lead">프롬프트는 복사해서 붙여넣고, 결과는 영상으로 확인하세요. 설명은 짧게, 따라 하는 건 바로.</p>
+      <p class="eyebrow">LIBRARY · CLAUDE MOTION</p>
+      <h1>자료실<br><em>Claude로 영상 만들기, 보고 따라 하기</em></h1>
+      <p class="lib-lead">읽기보다 보기 먼저. 영상으로 확인하고, 프롬프트는 복사해서 쓰세요.</p>
+      <nav class="jump" aria-label="자료실 구역">
+        <a href="#start">처음이라면</a>
+        <a href="#terms">구도 라이브러리</a>
+        <a href="#tools">도구 비교</a>
+      </nav>
     </div>
   </section>
 
   <main class="paper" id="content">
     <div class="wrap">
-      <ul class="cards">
-        <li class="card" data-kind="motion">
-          <a href="/library/motion-graphics/">
-            <span class="card-kind">Motion · 00</span>
-            <h2>Claude로 영상 만들기: 모션그래픽이 뭔지부터</h2>
-            <p>Claude는 영상을 그리지 않고 설계해요. 모션그래픽이 뭔지, 어떻게 mp4까지 받는지, 부탁하는 공식까지.</p>
-            <span class="card-meta"><span class="no">기초</span><span>약 5분</span><span>claude.ai · Claude Code</span><span>예시 영상 2개</span></span>
-          </a>
-        </li>
-        <li class="card" data-kind="motion">
-          <a href="/library/open-source/">
-            <span class="card-kind">Motion · 01</span>
-            <h2>오픈소스가 뭐예요? Claude한테 공구 쥐여 주기</h2>
-            <p>만드는 건 똑같이 Claude. 오픈소스는 Claude가 쓰는 공구예요. 라이선스 읽는 법과 모션그래픽용 대표 공구 4개.</p>
-            <span class="card-meta"><span class="no">기초</span><span>약 5분</span><span>HyperFrames · Remotion · GSAP · Manim</span></span>
-          </a>
-        </li>
-        <li class="card" data-kind="motion">
-          <a href="/library/hyperframes/">
-            <span class="card-kind">Motion · 02</span>
-            <h2>HyperFrames 직접 비교: 그냥 시키기 vs 공구 쓰기</h2>
-            <p>같은 쇼츠 장면을 두 방식으로 Claude Code에 부탁했어요. 결과 영상, 걸린 시간, 토큰, 장단점, 따라 하는 법.</p>
-            <span class="card-meta"><span class="no">비교</span><span>약 7분</span><span>Claude Code · HyperFrames</span><span>토큰 실측</span></span>
-          </a>
-        </li>
-        <li class="card" data-kind="motion">
-          <a href="/library/remotion/">
-            <span class="card-kind">Motion · 03</span>
-            <h2>Remotion 직접 비교: 세 방식 나란히</h2>
-            <p>가장 유명한 Remotion으로 같은 장면을. 그냥 시키기·HyperFrames와 결과, 시간, 토큰, 장단점 비교.</p>
-            <span class="card-meta"><span class="no">비교</span><span>약 7분</span><span>Claude Code · Remotion</span><span>토큰 실측</span></span>
-          </a>
-        </li>
-        <li class="card" data-kind="motion">
-          <a href="/library/manim/">
-            <span class="card-kind">Motion · 04</span>
-            <h2>Manim 직접 비교: 네 방식 나란히</h2>
-            <p>수학 설명 영상 도구 Manim으로 같은 장면을. 가장 빠르고 쌌지만 설치가 까다로웠어요. 막히는 곳과 해결법까지.</p>
-            <span class="card-meta"><span class="no">비교</span><span>약 7분</span><span>Claude Code · Manim</span><span>토큰 실측</span></span>
-          </a>
-        </li>
-      </ul>
 
-      <p class="lib-note">다음 자료: "이렇게 쓰면 이렇게 나옵니다" — 구도·카메라·움직임 말을 하나씩, 영상과 복사용 프롬프트로.</p>
+      <section class="shelf" id="start">
+        <header class="shelf-head">
+          <h2>처음이라면 여기부터</h2>
+          <p>두 편만 보면 나머지가 쉬워져요.</p>
+        </header>
+        <ul class="starts">
+          <li>
+            <a href="/library/motion-graphics/">
+              <img src="/library/files/posters/motion-graphics.jpg" alt="Claude가 만든 쇼츠 오프닝 장면" loading="lazy">
+              <span class="n">1</span>
+              <h3>Claude로 영상 만들기: 모션그래픽이 뭔지부터</h3>
+              <p>Claude는 영상을 그리지 않고 설계해요. mp4 받는 법과 부탁하는 공식까지.</p>
+            </a>
+          </li>
+          <li>
+            <a href="/library/open-source/">
+              <div class="art art-tools" aria-hidden="true"><span>HyperFrames</span><span>Remotion</span><span>GSAP</span><span>Manim</span></div>
+              <span class="n">2</span>
+              <h3>오픈소스가 뭐예요? Claude한테 공구 쥐여 주기</h3>
+              <p>공짜인데 조건이 있는 이유, 그리고 Claude가 쓰는 대표 공구 4개.</p>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="shelf" id="terms">
+        <header class="shelf-head">
+          <h2>구도 라이브러리 <span class="count">2 / 101</span></h2>
+          <p>이렇게 쓰면 이렇게 나옵니다. 말 하나에 영상 하나.</p>
+          <a class="more" href="/library/terms/">101개 전체 지도 →</a>
+        </header>
+        <ul class="tiles">
+          <!-- TERMS-TILES -->
+          <li class="tile">
+            <a href="/library/terms/rule-of-thirds/">
+              <video data-src="/library/files/terms/thirds-preview.mp4" poster="/library/files/terms/thirds-principle.jpg" muted loop playsinline preload="none"></video>
+              <span class="tile-id">A01</span>
+              <h3>3분할 구도</h3>
+              <p>주인공은 3분할 선이 만나는 점에, 자막은 반대쪽 빈 공간에</p>
+            </a>
+          </li>
+          <li class="tile">
+            <a href="/library/terms/easing/">
+              <video data-src="/library/files/terms/easing-preview.mp4" poster="/library/files/terms/easing-principle.jpg" muted loop playsinline preload="none"></video>
+              <span class="tile-id">E01</span>
+              <h3>이징</h3>
+              <p>움직임은 전부 ease-in-out으로, 강조할 것 하나만 bounce로</p>
+            </a>
+          </li>
+          <!-- /TERMS-TILES -->
+        </ul>
+      </section>
+
+      <section class="shelf" id="tools">
+        <header class="shelf-head">
+          <h2>도구 비교</h2>
+          <p>같은 장면을 새로 켠 Claude Code에 부탁해서, 시간과 토큰을 직접 쟀어요.</p>
+        </header>
+        <ul class="tools">
+          <li>
+            <a href="/library/hyperframes/">
+              <img src="/library/files/posters/hyperframes.jpg" alt="그냥 시키기와 HyperFrames 결과 비교" loading="lazy">
+              <h3>HyperFrames</h3>
+              <p class="stat">2분 25초 · 약 $0.87<small>공식 스킬 사용</small></p>
+              <p>자동 검사·렌더 한 줄. 매일 쇼츠용.</p>
+            </a>
+          </li>
+          <li>
+            <a href="/library/remotion/">
+              <img src="/library/files/posters/remotion.jpg" alt="세 방식 결과 비교" loading="lazy">
+              <h3>Remotion</h3>
+              <p class="stat">5~11분 · 약 $1.09~1.18<small>렌더 브라우저 문제 포함</small></p>
+              <p>만든 뒤 손으로 고치기. 회사는 유료.</p>
+            </a>
+          </li>
+          <li>
+            <a href="/library/manim/">
+              <img src="/library/files/posters/manim.jpg" alt="네 방식 결과 비교" loading="lazy">
+              <h3>Manim</h3>
+              <p class="stat">1분 3초 · 약 $0.43<small>설치는 가장 까다로움</small></p>
+              <p>도형·그래프 설명 영상용.</p>
+            </a>
+          </li>
+        </ul>
+        <p class="shelf-foot">비교 기준: 그냥 Claude Code에 시키기 1분 44초 · 약 $0.52. 숫자는 이 Mac에서 한 번씩 돌린 값이에요.</p>
+      </section>
+
     </div>
   </main>
 

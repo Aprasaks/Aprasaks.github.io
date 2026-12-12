@@ -25,4 +25,21 @@
     });
     block.appendChild(btn);
   });
+  // One-line formula copy
+  document.querySelectorAll('.copy-say').forEach(btn=>btn.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(btn.dataset.copy);btn.textContent='복사됨';}
+    catch{btn.textContent='복사 실패';}
+    setTimeout(()=>{btn.textContent='복사';},1600);
+  }));
+
+  // Preview tiles: load and play only while on screen
+  const tiles=document.querySelectorAll('video[data-src]');
+  if(tiles.length&&'IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{
+      const v=e.target;
+      if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{});}
+      else v.pause();
+    }),{rootMargin:'120px'});
+    tiles.forEach(v=>io.observe(v));
+  }else tiles.forEach(v=>{v.src=v.dataset.src;});
 })();
