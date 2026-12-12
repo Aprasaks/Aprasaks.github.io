@@ -46,14 +46,14 @@
     <div class="wrap doc">
 
       <h2>한 줄 결론</h2>
-      <p><strong>결과물은 셋 다 비슷하게 잘 나왔어요.</strong> 그런데 Remotion은 이번에 <strong>시간 6배, 토큰 2배 이상</strong>이 들었어요. 이유의 큰 부분은 Remotion이 받아 온 렌더용 브라우저가 이 Mac에서 켜지지 않아서, Claude가 혼자 길을 찾느라 오래 걸린 거예요. 대신 Remotion은 <strong>Studio에서 문구·색·타이밍을 손으로 고칠 수 있는 영상 프로젝트</strong>가 남아요.</p>
+      <p><strong>결과물은 셋 다 비슷하게 잘 나왔어요.</strong> 그런데 Remotion은 <strong>두 번 다 시간과 토큰이 가장 많이</strong> 들었어요. 두 번 다 Remotion이 받아 온 렌더용 브라우저가 이 Mac에서 켜지지 않아서, Claude가 혼자 길을 찾느라 오래 걸린 거예요. <strong>옵션 하나로 해결</strong>되니 아래 따라 하기에 넣어 뒀어요. 대신 Remotion은 <strong>Studio에서 문구·색·타이밍을 손으로 고칠 수 있는 영상 프로젝트</strong>가 남아요.</p>
 
       <h2><span class="step">01</span>이렇게 실험했어요</h2>
       <ul>
         <li>앞 글과 같은 장면 설명을, <strong>처음 켠 Claude Code</strong>에 그대로 부탁했어요.</li>
         <li>Remotion 폴더는 공식 명령으로 만들고, 공식 Claude 스킬을 그 폴더 안에만 깔았어요.</li>
         <li>부탁 끝에 붙인 한 줄: "이 폴더는 Remotion 프로젝트야. 이 폴더의 Remotion 스킬을 참고해서 만들고, out.mp4(30fps)로 렌더해줘."</li>
-        <li>사람은 손대지 않았고, 한 번씩만 돌린 결과예요.</li>
+        <li>사람은 손대지 않았어요. Remotion은 문제가 우연인지 보려고 <strong>새 폴더에서 처음부터 한 번 더</strong> 돌렸어요.</li>
       </ul>
 
       <h2><span class="step">02</span>결과 영상</h2>
@@ -67,17 +67,17 @@
 
       <h2><span class="step">03</span>시간과 토큰</h2>
       <table class="compare">
-        <thead><tr><th></th><th>그냥 시키기</th><th>HyperFrames</th><th>Remotion</th></tr></thead>
+        <thead><tr><th></th><th>그냥 시키기</th><th>HyperFrames</th><th>Remotion<br><small>1회 / 2회</small></th></tr></thead>
         <tbody>
-          <tr><td><b>걸린 시간</b></td><td>1분 44초</td><td>2분 11초</td><td>11분 33초</td></tr>
-          <tr><td><b>주고받은 횟수</b></td><td>14번</td><td>13번</td><td>37번</td></tr>
-          <tr><td><b>Claude가 쓴 양</b><br><small>출력 토큰</small></td><td>9,028</td><td>10,213</td><td>15,157</td></tr>
-          <tr><td><b>새로 읽은 양</b><br><small>캐시 저장 토큰</small></td><td>28,226</td><td>47,216</td><td>64,716</td></tr>
-          <tr><td><b>다시 읽은 양</b><br><small>캐시 읽기 토큰</small></td><td>561,912</td><td>541,874</td><td>1,796,181</td></tr>
-          <tr><td><b>정가로 치면</b></td><td>약 $0.52</td><td>약 $0.69</td><td>약 $1.18</td></tr>
+          <tr><td><b>걸린 시간</b></td><td>1분 44초</td><td>2분 11초</td><td>11분 33초<br>5분 16초</td></tr>
+          <tr><td><b>주고받은 횟수</b></td><td>14번</td><td>13번</td><td>37번<br>35번</td></tr>
+          <tr><td><b>Claude가 쓴 양</b><br><small>출력 토큰</small></td><td>9,028</td><td>10,213</td><td>15,157<br>14,086</td></tr>
+          <tr><td><b>새로 읽은 양</b><br><small>캐시 저장 토큰</small></td><td>28,226</td><td>47,216</td><td>64,716<br>58,127</td></tr>
+          <tr><td><b>다시 읽은 양</b><br><small>캐시 읽기 토큰</small></td><td>561,912</td><td>541,874</td><td>1,796,181<br>1,734,919</td></tr>
+          <tr><td><b>정가로 치면</b></td><td>약 $0.52</td><td>약 $0.69</td><td>약 $1.18<br>약 $1.09</td></tr>
         </tbody>
       </table>
-      <div class="tip"><strong>왜 이렇게 오래 걸렸어요?</strong>Remotion은 영상을 찍을 때 쓰는 브라우저를 따로 받아 오는데, 이 Mac에서는 그 브라우저가 켜지자마자 꺼졌어요(<code>icudtl.dat not found</code> 오류). Claude가 원인을 찾다가, 이미 깔려 있던 다른 브라우저를 지정해서 렌더에 성공했어요. 주고받은 횟수가 37번으로 늘어난 게 이 때문이에요. 다른 컴퓨터에서는 이 문제가 없을 수도 있어요.</div>
+      <div class="tip"><strong>왜 이렇게 오래 걸렸어요?</strong>Remotion은 영상을 찍을 때 쓰는 브라우저를 따로 받아 오는데, 이 Mac에서는 그 브라우저가 켜지자마자 꺼졌어요(<code>icudtl.dat not found</code> 오류). 새 폴더에서 다시 해도 똑같았어요. 두 번 다 Claude가 원인을 찾다가 다른 브라우저로 바꿔서 렌더에 성공했어요(주고받은 횟수가 35~37번으로 늘어난 이유). 제가 직접 확인해 보니 기본 렌더는 1초 만에 실패하고, <code>--chrome-mode=chrome-for-testing</code> 옵션을 붙이면 17초 만에 렌더됐어요. 다른 컴퓨터에서는 문제가 없을 수도 있어요.</div>
       <div class="tip"><strong>돈이 이만큼 나가나요?</strong>"정가로 치면"은 API 정가를 환산한 숫자예요. Claude 유료 구독(Pro·Max)으로 Claude Code를 쓰면 따로 청구되지 않고, 구독의 사용 한도에서 빠져요. 토큰 설명은 <a href="/library/hyperframes/">앞 글</a>에 있어요.</div>
 
       <h2><span class="step">04</span>Remotion 장단점</h2>
@@ -92,7 +92,7 @@
       <ul>
         <li><strong>회사는 유료</strong>: 개인과 3명 이하 팀은 무료(상업용 포함), 그보다 큰 회사는 회사 라이선스가 필요해요.</li>
         <li><strong>설치가 무거워요</strong>: 폴더 하나에 패키지 200개 넘게 깔려요. 리액트(React) 코드라 사람이 직접 읽기엔 어려워요.</li>
-        <li><strong>렌더 브라우저 문제</strong>: 이번처럼 받아 온 브라우저가 안 켜지면 시간이 크게 늘어요.</li>
+        <li><strong>렌더 브라우저 문제</strong>: 이 Mac(macOS 26.5.1)에서는 두 번 다 기본 브라우저가 안 켜졌어요. 옵션 하나로 해결돼요(아래).</li>
         <li><strong>한글 글꼴</strong>: Noto Sans KR은 불러올 파일이 너무 많아서, Claude가 굵기 하나짜리 글꼴(Jua)로 바꿨어요.</li>
       </ul>
 
@@ -103,7 +103,9 @@ cd my-shorts</code></pre></div>
       <p>이 폴더에서 Claude Code를 켜고 부탁하세요.</p>
       <div class="code"><pre><code>(원하는 장면 설명)
 
-이 폴더는 Remotion 프로젝트야. 이 폴더의 Remotion 스킬을 참고해서 만들고, out.mp4(30fps)로 렌더해줘. 한글 글꼴은 Google Fonts를 써줘.</code></pre></div>
+이 폴더는 Remotion 프로젝트야. 이 폴더의 Remotion 스킬을 참고해서 만들고, out.mp4(30fps)로 렌더해줘. 한글 글꼴은 Google Fonts를 써줘. 렌더할 때 --chrome-mode=chrome-for-testing 옵션을 붙여줘.</code></pre></div>
+      <p>렌더가 <code>browser has disconnected</code> 오류로 멈추면 이 옵션을 붙여서 다시 렌더하세요. (위 부탁처럼 미리 적어 두면 Claude가 헤매지 않아요.)</p>
+      <div class="code"><pre><code>npx remotion render (영상이름) out.mp4 --chrome-mode=chrome-for-testing</code></pre></div>
       <p>손으로 고치고 싶으면 Studio를 켜세요. 브라우저에 편집 화면이 열려요.</p>
       <div class="code"><pre><code>npm run dev</code></pre></div>
 
@@ -117,7 +119,7 @@ cd my-shorts</code></pre></div>
         </tbody>
       </table>
 
-      <p class="source">실험 기록: 세 방식 모두 새로 켠 Claude Code(2.1.337, 기본 모델)에 같은 장면을 한 번씩 부탁했고 사람은 개입하지 않았어요. 시간·토큰·정가는 Claude Code가 끝날 때 보고한 값 그대로예요. 라이선스: <a href="https://www.remotion.dev/docs/license/faq" target="_blank" rel="noopener noreferrer">Remotion 라이선스 FAQ</a>. 2026-12-12 기준.</p>
+      <p class="source">실험 기록: 세 방식 모두 새로 켠 Claude Code(2.1.337, 기본 모델)에 같은 장면을 부탁했고(Remotion은 두 번) 사람은 개입하지 않았어요. 시간·토큰·정가는 Claude Code가 끝날 때 보고한 값 그대로예요. 라이선스: <a href="https://www.remotion.dev/docs/license/faq" target="_blank" rel="noopener noreferrer">Remotion 라이선스 FAQ</a>. 2026-12-12 기준.</p>
     </div>
   </main>
 
