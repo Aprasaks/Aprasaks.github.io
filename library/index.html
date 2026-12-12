@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171714">
-  <meta name="description" content="DECHIVE 자료실 — Claude로 일할 때 필요한 것. 영상 만들기(구도 101·도구 비교)와 스킬 사전(설치법·첫 부탁 문장).">
+  <meta name="description" content="DECHIVE 자료실: Claude로 일할 때 필요한 것. 영상 구도·카메라·움직임·전환·색 101개와 Claude 스킬 설치법.">
   <meta name="robots" content="index,follow">
   <title>자료실 | DECHIVE</title>
   <link rel="canonical" href="https://dechive.app/library/">
@@ -12,16 +12,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:site_name" content="DECHIVE">
-  <meta property="og:title" content="DECHIVE 자료실 — 보고 따라 하는 AI 실전">
-  <meta property="og:description" content="복사해서 붙여넣고, 결과를 보고 따라 하면 되는 AI 실전 자료.">
+  <meta property="og:title" content="DECHIVE 자료실: 보고, 복사해서, 바로 쓰기">
+  <meta property="og:description" content="영상 만들기 101개와 Claude 스킬을 분야별로. 보고 복사해서 바로 쓰기.">
   <meta property="og:url" content="https://dechive.app/library/">
   <meta property="og:image" content="https://dechive.app/assets/hero-thought.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261213c">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213d">
   <link rel="stylesheet" href="/assets/site-header.css">
-  <script src="/assets/library.js?v=20261213a" defer></script>
+  <script src="/assets/library.js?v=20261213d" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">본문으로 바로가기</a>
@@ -33,33 +33,170 @@
     <div class="wrap">
       <p class="eyebrow">LIBRARY · DECHIVE</p>
       <h1>자료실<br><em>보고, 복사해서, 바로 쓰기</em></h1>
-      <p class="lib-lead">Claude로 일할 때 필요한 것만 모았어요. 분야를 고르세요.</p>
+      <p class="lib-lead">Claude로 일할 때 필요한 것만 모았어요. 궁금한 칸을 누르세요.</p>
+      <nav class="gjump" aria-label="분야 바로가기"><a href="#g-start">처음이라면</a><a href="#g-video">영상 만들기</a><a href="#g-skills">Claude 스킬</a></nav>
     </div>
   </section>
 
-  <main class="paper" id="content">
+  <main class="glass" id="content">
     <div class="wrap">
-      <ol class="catlist">
-        <li>
-          <a class="catrow" href="/library/video/">
-            <span class="cnum">01</span>
-            <span class="cname">영상</span>
-            <span class="ccount"><b data-k="video">106</b>개</span>
-            <span class="cdesc">Claude로 영상 만들기. 말 하나에 영상 하나로 보는 구도 101개와 도구 비교.</span>
+      <section class="ggroup" id="g-start">
+        <h2>처음이라면 <small>여기부터 읽으면 나머지가 쉬워요</small></h2>
+        <div class="gstart">
+          <a href="/library/motion-graphics/"><b>모션그래픽이 뭐예요?</b><span>Claude로 영상 만들기, 첫 영상 하나 끝까지</span></a>
+          <a href="/library/open-source/"><b>오픈소스가 뭐예요?</b><span>Claude한테 공구 쥐여 주기</span></a>
+          <a href="/library/skills/#s-start"><b>스킬 고르기·깔기 전 검사</b><span>skills (find-skills) · SkillSpector</span></a>
+        </div>
+      </section>
+
+      <section class="ggroup" id="g-video">
+        <h2>영상 만들기 <small>말 하나에 영상 하나. 보고 골라서 Claude에게 그대로 말하기</small></h2>
+        <div class="ggrid">
+          <a class="gpanel" href="/library/terms/#cat-A">
+            <span class="gimg"><img src="/library/files/terms/thirds-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">구도</span>
+              <span class="gsub">어디에 놓을까</span>
+              <span class="gex">3분할 구도 · 가운데·대칭 구도 · 황금 나선</span>
+              <span class="gcount">14개</span>
+            </span>
           </a>
-          <p class="csub"><a href="/library/video/#start">처음이라면</a><a href="/library/video/#terms">구도 101</a><a href="/library/video/#tools">도구 비교</a></p>
-        </li>
-        <li>
-          <a class="catrow" href="/library/skills/">
-            <span class="cnum">02</span>
-            <span class="cname">스킬</span>
-            <span class="ccount"><b data-k="skills">12</b>개</span>
-            <span class="cdesc">Claude에 깔아 쓰는 스킬·플러그인. 하는 일, 설치 한 줄, 첫 부탁 문장까지.</span>
+          <a class="gpanel" href="/library/terms/#cat-B">
+            <span class="gimg"><img src="/library/files/terms/shot-size-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">샷 크기</span>
+              <span class="gsub">얼마나 가까이</span>
+              <span class="gex">익스트림 와이드 · 와이드 / 풀샷 · 익스트림 클로즈업</span>
+              <span class="gcount">7개</span>
+            </span>
           </a>
-          <p class="csub"><a href="/library/skills/#s-start">시작</a><a href="/library/skills/#s-build">만들기</a><a href="/library/skills/#s-design">디자인</a><a href="/library/skills/#s-video">영상</a><a href="/library/skills/#s-docs">자료·문서</a><a href="/library/skills/#s-grow">알리기</a></p>
-        </li>
-      </ol>
-      <p class="lib-note">분야는 계속 늘어나요.</p>
+          <a class="gpanel" href="/library/terms/#cat-C">
+            <span class="gimg"><img src="/library/files/terms/angle-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">앵글</span>
+              <span class="gsub">어디서 볼까</span>
+              <span class="gex">눈높이 · 로우 앵글 · 탑뷰 (위에서 수직)</span>
+              <span class="gcount">8개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-D">
+            <span class="gimg"><img src="/library/files/terms/dolly-zoom-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">카메라 움직임</span>
+              <span class="gsub">어떻게 따라갈까</span>
+              <span class="gex">줌 인 / 아웃 · 패닝 · 트래킹 (따라가기)</span>
+              <span class="gcount">13개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-E">
+            <span class="gimg"><img src="/library/files/terms/elastic-overshoot-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">움직임 효과</span>
+              <span class="gsub">튀고, 늘고, 떠다니기</span>
+              <span class="gex">이징 · 이즈 인 vs 이즈 아웃 · 엘라스틱</span>
+              <span class="gcount">24개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-F">
+            <span class="gimg"><img src="/library/files/terms/whip-pan-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">장면 전환</span>
+              <span class="gsub">어떻게 넘길까</span>
+              <span class="gex">컷 · 크로스 디졸브 · 줌 전환</span>
+              <span class="gcount">11개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-G">
+            <span class="gimg"><img src="/library/files/terms/backlight-glow-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">색과 빛</span>
+              <span class="gsub">어떤 분위기로</span>
+              <span class="gex">색온도 · 보색 대비 · 그라데이션 배경</span>
+              <span class="gcount">11개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-H">
+            <span class="gimg"><img src="/library/files/terms/split-screen-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">화면 비율·배치</span>
+              <span class="gsub">어떤 판에, 자막은 어디</span>
+              <span class="gex">화면 비율 · 쇼츠 안전 영역 · 분할 화면</span>
+              <span class="gcount">6개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-I">
+            <span class="gimg"><img src="/library/files/terms/3-second-hook-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">리듬과 편집</span>
+              <span class="gsub">어떻게 붙일까</span>
+              <span class="gex">3초 훅 · 박자 맞추기 · 슬로모션 / 빨리감기</span>
+              <span class="gcount">7개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/video/#tools">
+            <span class="gimg"><img src="/library/files/posters/remotion.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">도구 비교</span>
+              <span class="gsub">같은 영상, 도구만 바꿔서</span>
+              <span class="gex">Remotion · Manim · HyperFrames</span>
+              <span class="gcount">3편</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <section class="ggroup" id="g-skills">
+        <h2>Claude 스킬 <small>깔아 두면 Claude가 그 일을 더 잘해요</small></h2>
+        <div class="ggrid">
+          <a class="gpanel gtext" href="/library/skills/#s-build">
+            <span class="gbody">
+              <span class="gname">만들기</span>
+              <span class="gsub">계획·코드·검토를 맡기기</span>
+              <span class="gex">Superpowers · ECC (Everything Claude Code) · Pixel Agents</span>
+              <span class="gcount">3개</span>
+            </span>
+          </a>
+          <a class="gpanel gtext" href="/library/skills/#s-design">
+            <span class="gbody">
+              <span class="gname">디자인</span>
+              <span class="gsub">화면을 덜 촌스럽게</span>
+              <span class="gex">UI UX Pro Max · awesome-design-md</span>
+              <span class="gcount">2개</span>
+            </span>
+          </a>
+          <a class="gpanel gtext" href="/library/skills/#s-video">
+            <span class="gbody">
+              <span class="gname">영상</span>
+              <span class="gsub">편집·모션을 Claude로</span>
+              <span class="gex">HyperFrames</span>
+              <span class="gcount">1개</span>
+            </span>
+          </a>
+          <a class="gpanel gtext" href="/library/skills/#s-docs">
+            <span class="gbody">
+              <span class="gname">자료·문서</span>
+              <span class="gsub">파일과 코드를 Claude가 읽기 좋게</span>
+              <span class="gex">MarkItDown · Archify · Graphify</span>
+              <span class="gcount">3개</span>
+            </span>
+          </a>
+          <a class="gpanel gtext" href="/library/skills/#s-grow">
+            <span class="gbody">
+              <span class="gname">알리기</span>
+              <span class="gsub">검색·마케팅</span>
+              <span class="gex">claude-seo</span>
+              <span class="gcount">1개</span>
+            </span>
+          </a>
+          <a class="gpanel gtext gall" href="/library/skills/">
+            <span class="gbody">
+              <span class="gname">전체 보기</span>
+              <span class="gsub">설치 한 줄과 첫 부탁 문장까지</span>
+              <span class="gcount">12개</span>
+            </span>
+          </a>
+        </div>
+      </section>
     </div>
   </main>
 
