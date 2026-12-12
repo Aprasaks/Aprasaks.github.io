@@ -19,9 +19,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261213h">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213i">
   <link rel="stylesheet" href="/assets/site-header.css">
-  <script src="/assets/library.js?v=20261213h" defer></script>
+  <script src="/assets/library.js?v=20261213i" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">본문으로 바로가기</a>
@@ -40,10 +40,16 @@
 
   <main class="paper" id="content">
     <div class="wrap term skill">
-      <p class="meta"><span class="badge">확인만</span><span>확인 2026-12-13</span><span>★ 336,731</span><span>MIT</span></p>
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-13</span><span>★ 336,731</span><span>MIT</span></p>
       <p class="what">Claude Code의 일하는 순서를 바꿔 주는 플러그인이에요. 뭘 만들려는지 먼저 묻고, 계획을 세우고, 테스트를 먼저 써요. 깃허브에서 별이 가장 많은 Claude 플러그인 중 하나예요.</p>
       <section class="when"><h2>이럴 때 쓰세요</h2><ul><li>Claude가 대충 만들고 끝낼 때</li><li>조금 큰 걸 만들 때</li></ul></section>
-      <section class="sk-box"><h2>필요한 것</h2><ul><li>AI 코딩 도구 하나 (Claude Code 또는 공식 안내에 나온 다른 도구)</li><li>도구마다 따로 설치해야 해요</li><li>비용: 오픈소스(MIT)예요. 기업용 유료 지원은 따로 있다고 적혀 있어요</li></ul><p class="ww"><b>Claude 말고도</b> Antigravity, Codex 앱·CLI, Cursor, Devin CLI, Factory Droid, Gemini CLI, GitHub Copilot CLI, Grok Build CLI, Kimi Code, OpenCode, Pi, Qwen Code, Hermes Agent, Muse</p></section>
+      <section class="sk-tried" id="tried"><h2>직접 돌려 봤어요 <small>2026-12-13</small></h2>
+            <p class="sk-verdict">제대로 만들 때 좋아요. 질문 → 설계 → 계획 → 테스트 먼저 → 검토 → 커밋 순서를 실제로 지켰어요. 한 장짜리를 빨리 뽑을 때는 과해요.</p>
+            <ul class="sk-facts"><li><b>걸린 시간</b>3분 11초</li><li><b>비용</b>약 $1.89</li><li><b>만든 것</b>설계·계획 문서, 테스트 9개, 커밋 5개</li></ul>
+            <p class="sk-asked"><b>시킨 말</b>할 일 앱을 만들고 싶어. 바로 만들지 말고 먼저 나한테 필요한 걸 물어보고, 계획을 보여 준 다음 시작해.</p>
+            <div class="sk-shots"><figure><img src="/library/files/skills/superpowers-todo.jpg" alt="완성된 할 일 앱 (추가·완료·삭제, 브라우저에 저장)" loading="lazy"><figcaption>완성된 할 일 앱 (추가·완료·삭제, 브라우저에 저장)</figcaption></figure></div>
+            <h3>이렇게 됐어요</h3><ul><li>첫 부탁에서는 코드를 한 줄도 안 쓰고, 생각 정리 스킬(brainstorming)을 켜서 질문부터 했어요.</li><li>답을 주니 설계 문서와 계획 문서를 쓰고, 테스트를 먼저 만든 뒤 앱을 만들었어요. 테스트 9개를 다시 돌려 보니 전부 통과했어요.</li><li>검토 담당 보조 AI가 버그 하나를 찾아 고쳤고, 마지막에 &quot;합칠까요?&quot;를 묻고 멈췄어요.</li></ul>
+            <h3>막힌 곳</h3><ul><li>헤드리스(-p) 실행에서는 일부 명령이 권한 거절됐어요. 다른 방법으로 돌아가서 끝냈어요.</li></ul></section><section class="sk-box"><h2>필요한 것</h2><ul><li>AI 코딩 도구 하나 (Claude Code 또는 공식 안내에 나온 다른 도구)</li><li>도구마다 따로 설치해야 해요</li><li>비용: 오픈소스(MIT)예요. 기업용 유료 지원은 따로 있다고 적혀 있어요</li></ul><p class="ww"><b>Claude 말고도</b> Antigravity, Codex 앱·CLI, Cursor, Devin CLI, Factory Droid, Gemini CLI, GitHub Copilot CLI, Grok Build CLI, Kimi Code, OpenCode, Pi, Qwen Code, Hermes Agent, Muse</p></section>
       <section class="prompts">
         <h2>설치</h2>
         <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
@@ -54,7 +60,7 @@
         <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>할 일 앱을 만들고 싶어. 바로 만들지 말고 먼저 나한테 필요한 걸 물어보고, 계획을 보여 준 다음 시작해.</code></pre><button type="button" class="copy-say" data-copy="할 일 앱을 만들고 싶어. 바로 만들지 말고 먼저 나한테 필요한 걸 물어보고, 계획을 보여 준 다음 시작해.">복사</button></div>
       </section>
       <section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>brainstorming</b></td><td>코드를 짜기 전에 질문을 던져서 내가 진짜 원하는 걸 끌어내고 설계 문서를 만들어요.</td></tr><tr><td><b>writing-plans</b></td><td>승인한 설계를 작은 작업으로 쪼갠 실행 계획을 써요. 작업마다 파일 위치와 확인 방법이 들어가요.</td></tr><tr><td><b>subagent-driven-development</b></td><td>작업마다 새 보조 AI(서브에이전트)를 보내 만들고, 하나 끝날 때마다 검토해요.</td></tr><tr><td><b>test-driven-development</b></td><td>테스트를 먼저 쓰고 실패를 확인한 뒤 코드를 짜게 해요 (RED-GREEN-REFACTOR).</td></tr><tr><td><b>systematic-debugging</b></td><td>4단계로 문제의 진짜 원인을 찾아요.</td></tr><tr><td><b>requesting-code-review</b></td><td>계획대로 됐는지 검토하고 문제를 심각도별로 알려줘요.</td></tr><tr><td><b>diagnosing-superpowers</b></td><td>세션이 이상하게 굴 때 무엇이 잘못됐는지 근거와 함께 찾아줘요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 /plugin install superpowers@claude-plugins-official 로 설치해요.</li><li>평소처럼 만들고 싶은 걸 말해요. 예: Let&#x27;s make a react todo list</li><li>AI가 바로 코드를 짜지 않고 brainstorming 질문을 해요. 답하고 설계를 확인해요.</li><li>계획(writing-plans)을 확인하고 &quot;go&quot;라고 하면 AI가 작업을 하나씩 만들고 검토해요.</li><li>끝나면 테스트를 확인하고 합치기(merge)·PR·보관 중에서 골라요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>Let&#x27;s make a react todo list 라고 보내면, 코드를 쓰기 전에 brainstorming이 먼저 켜져서 무엇을 원하는지 질문해요. 설계를 승인하고 &quot;go&quot; 하면 AI가 계획대로 몇 시간씩 혼자 작업하기도 한다고 README에 적혀 있어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>스킬이 자동으로 켜지고, 정해진 작업 순서를 반드시 따라요. 빠르게 한 줄만 고치고 싶을 때도 절차가 붙어요.</li><li>테스트보다 먼저 쓴 코드는 지워요 (test-driven-development).</li><li>brainstorming의 선택 기능(visual companion)은 기본으로 로고를 불러오며 버전 정보를 보내요. SUPERPOWERS_DISABLE_TELEMETRY 로 끌 수 있어요.</li></ul></section>
-      <p class="status-note"><span class="badge">확인만</span> 저장소와 README의 설치 방법까지 확인했어요. 직접 돌려 본 결과 화면은 아직 없어요. 써 보면 영상으로 채울게요.</p>
+      <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/obra/superpowers" rel="noopener">github.com/obra/superpowers</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
       <nav class="term-nav"><a href="/library/skills/skillspector/"><small>← 이전</small>SkillSpector</a><a class="next" href="/library/skills/ecc/"><small>다음 →</small>ECC (Everything Claude Code)</a></nav>
     </div>

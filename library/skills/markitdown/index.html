@@ -19,9 +19,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261213h">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213i">
   <link rel="stylesheet" href="/assets/site-header.css">
-  <script src="/assets/library.js?v=20261213h" defer></script>
+  <script src="/assets/library.js?v=20261213i" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">본문으로 바로가기</a>
@@ -40,10 +40,16 @@
 
   <main class="paper" id="content">
     <div class="wrap term skill">
-      <p class="meta"><span class="badge">확인만</span><span>확인 2026-12-13</span><span>★ 201,153</span><span>MIT</span></p>
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-13</span><span>★ 201,153</span><span>MIT</span></p>
       <p class="what">마이크로소프트가 만든 변환 도구예요. 파일을 그냥 올리면 그림까지 읽느라 토큰을 많이 쓰는데, 글로 바꿔서 넣으면 가볍고 정확해요. 표와 제목 구조도 살려요.</p>
       <section class="when"><h2>이럴 때 쓰세요</h2><ul><li>긴 PDF·보고서를 Claude에 넣기 전</li><li>여러 파일을 한꺼번에 정리할 때</li></ul></section>
-      <section class="sk-box"><h2>필요한 것</h2><ul><li>Python 3.10 ~ 3.14</li><li>가상환경 권장 (venv, uv, conda 중 하나)</li><li>Claude Code 전용 스킬은 아니에요. 터미널 명령어, Python 코드, MCP 서버로 써요.</li><li>비용: 기본 변환은 내 컴퓨터에서 무료로 돌아가요. Azure 기능은 호출마다 요금이 나가요. 그림 설명·OCR은 OpenAI 같은 AI API 키가 필요해요</li></ul></section>
+      <section class="sk-tried" id="tried"><h2>직접 돌려 봤어요 <small>2026-12-13</small></h2>
+            <p class="sk-verdict">워드·파워포인트는 제목·목록·표가 거의 그대로 살아요. PDF는 글은 다 나오지만 구조가 무너져서 한 번 확인해야 해요.</p>
+            <ul class="sk-facts"><li><b>변환 시간</b>파일당 0.3초</li><li><b>비용</b>0원 (변환은 내 컴퓨터)</li><li><b>버전</b>0.1.10</li></ul>
+            <p class="sk-asked"><b>시킨 말</b>markitdown 샘플.pdf -o 샘플.md   (PDF·DOCX·PPTX 각각)</p>
+            
+            <h3>이렇게 됐어요</h3><ul><li>PPTX가 가장 깔끔했어요. 발표자 메모까지 따라왔어요.</li><li>DOCX는 표와 목록이 살았지만, 맨 위 제목이 그냥 글로 나왔어요.</li><li>PDF는 글자는 다 나왔지만 제목 표시가 사라지고, 글머리 기호가 깨지고(cid:127), 표 칸 두 개가 합쳐졌어요.</li><li>한글은 세 형식 모두 멀쩡했어요. 크기는 50KB짜리 PDF가 1KB 글로 줄었어요.</li><li>2쪽짜리 PDF를 Claude에 요약시켜 보니, 변환본과 원본의 비용 차이는 약 4%뿐이었어요. 긴 PDF는 아직 안 해 봤어요.</li></ul>
+            </section><section class="sk-box"><h2>필요한 것</h2><ul><li>Python 3.10 ~ 3.14</li><li>가상환경 권장 (venv, uv, conda 중 하나)</li><li>Claude Code 전용 스킬은 아니에요. 터미널 명령어, Python 코드, MCP 서버로 써요.</li><li>비용: 기본 변환은 내 컴퓨터에서 무료로 돌아가요. Azure 기능은 호출마다 요금이 나가요. 그림 설명·OCR은 OpenAI 같은 AI API 키가 필요해요</li></ul></section>
       <section class="prompts">
         <h2>설치</h2>
         <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
@@ -54,7 +60,7 @@
         <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>이 폴더의 PDF를 전부 markitdown으로 마크다운으로 바꾸고, 각 파일 내용을 세 줄씩 요약해 줘.</code></pre><button type="button" class="copy-say" data-copy="이 폴더의 PDF를 전부 markitdown으로 마크다운으로 바꾸고, 각 파일 내용을 세 줄씩 요약해 줘.">복사</button></div>
       </section>
       <section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>markitdown 파일.pdf -o 결과.md</b></td><td>파일 하나를 마크다운(글자 위주 문서) 파일로 바꾸는 기본 명령어예요.</td></tr><tr><td><b>지원 형식: PDF, Word, PowerPoint, Excel</b></td><td>업무 문서를 제목·목록·표 구조를 살려 바꿔요.</td></tr><tr><td><b>지원 형식: HTML, CSV, JSON, XML, ZIP, EPub</b></td><td>웹페이지, 표 데이터, 압축 파일 속 내용, 전자책도 바꿔요.</td></tr><tr><td><b>이미지 · 오디오 · YouTube 주소</b></td><td>사진 정보(EXIF), 음성 받아쓰기, YouTube 자막을 글로 가져와요.</td></tr><tr><td><b>markitdown-mcp</b></td><td>convert_to_markdown 도구 하나를 주는 MCP 서버(AI가 쓰는 도구 연결)예요. Claude Desktop에 연결하는 방법이 적혀 있어요.</td></tr><tr><td><b>markitdown-ocr 플러그인</b></td><td>문서 속 그림에 있는 글자를 AI 비전(OpenAI 호환 모델)으로 읽어요.</td></tr><tr><td><b>Azure Document Intelligence · Content Understanding</b></td><td>마이크로소프트 클라우드로 더 정확하게 바꾸는 선택 기능이에요(유료).</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Python 가상환경(프로젝트 전용 Python 공간)을 만들고 켜요.</li><li>pip install &#x27;markitdown[all]&#x27; 로 설치해요.</li><li>markitdown 보고서.pdf -o 보고서.md 처럼 바꿀 파일과 저장할 이름을 적어 실행해요.</li><li>만들어진 .md 파일을 Claude 같은 AI에게 주고 요약·분석을 부탁해요.</li><li>Claude Desktop에서 바로 쓰고 싶으면 markitdown-mcp 를 설치하고 설정 파일(claude_desktop_config.json)에 등록해요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>markitdown path-to-file.pdf &gt; document.md 를 실행하면 PDF가 제목·목록·표·링크 구조를 살린 마크다운 파일 document.md 로 바뀌어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>AI가 읽기 좋게 만드는 도구예요. 사람이 보기 위한 정교한 문서 변환에는 맞지 않을 수 있어요.</li><li>그림 설명과 음성 받아쓰기는 인터넷 서비스를 써요. 기본 기능은 영상(동영상)을 지원하지 않아요.</li><li>실행한 사람의 권한으로 파일·주소에 접근해요. 믿을 수 없는 입력은 미리 확인하라고 경고해요.</li></ul></section>
-      <p class="status-note"><span class="badge">확인만</span> 저장소와 README의 설치 방법까지 확인했어요. 직접 돌려 본 결과 화면은 아직 없어요. 써 보면 영상으로 채울게요.</p>
+      <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/microsoft/markitdown" rel="noopener">github.com/microsoft/markitdown</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
       <nav class="term-nav"><a href="/library/skills/hyperframes/"><small>← 이전</small>HyperFrames</a><a class="next" href="/library/skills/archify/"><small>다음 →</small>Archify</a></nav>
     </div>

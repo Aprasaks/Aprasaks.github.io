@@ -19,9 +19,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261213h">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213i">
   <link rel="stylesheet" href="/assets/site-header.css">
-  <script src="/assets/library.js?v=20261213h" defer></script>
+  <script src="/assets/library.js?v=20261213i" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">본문으로 바로가기</a>
@@ -40,10 +40,16 @@
 
   <main class="paper" id="content">
     <div class="wrap term skill">
-      <p class="meta"><span class="badge">확인만</span><span>확인 2026-12-13</span><span>★ 160,134</span><span>Apache-2.0</span></p>
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-13</span><span>★ 160,134</span><span>Apache-2.0</span></p>
       <p class="what">코드, 문서, 설정, PDF가 서로 어떻게 이어져 있는지 지도로 만들어요. 큰 폴더를 처음 볼 때 Claude가 전체를 빨리 파악하게 해 줘요.</p>
       <section class="when"><h2>이럴 때 쓰세요</h2><ul><li>남이 만든 큰 프로젝트를 처음 볼 때</li><li>자료 폴더가 너무 커졌을 때</li></ul></section>
-      <section class="sk-box"><h2>필요한 것</h2><ul><li>앱: Claude Code가 기본이에요. 그 밖에 20개 넘는 AI 도구를 지원해요.</li><li>런타임: Python 3.11.5~3.14와 uv(추천) 또는 pipx가 필요해요.</li><li>계정·API 키: 코드 지도는 내 컴퓨터에서만 만들어져서 필요 없어요. 문서·PDF·이미지·영상은 쓰는 AI 도구의 모델이나 따로 설정한 API 키를 써요.</li><li>비용: 오픈소스(Apache-2.0)예요. 코드 그래프를 만들 때는 LLM(AI 모델) 사용량이 0이에요. 항상 켜 두는 온라인 서비스(app.graphify.com)는 따로 있고 무료로 시작할 수 있어요</li></ul><p class="ww"><b>Claude 말고도</b> Cursor, Codex($graphify로 실행), Gemini CLI, GitHub Copilot CLI, VS Code Copilot Chat, OpenCode, Aider, Kiro, Devin CLI, Google Antigravity 등 20개 넘는 도구를 지원해요. macOS·Linux·Windows에서 돼요.</p></section>
+      <section class="sk-tried" id="tried"><h2>직접 돌려 봤어요 <small>2026-12-13</small></h2>
+            <p class="sk-verdict">API 키 없이도 코드끼리 어떻게 이어졌는지 2초 만에 지도가 나와요. 글(HTML·문서) 위주 폴더는 키가 있어야 제대로 돼요.</p>
+            <ul class="sk-facts"><li><b>걸린 시간</b>설치 5초 · 지도 2초</li><li><b>비용</b>0원 (코드만 분석)</li><li><b>버전</b>graphifyy 0.9.129</li></ul>
+            <p class="sk-asked"><b>시킨 말</b>graphify extract --code-only  (이 자료실 사이트 폴더 복사본에)</p>
+            <div class="sk-shots"><figure><img src="/library/files/skills/graphify-graph.jpg" alt="자료실 사이트 코드 지도 (노드 66개 · 묶음 10개)" loading="lazy"><figcaption>자료실 사이트 코드 지도 (노드 66개 · 묶음 10개)</figcaption></figure></div>
+            <h3>이렇게 됐어요</h3><ul><li>처음엔 노드 173개 중 107개가 남이 만든 압축 파일(gsap.min.js)이었어요. 그 파일을 빼니 66개로 깔끔해졌어요.</li><li>가장 중심인 함수로 build(), frame()이 나왔어요.</li><li>path 명령으로 두 함수가 어떤 길로 이어지는지도 나왔어요.</li></ul>
+            <h3>막힌 곳</h3><ul><li>HTML 114개는 API 키가 없어서 전부 건너뛰었어요.</li><li>지도 화면(graph.html)은 인터넷에서 그림 도구를 불러와서 오프라인에선 안 열려요.</li></ul></section><section class="sk-box"><h2>필요한 것</h2><ul><li>앱: Claude Code가 기본이에요. 그 밖에 20개 넘는 AI 도구를 지원해요.</li><li>런타임: Python 3.11.5~3.14와 uv(추천) 또는 pipx가 필요해요.</li><li>계정·API 키: 코드 지도는 내 컴퓨터에서만 만들어져서 필요 없어요. 문서·PDF·이미지·영상은 쓰는 AI 도구의 모델이나 따로 설정한 API 키를 써요.</li><li>비용: 오픈소스(Apache-2.0)예요. 코드 그래프를 만들 때는 LLM(AI 모델) 사용량이 0이에요. 항상 켜 두는 온라인 서비스(app.graphify.com)는 따로 있고 무료로 시작할 수 있어요</li></ul><p class="ww"><b>Claude 말고도</b> Cursor, Codex($graphify로 실행), Gemini CLI, GitHub Copilot CLI, VS Code Copilot Chat, OpenCode, Aider, Kiro, Devin CLI, Google Antigravity 등 20개 넘는 도구를 지원해요. macOS·Linux·Windows에서 돼요.</p></section>
       <section class="prompts">
         <h2>설치</h2>
         <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
@@ -54,7 +60,7 @@
         <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>graphify로 이 폴더를 지도로 만들고, 가장 중요한 파일 5개와 서로 어떻게 이어지는지 알려 줘.</code></pre><button type="button" class="copy-say" data-copy="graphify로 이 폴더를 지도로 만들고, 가장 중요한 파일 5개와 서로 어떻게 이어지는지 알려 줘.">복사</button></div>
       </section>
       <section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>/graphify .</b></td><td>지금 폴더의 코드·문서·PDF·이미지·영상을 지식 그래프(서로 연결된 지도)로 만들어요.</td></tr><tr><td><b>/graphify query &quot;질문&quot;</b></td><td>그래프에 보통 말로 질문하면 관련된 부분만 골라 보여줘요.</td></tr><tr><td><b>/graphify path &quot;A&quot; &quot;B&quot;</b></td><td>두 대상이 어떤 길로 연결되는지 따라가 보여줘요.</td></tr><tr><td><b>/graphify explain &quot;이름&quot;</b></td><td>개념 하나가 어디에 있고 무엇과 연결되는지 설명해요.</td></tr><tr><td><b>/graphify . --update</b></td><td>바뀐 파일만 다시 읽어 그래프를 고쳐요.</td></tr><tr><td><b>/graphify add &lt;주소&gt;</b></td><td>논문 주소나 영상 주소를 넣으면 가져와서 그래프에 더해요.</td></tr><tr><td><b>graphify hook install</b></td><td>커밋할 때나 브랜치를 바꿀 때 그래프를 자동으로 다시 만들어요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>터미널에서 &#x27;uv tool install graphifyy&#x27;로 설치해요. (패키지 이름은 y가 두 개예요.)</li><li>&#x27;graphify install&#x27;을 한 번 실행해요. 기본으로 Claude Code에 연결돼요.</li><li>AI 도구 안에서 &#x27;/graphify .&#x27;를 입력해요.</li><li>graphify-out 폴더에 생긴 graph.html을 브라우저로 열어 눌러 보고, GRAPH_REPORT.md에서 핵심 요약을 읽어요.</li><li>그다음부터는 &#x27;/graphify query &quot;what connects auth to the database?&quot;&#x27;처럼 그래프에 물어봐요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>FastAPI 코드에 &#x27;graphify path &quot;FastAPI&quot; &quot;ModelField&quot;&#x27;를 실행하면 &#x27;3단계 최단 경로&#x27;로 FastAPI → DefaultPlaceholder → get_request_handler() → ModelField가 나와요. 연결마다 EXTRACTED(코드에 직접 적힘) 또는 INFERRED(추론함) 표시가 붙어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>공식 패키지는 graphifyy(y 두 개)예요. 이름이 비슷한 다른 graphify 패키지는 관계없어요.</li><li>노드가 5,000개를 넘으면 graph.html이 묶음 단위 보기로 바뀌어요.</li><li>leiden 추가 기능 없이 쓰면 다른 묶음 방식(Louvain)이 조용히 쓰여요. 나중에 바꾸면 묶음이 전부 다시 섞여요.</li></ul></section>
-      <p class="status-note"><span class="badge">확인만</span> 저장소와 README의 설치 방법까지 확인했어요. 직접 돌려 본 결과 화면은 아직 없어요. 써 보면 영상으로 채울게요.</p>
+      <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/Graphify-Labs/graphify" rel="noopener">github.com/Graphify-Labs/graphify</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
       <nav class="term-nav"><a href="/library/skills/archify/"><small>← 이전</small>Archify</a><a class="next" href="/library/skills/claude-seo/"><small>다음 →</small>claude-seo</a></nav>
     </div>
