@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="그리드 (줄 맞추기)(grid layout · alignment): 화면을 보이지 않는 같은 크기의 칸(열·행)으로 나누고, 모든 요소를 그 칸에 맞춰 놓는 배치 방법이에요. 비교 영상과 복사용 프롬프트.">
+  <meta name="robots" content="index,follow">
+  <title>그리드 (줄 맞추기) — 이렇게 쓰면 이렇게 나옵니다 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/terms/grid-layout/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="그리드 (줄 맞추기) — 이렇게 쓰면 이렇게 나옵니다">
+  <meta property="og:description" content="같은 메뉴 6개라도, 칸과 간격만 맞추면 &#x27;잘 만든 메뉴판&#x27;이 돼요.">
+  <meta property="og:url" content="https://dechive.app/library/terms/grid-layout/">
+  <meta property="og:image" content="https://dechive.app/library/files/terms/grid-layout-principle.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261212d">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261212d" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/terms/">← 구도 라이브러리</a>
+      <p class="eyebrow">H05 · 화면 비율과 레이아웃</p>
+      <h1>그리드 (줄 맞추기) <span class="en">grid layout · alignment</span></h1>
+      <p class="lib-lead">같은 메뉴 6개라도, 칸과 간격만 맞추면 &#x27;잘 만든 메뉴판&#x27;이 돼요.</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term">
+
+      <div class="formula">
+        <p class="label">프롬프트 끝에 이것만 붙이세요</p>
+        <p class="say">"카드 6개를 같은 크기로 2열(또는 3열) 그리드(grid layout)에 맞추고, 칸 사이 간격과 바깥 여백을 모두 같게"</p>
+        <button type="button" class="copy-say" data-copy="카드 6개를 같은 크기로 2열(또는 3열) 그리드(grid layout)에 맞추고, 칸 사이 간격과 바깥 여백을 모두 같게">복사</button>
+      </div>
+
+      <p class="what"><b>그리드 (줄 맞추기)</b> = 화면을 보이지 않는 같은 크기의 칸(열·행)으로 나누고, 모든 요소를 그 칸에 맞춰 놓는 배치 방법이에요.</p>
+
+      <section class="pair">
+        <figure class="stage r45"><video src="/library/files/terms/grid-layout-principle.mp4" poster="/library/files/terms/grid-layout-principle.jpg" class="ratio-45" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>원리</h2>
+          <p class="cap">같은 메뉴 카드 6개예요. 아래는 3열 칸(분홍 가이드)이 보인 뒤 카드가 칸에 딱 맞춰 들어가요.</p>
+          <ul class="points"><li><b>아무렇게나</b><span>하나하나 다 다르게 보여서 비교가 어려워요.</span></li><li><b>그리드</b><span>크기·간격이 같으니 내용(사진·이름·가격)만 비교하게 돼요.</span></li></ul>
+          
+        </div>
+      </section>
+
+      <section class="pair">
+        <figure class="stage r916"><video src="/library/files/terms/grid-layout-shorts.mp4" poster="/library/files/terms/grid-layout-shorts.jpg" class="ratio-916" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>쇼츠에 쓰면</h2>
+          <p class="cap">&#x27;오늘의 메뉴판&#x27;. 흩어진 카드들이 1초 만에 2열 그리드로 착 정렬돼요.</p>
+          <ul class="points"><li><b>세로 쇼츠</b><span>폰에서는 2열이 가장 잘 읽혀요. 3열이면 글자가 작아져요.</span></li><li><b>숫자로 말하기</b><span>&#x27;카드 폭 470px, 간격 20px, 좌우 여백 60px&#x27;처럼 숫자로 주면 Claude가 정확히 맞춰요.</span></li></ul>
+        </div>
+      </section>
+
+      <section class="use-avoid">
+        <div class="use"><h3>이럴 때 쓰세요</h3><ul><li>메뉴판, 상품 목록, 사진 모음, 비교표</li><li>자막·로고 위치도 같은 칸 기준으로</li></ul></div>
+        <div class="avoid"><h3>이럴 땐 피하세요</h3><ul><li>모든 화면을 그리드로만 하면 딱딱해요. 주인공 하나는 칸을 깨도 돼요(반복 깨기)</li><li>칸 수가 많으면 폰에서 안 보여요</li></ul></div>
+      </section>
+
+      <section class="prompts">
+        <h2>직접 해 보기</h2>
+        <p class="cap">claude.ai나 Claude Code에 그대로 붙여넣으세요. 영상 파일로 받으려면 Claude Code에서 끝에 "mp4로 저장해줘"를 붙이세요. <a href="/library/motion-graphics/">자세히</a></p>
+        <details class="prompt" open><summary>원리 영상 프롬프트</summary><div class="code"><pre><code>메뉴 카드 6개(사진 칸, 이름, 가격)를 위아래로 비교하는 애니메이션을 HTML/SVG로 만들어줘.
+- 위: 크기와 위치가 제각각
+- 아래: 3열 칸 가이드(연한 분홍)가 잠깐 보이고, 카드들이 1.2초 동안 같은 크기로 칸에 맞춰 이동(그리드)
+- 세로 4:5 화면</code></pre></div></details><details class="prompt"><summary>내 화면에 바로 쓰는 문장</summary><div class="code"><pre><code>이 화면의 카드들을 2열 그리드로 정렬해줘. 카드 폭은 모두 같게, 칸 사이 간격 20px, 좌우 바깥 여백 60px, 행 간격도 같게. 흩어진 위치에서 1초 동안 그리드 자리로 이동하는 애니메이션으로.</code></pre></div></details>
+      </section>
+
+      <nav class="term-nav"><a href="/library/terms/letterbox/"><small>← 이전</small>레터박스</a><a class="next" href="/library/terms/lower-third/"><small>다음 →</small>자막 위치 (로워 서드)</a></nav>
+      <p class="source">영상은 모두 Claude가 만든 HTML 애니메이션을 녹화한 것이에요. 확인 2026-12-12.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
