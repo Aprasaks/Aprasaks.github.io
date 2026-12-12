@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="그림자로 깊이 만들기(drop shadow · depth (elevation)): 물체가 바닥에서 뜰 때 그림자는 제자리에 남아서 점점 작아지고, 흐려지고, 연해져요. 이 그림자 변화만으로 높이(깊이)가 느껴져요. 비교 영상과 복사용 프롬프트.">
+  <meta name="robots" content="index,follow">
+  <title>그림자로 깊이 만들기 — 이렇게 쓰면 이렇게 나옵니다 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/terms/shadow-depth/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="그림자로 깊이 만들기 — 이렇게 쓰면 이렇게 나옵니다">
+  <meta property="og:description" content="그림자가 없으면 &#x27;위로 미끄러진다&#x27;, 그림자가 작아지면 &#x27;떠오른다&#x27;로 보여요.">
+  <meta property="og:url" content="https://dechive.app/library/terms/shadow-depth/">
+  <meta property="og:image" content="https://dechive.app/library/files/terms/shadow-depth-principle.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261212d">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261212d" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/terms/">← 구도 라이브러리</a>
+      <p class="eyebrow">E24 · 움직임 (모션그래픽 핵심)</p>
+      <h1>그림자로 깊이 만들기 <span class="en">drop shadow · depth (elevation)</span></h1>
+      <p class="lib-lead">그림자가 없으면 &#x27;위로 미끄러진다&#x27;, 그림자가 작아지면 &#x27;떠오른다&#x27;로 보여요.</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term">
+
+      <div class="formula">
+        <p class="label">프롬프트 끝에 이것만 붙이세요</p>
+        <p class="say">"상자가 떠오를수록 바닥 그림자는 제자리에서 작아지고(폭 -30%) 더 흐려지고(blur 4→20) 더 연해지는(35%→15%) 그림자 깊이(drop shadow elevation) 표현으로"</p>
+        <button type="button" class="copy-say" data-copy="상자가 떠오를수록 바닥 그림자는 제자리에서 작아지고(폭 -30%) 더 흐려지고(blur 4→20) 더 연해지는(35%→15%) 그림자 깊이(drop shadow elevation) 표현으로">복사</button>
+      </div>
+
+      <p class="what"><b>그림자로 깊이 만들기</b> = 물체가 바닥에서 뜰 때 그림자는 제자리에 남아서 점점 작아지고, 흐려지고, 연해져요. 이 그림자 변화만으로 높이(깊이)가 느껴져요.</p>
+
+      <section class="pair">
+        <figure class="stage r45"><video src="/library/files/terms/shadow-depth-principle.mp4" poster="/library/files/terms/shadow-depth-principle.jpg" class="ratio-45" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>원리</h2>
+          <p class="cap">같은 높이만큼 올라가요. 위는 그림자가 없어서 위로 미끄러지는 것 같고, 아래는 그림자 덕분에 떠오르는 게 보여요.</p>
+          <ul class="points"><li><b>그림자 없음</b><span>높이인지 위치인지 구분이 안 돼요.</span></li><li><b>그림자 깊이</b><span>그림자는 움직이지 않고, 크기·흐림·진하기만 바뀌어요.</span></li></ul>
+          
+        </div>
+      </section>
+
+      <section class="pair">
+        <figure class="stage r916"><video src="/library/files/terms/shadow-depth-shorts.mp4" poster="/library/files/terms/shadow-depth-shorts.jpg" class="ratio-916" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>쇼츠에 쓰면</h2>
+          <p class="cap">&#x27;선물 상자, 열어 볼까요?&#x27;. 상자가 둥실 떠오르고 뚜껑이 열려요. 그림자가 높이를 알려 줘요.</p>
+          <ul class="points"><li><b>카드·버튼에도</b><span>앱 화면에서 카드를 누르거나 들어 올릴 때도 같은 원리예요(그림자 크게 + 흐리게).</span></li></ul>
+        </div>
+      </section>
+
+      <section class="use-avoid">
+        <div class="use"><h3>이럴 때 쓰세요</h3><ul><li>상품 소개(둥실 떠 있는 제품)</li><li>카드·버튼을 &#x27;들어 올리는&#x27; 순간</li></ul></div>
+        <div class="avoid"><h3>이럴 땐 피하세요</h3><ul><li>그림자가 물체를 따라 올라가면 깊이가 사라져요</li><li>빛 방향과 그림자 방향이 안 맞으면 어색해요</li></ul></div>
+      </section>
+
+      <section class="prompts">
+        <h2>직접 해 보기</h2>
+        <p class="cap">claude.ai나 Claude Code에 그대로 붙여넣으세요. 영상 파일로 받으려면 Claude Code에서 끝에 "mp4로 저장해줘"를 붙이세요. <a href="/library/motion-graphics/">자세히</a></p>
+        <details class="prompt" open><summary>원리 영상 프롬프트</summary><div class="code"><pre><code>상자가 바닥에서 떠오르는 애니메이션을 위아래로 비교해서 HTML/SVG로 만들어줘.
+- 위: 그림자 없이 위로 140px 이동
+- 아래: 같은 움직임 + 바닥 타원 그림자 — 그림자는 제자리에서 높이에 따라 폭 30% 줄고, blur 4→20, 진하기 35%→15%
+- 떠 있는 동안 살짝 둥실, 다시 내려옴, 세로 4:5 화면</code></pre></div></details><details class="prompt"><summary>쇼츠 장면 프롬프트</summary><div class="code"><pre><code>세로 쇼츠(9:16) &#x27;선물 상자, 열어 볼까요?&#x27; 장면을 HTML/SVG 애니메이션으로 만들어줘.
+- 빨간 선물 상자(노란 리본)가 바닥에서 1.4초 동안 떠오르고 둥실둥실
+- 바닥 그림자는 높이에 따라 작아지고 흐려지고 연해짐
+- 3.4초에 뚜껑이 살짝 기울며 위로 열림, 자막은 위쪽 1/3 안에</code></pre></div></details>
+      </section>
+
+      <nav class="term-nav"><a href="/library/terms/particles/"><small>← 이전</small>입자 효과</a><a class="next" href="/library/terms/transitions/"><small>다음 →</small>전환 3종: 컷 · 페이드 · 푸시</a></nav>
+      <p class="source">영상은 모두 Claude가 만든 HTML 애니메이션을 녹화한 것이에요. 확인 2026-12-12.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
