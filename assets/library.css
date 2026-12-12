@@ -229,3 +229,16 @@ button{font:inherit;cursor:pointer}
   .formula{padding-right:22px;padding-bottom:58px}
   .copy-say{top:auto;bottom:14px;transform:none}
 }
+
+/* term tiles grouped A-I */
+.tg-nav{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;margin:0 0 8px;padding:10px 0;background:var(--paper);scrollbar-width:none}
+.tg-nav::-webkit-scrollbar{display:none}
+.tg-nav a{flex:0 0 auto;display:flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid var(--paper-line);border-radius:999px;background:#fbf8f2;font:500 14px/1 var(--sans);white-space:nowrap}
+.tg-nav a:hover{border-color:var(--gold-deep)}
+.tg-nav b{color:var(--gold-deep);font-weight:700}
+.tg-nav em{font-style:normal;color:var(--muted);font-size:12px}
+.tile-group{scroll-margin-top:64px;margin:28px 0 0}
+.tg-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--paper-line);font:600 21px/1.3 var(--serif);letter-spacing:-.04em}
+.tg-head .letter{display:inline-grid;place-items:center;width:28px;height:28px;background:var(--type,#2a2622);color:var(--paper);font:700 13px/1 var(--sans);border-radius:6px;align-self:center}
+.tg-head small{color:var(--muted);font:400 14px/1.4 var(--serif)}
+.tg-head em{margin-left:auto;font:500 13px/1 var(--sans);font-style:normal;color:var(--muted)}
