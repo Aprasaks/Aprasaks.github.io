@@ -118,3 +118,4 @@ button{font:inherit;cursor:pointer}
 .compare th,.compare td{padding:12px 10px;border-bottom:1px solid var(--paper-line);text-align:left;vertical-align:top}
 .compare th{font:600 12px/1.4 var(--sans);letter-spacing:.06em;color:var(--muted)}
 .clip.full{width:min(720px,100%)}
+@media (max-width:480px){.compare{font-size:13px}.compare th,.compare td{padding-left:6px;padding-right:6px}}

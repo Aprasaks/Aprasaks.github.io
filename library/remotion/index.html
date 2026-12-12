@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="같은 쇼츠 장면을 그냥 Claude Code, HyperFrames, Remotion 세 방식으로 직접 비교. 결과 영상, 걸린 시간, 토큰, 장단점, 따라 하는 법.">
+  <meta name="robots" content="index,follow">
+  <title>Remotion 직접 비교: 세 방식 나란히 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/remotion/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="Remotion 직접 비교 — 세 방식 나란히">
+  <meta property="og:description" content="같은 부탁, 세 방식. 가장 유명한 Remotion은 어땠을까요?">
+  <meta property="og:url" content="https://dechive.app/library/remotion/">
+  <meta property="og:image" content="https://dechive.app/assets/hero-thought.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261212c">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/">← 자료실</a>
+      <p class="eyebrow">MOTION · 03 공구 비교</p>
+      <h1>Remotion 직접 비교<br><em>세 방식 나란히</em></h1>
+      <p class="lib-lead">Claude로 영상 만들 때 가장 많이 추천되는 오픈소스, Remotion. 앞 글과 똑같은 장면을 똑같이 부탁해서 그냥 시키기·HyperFrames와 나란히 재 봤어요.</p>
+      <ul class="facts">
+        <li><b>확인</b>2026-12-12 · Claude Code 2.1.337 · Remotion 4.0.549 · macOS 26.5.1</li>
+        <li><b>앞 글</b><a href="/library/hyperframes/" style="border-bottom:1px solid currentColor">HyperFrames 직접 비교</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap doc">
+
+      <h2>한 줄 결론</h2>
+      <p><strong>결과물은 셋 다 비슷하게 잘 나왔어요.</strong> 그런데 Remotion은 이번에 <strong>시간 6배, 토큰 2배 이상</strong>이 들었어요. 이유의 큰 부분은 Remotion이 받아 온 렌더용 브라우저가 이 Mac에서 켜지지 않아서, Claude가 혼자 길을 찾느라 오래 걸린 거예요. 대신 Remotion은 <strong>Studio에서 문구·색·타이밍을 손으로 고칠 수 있는 영상 프로젝트</strong>가 남아요.</p>
+
+      <h2><span class="step">01</span>이렇게 실험했어요</h2>
+      <ul>
+        <li>앞 글과 같은 장면 설명을, <strong>처음 켠 Claude Code</strong>에 그대로 부탁했어요.</li>
+        <li>Remotion 폴더는 공식 명령으로 만들고, 공식 Claude 스킬을 그 폴더 안에만 깔았어요.</li>
+        <li>부탁 끝에 붙인 한 줄: "이 폴더는 Remotion 프로젝트야. 이 폴더의 Remotion 스킬을 참고해서 만들고, out.mp4(30fps)로 렌더해줘."</li>
+        <li>사람은 손대지 않았고, 한 번씩만 돌린 결과예요.</li>
+      </ul>
+
+      <h2><span class="step">02</span>결과 영상</h2>
+      <div class="clips">
+        <figure class="clip full">
+          <video src="/library/files/motion/remotion-vs-hyperframes-vs-plain.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          <figcaption>왼쪽부터 그냥 시키기 · HyperFrames · Remotion (각자 만든 mp4를 나란히 붙임)</figcaption>
+        </figure>
+      </div>
+      <p>셋 다 부탁한 움직임은 다 들어갔어요. Remotion 쪽은 카드와 스티커가 가장 단정하게 정렬됐어요.</p>
+
+      <h2><span class="step">03</span>시간과 토큰</h2>
+      <table class="compare">
+        <thead><tr><th></th><th>그냥 시키기</th><th>HyperFrames</th><th>Remotion</th></tr></thead>
+        <tbody>
+          <tr><td><b>걸린 시간</b></td><td>1분 44초</td><td>2분 11초</td><td>11분 33초</td></tr>
+          <tr><td><b>주고받은 횟수</b></td><td>14번</td><td>13번</td><td>37번</td></tr>
+          <tr><td><b>Claude가 쓴 양</b><br><small>출력 토큰</small></td><td>9,028</td><td>10,213</td><td>15,157</td></tr>
+          <tr><td><b>새로 읽은 양</b><br><small>캐시 저장 토큰</small></td><td>28,226</td><td>47,216</td><td>64,716</td></tr>
+          <tr><td><b>다시 읽은 양</b><br><small>캐시 읽기 토큰</small></td><td>561,912</td><td>541,874</td><td>1,796,181</td></tr>
+          <tr><td><b>정가로 치면</b></td><td>약 $0.52</td><td>약 $0.69</td><td>약 $1.18</td></tr>
+        </tbody>
+      </table>
+      <div class="tip"><strong>왜 이렇게 오래 걸렸어요?</strong>Remotion은 영상을 찍을 때 쓰는 브라우저를 따로 받아 오는데, 이 Mac에서는 그 브라우저가 켜지자마자 꺼졌어요(<code>icudtl.dat not found</code> 오류). Claude가 원인을 찾다가, 이미 깔려 있던 다른 브라우저를 지정해서 렌더에 성공했어요. 주고받은 횟수가 37번으로 늘어난 게 이 때문이에요. 다른 컴퓨터에서는 이 문제가 없을 수도 있어요.</div>
+      <div class="tip"><strong>돈이 이만큼 나가나요?</strong>"정가로 치면"은 API 정가를 환산한 숫자예요. Claude 유료 구독(Pro·Max)으로 Claude Code를 쓰면 따로 청구되지 않고, 구독의 사용 한도에서 빠져요. 토큰 설명은 <a href="/library/hyperframes/">앞 글</a>에 있어요.</div>
+
+      <h2><span class="step">04</span>Remotion 장단점</h2>
+      <p><strong>좋은 점</strong></p>
+      <ul>
+        <li><strong>손으로 고치는 화면(Studio)</strong>: 카드 문구, 색, 등장 타이밍을 Claude 없이 직접 바꿀 수 있어요.</li>
+        <li><strong>가장 많이 쓰여요</strong>: 자료·예제·질문 답이 제일 많아요.</li>
+        <li><strong>공식 Claude 스킬</strong>: 자막, 지도, 3D 등 14개 스킬이 프로젝트 폴더 안에 깔려요(Claude 전체 설정은 안 건드렸어요).</li>
+        <li><strong>틀로 찍어내기</strong>: 문구만 바꿔서 같은 영상을 여러 개 만드는 데 강해요.</li>
+      </ul>
+      <p><strong>아쉬운 점</strong></p>
+      <ul>
+        <li><strong>회사는 유료</strong>: 개인과 3명 이하 팀은 무료(상업용 포함), 그보다 큰 회사는 회사 라이선스가 필요해요.</li>
+        <li><strong>설치가 무거워요</strong>: 폴더 하나에 패키지 200개 넘게 깔려요. 리액트(React) 코드라 사람이 직접 읽기엔 어려워요.</li>
+        <li><strong>렌더 브라우저 문제</strong>: 이번처럼 받아 온 브라우저가 안 켜지면 시간이 크게 늘어요.</li>
+        <li><strong>한글 글꼴</strong>: Noto Sans KR은 불러올 파일이 너무 많아서, Claude가 굵기 하나짜리 글꼴(Jua)로 바꿨어요.</li>
+      </ul>
+
+      <h2><span class="step">05</span>따라 하기</h2>
+      <p>세로 영상용 빈 프로젝트를 만들고, 공식 스킬을 폴더 안에 깔아요.</p>
+      <div class="code"><pre><code>npx create-video@latest --yes --blank --skills my-shorts
+cd my-shorts</code></pre></div>
+      <p>이 폴더에서 Claude Code를 켜고 부탁하세요.</p>
+      <div class="code"><pre><code>(원하는 장면 설명)
+
+이 폴더는 Remotion 프로젝트야. 이 폴더의 Remotion 스킬을 참고해서 만들고, out.mp4(30fps)로 렌더해줘. 한글 글꼴은 Google Fonts를 써줘.</code></pre></div>
+      <p>손으로 고치고 싶으면 Studio를 켜세요. 브라우저에 편집 화면이 열려요.</p>
+      <div class="code"><pre><code>npm run dev</code></pre></div>
+
+      <h2><span class="step">06</span>셋 중 뭘 쓰면 돼요?</h2>
+      <table class="compare">
+        <thead><tr><th>이럴 때</th><th>추천</th></tr></thead>
+        <tbody>
+          <tr><td>한두 번 만들어 보기</td><td>그냥 시키기</td></tr>
+          <tr><td>매일 쇼츠, 자동 검사·렌더</td><td>HyperFrames</td></tr>
+          <tr><td>만든 뒤 손으로 고치기, 같은 틀로 여러 개</td><td>Remotion</td></tr>
+        </tbody>
+      </table>
+
+      <p class="source">실험 기록: 세 방식 모두 새로 켠 Claude Code(2.1.337, 기본 모델)에 같은 장면을 한 번씩 부탁했고 사람은 개입하지 않았어요. 시간·토큰·정가는 Claude Code가 끝날 때 보고한 값 그대로예요. 라이선스: <a href="https://www.remotion.dev/docs/license/faq" target="_blank" rel="noopener noreferrer">Remotion 라이선스 FAQ</a>. 2026-12-12 기준.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
