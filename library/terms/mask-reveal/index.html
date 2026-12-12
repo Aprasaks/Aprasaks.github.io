@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="마스크 리빌(mask reveal · 가려진 창에서 등장): 글자나 그림을 보이지 않는 창(마스크) 뒤에 숨겨 두고, 창 밖에서 안으로 밀어 넣거나 창을 열어서 드러내는 말이에요. 비교 영상과 복사용 프롬프트.">
+  <meta name="robots" content="index,follow">
+  <title>마스크 리빌 — 이렇게 쓰면 이렇게 나옵니다 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/terms/mask-reveal/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="마스크 리빌 — 이렇게 쓰면 이렇게 나옵니다">
+  <meta property="og:description" content="글자가 서서히 밝아지는 것보다, 보이지 않는 선 밑에서 쑥 올라오는 게 더 또렷해요.">
+  <meta property="og:url" content="https://dechive.app/library/terms/mask-reveal/">
+  <meta property="og:image" content="https://dechive.app/library/files/terms/mask-reveal-principle.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261212d">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261212d" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/terms/">← 구도 라이브러리</a>
+      <p class="eyebrow">E11 · 움직임 (모션그래픽 핵심)</p>
+      <h1>마스크 리빌 <span class="en">mask reveal · 가려진 창에서 등장</span></h1>
+      <p class="lib-lead">글자가 서서히 밝아지는 것보다, 보이지 않는 선 밑에서 쑥 올라오는 게 더 또렷해요.</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term">
+
+      <div class="formula">
+        <p class="label">프롬프트 끝에 이것만 붙이세요</p>
+        <p class="say">"글자는 페이드 말고 보이지 않는 줄 아래에서 솟아오르는 마스크 리빌로"</p>
+        <button type="button" class="copy-say" data-copy="글자는 페이드 말고 보이지 않는 줄 아래에서 솟아오르는 마스크 리빌로">복사</button>
+      </div>
+
+      <p class="what"><b>마스크 리빌</b> = 글자나 그림을 보이지 않는 창(마스크) 뒤에 숨겨 두고, 창 밖에서 안으로 밀어 넣거나 창을 열어서 드러내는 말이에요.</p>
+
+      <section class="pair">
+        <figure class="stage r45"><video src="/library/files/terms/mask-reveal-principle.mp4" poster="/library/files/terms/mask-reveal-principle.jpg" class="ratio-45" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>원리</h2>
+          <p class="cap">같은 &#x27;오늘 오픈&#x27; 글자예요. 위는 서서히 밝아지고, 아래는 빨간 막대가 지나간 뒤 줄 밑에서 올라와요.</p>
+          <ul class="points"><li><b>페이드</b><span>흐릿한 상태가 오래 보여서 힘이 빠져요.</span></li><li><b>마스크 리빌</b><span>글자는 처음부터 또렷하고, 잘린 선이 있어서 &#x27;등장&#x27;이 확실해요.</span></li></ul>
+          
+        </div>
+      </section>
+
+      <section class="pair">
+        <figure class="stage r916"><video src="/library/files/terms/mask-reveal-shorts.mp4" poster="/library/files/terms/mask-reveal-shorts.jpg" class="ratio-916" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>쇼츠에 쓰면</h2>
+          <p class="cap">&#x27;오늘부터 동네 빵집 새벽 7시 오픈&#x27;. 글자 세 줄과 사진을 페이드로, 그다음 마스크 리빌로 보여 줬어요.</p>
+          <ul class="points"><li><b>글자</b><span>줄마다 0.25초씩 차례로 아래에서 솟아요(스태거와 같이 쓰면 좋아요).</span></li><li><b>사진</b><span>왼쪽부터 커튼 걷듯 열려요(clip-path inset).</span></li></ul>
+        </div>
+      </section>
+
+      <section class="use-avoid">
+        <div class="use"><h3>이럴 때 쓰세요</h3><ul><li>제목, 가격, 날짜처럼 또렷하게 박혀야 하는 글자</li><li>사진을 &#x27;공개&#x27;하는 순간</li></ul></div>
+        <div class="avoid"><h3>이럴 땐 피하세요</h3><ul><li>Claude에게 &#x27;나타나게&#x27;만 쓰면 대부분 페이드가 나와요. &#x27;보이지 않는 줄 밑에서 솟아오르게(마스크 리빌)&#x27;라고 쓰세요</li><li>모든 글자를 리빌하면 지루해요. 핵심 한두 줄만</li></ul></div>
+      </section>
+
+      <section class="prompts">
+        <h2>직접 해 보기</h2>
+        <p class="cap">claude.ai나 Claude Code에 그대로 붙여넣으세요. 영상 파일로 받으려면 Claude Code에서 끝에 "mp4로 저장해줘"를 붙이세요. <a href="/library/motion-graphics/">자세히</a></p>
+        <details class="prompt" open><summary>원리 영상 프롬프트</summary><div class="code"><pre><code>같은 글자 &#x27;오늘 오픈&#x27;의 등장 방식을 위아래로 비교하는 애니메이션을 HTML로 만들어줘.
+- 위: 서서히 밝아지는 페이드
+- 아래: 마스크 리빌 — 빨간 막대가 왼쪽에서 오른쪽으로 쓸고 지나간 뒤, 글자가 보이지 않는 줄(overflow:hidden) 아래에서 위로 솟아오름 (ease-out)
+- 진한 배경에 노란 굵은 글자, 3.5초마다 반복, 세로 4:5 화면</code></pre></div></details><details class="prompt"><summary>쇼츠 장면 프롬프트</summary><div class="code"><pre><code>세로 쇼츠(9:16) 가게 오픈 안내 장면을 HTML 애니메이션으로 만들어줘.
+- 큰 글자 세 줄: &quot;오늘부터 / 동네 빵집 / 새벽 7시 오픈&quot; (마지막 줄 노란색)
+- 1번: 줄마다 페이드, 2번: 줄마다 0.25초 시차로 보이지 않는 줄 밑에서 솟아오르는 마스크 리빌
+- 아래에 빵 그림 사진 카드, 2번에선 clip-path inset으로 왼쪽부터 열리게</code></pre></div></details>
+      </section>
+
+      <nav class="term-nav"><a href="/library/terms/parallax/"><small>← 이전</small>패럴랙스</a><a class="next" href="/library/terms/"><small>다음 →</small>전체 지도 보기</a></nav>
+      <p class="source">영상은 모두 Claude가 만든 HTML 애니메이션을 녹화한 것이에요. 확인 2026-12-12.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
