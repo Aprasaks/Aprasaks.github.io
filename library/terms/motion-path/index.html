@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="경로 따라 이동(motion path · follow path (auto-orient)): 물체가 미리 그려 둔 곡선 길(경로)을 따라 움직이고, 가는 방향에 맞춰 머리도 돌아가게 하는 움직임이에요. 지도 위 이동, 날아가는 비행기·새에 써요. 비교 영상과 복사용 프롬프트.">
+  <meta name="robots" content="index,follow">
+  <title>경로 따라 이동 — 이렇게 쓰면 이렇게 나옵니다 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/terms/motion-path/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="경로 따라 이동 — 이렇게 쓰면 이렇게 나옵니다">
+  <meta property="og:description" content="A에서 B로 직선으로 가면 &#x27;기계&#x27;, 곡선 길을 따라 고개를 돌리며 가면 &#x27;살아 있는 것&#x27;이에요.">
+  <meta property="og:url" content="https://dechive.app/library/terms/motion-path/">
+  <meta property="og:image" content="https://dechive.app/library/files/terms/motion-path-principle.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261212f">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261212f" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/terms/">← 구도 라이브러리</a>
+      <p class="eyebrow">E12 · 움직임 (모션그래픽 핵심)</p>
+      <h1>경로 따라 이동 <span class="en">motion path · follow path (auto-orient)</span></h1>
+      <p class="lib-lead">A에서 B로 직선으로 가면 &#x27;기계&#x27;, 곡선 길을 따라 고개를 돌리며 가면 &#x27;살아 있는 것&#x27;이에요.</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term">
+
+      <div class="formula">
+        <p class="label">프롬프트 끝에 이것만 붙이세요</p>
+        <p class="say">"미리 그린 곡선 경로(SVG path)를 따라 종이비행기가 3초 동안 이동하고, 머리는 항상 길의 방향을 향하며(auto-orient), 지나온 길은 선으로 그려지는 경로 따라 이동(motion path)"</p>
+        <button type="button" class="copy-say" data-copy="미리 그린 곡선 경로(SVG path)를 따라 종이비행기가 3초 동안 이동하고, 머리는 항상 길의 방향을 향하며(auto-orient), 지나온 길은 선으로 그려지는 경로 따라 이동(motion path)">복사</button>
+      </div>
+
+      <p class="what"><b>경로 따라 이동</b> = 물체가 미리 그려 둔 곡선 길(경로)을 따라 움직이고, 가는 방향에 맞춰 머리도 돌아가게 하는 움직임이에요. 지도 위 이동, 날아가는 비행기·새에 써요.</p>
+
+      <section class="pair">
+        <figure class="stage r45"><video src="/library/files/terms/motion-path-principle.mp4" poster="/library/files/terms/motion-path-principle.jpg" class="ratio-45" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>원리</h2>
+          <p class="cap">A에서 B까지 같은 3초예요. 위는 직선, 아래는 곡선 길을 따라가며 머리 방향도 계속 바뀌어요.</p>
+          <ul class="points"><li><b>직선</b><span>가장 짧지만 딱딱해요.</span></li><li><b>경로 따라</b><span>path 위의 점(getPointAtLength)으로 위치를, 바로 앞 점과의 각도로 방향을 구해요.</span></li></ul>
+          
+        </div>
+      </section>
+
+      <section class="pair">
+        <figure class="stage r916"><video src="/library/files/terms/motion-path-shorts.mp4" poster="/library/files/terms/motion-path-shorts.jpg" class="ratio-916" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>쇼츠에 쓰면</h2>
+          <p class="cap">&#x27;우리 집에서 가게까지 5분&#x27;. 지도 위 길을 따라 화살표가 가고, 지나온 길이 주황색으로 칠해져요.</p>
+          <ul class="points"><li><b>선 그려지기와 같이</b><span>지나온 길을 pathLength=1 + dasharray로 칠하면(선 그려지기 편) 진행이 보여요.</span></li></ul>
+        </div>
+      </section>
+
+      <section class="use-avoid">
+        <div class="use"><h3>이럴 때 쓰세요</h3><ul><li>찾아오는 길, 배달 경로, 여행 동선</li><li>날아가는 새·비행기·하트</li></ul></div>
+        <div class="avoid"><h3>이럴 땐 피하세요</h3><ul><li>머리 방향이 안 돌면 옆으로 미끄러지는 것처럼 보여요</li><li>경로가 너무 꼬불꼬불하면 정신없어요</li></ul></div>
+      </section>
+
+      <section class="prompts">
+        <h2>직접 해 보기</h2>
+        <p class="cap">claude.ai나 Claude Code에 그대로 붙여넣으세요. 영상 파일로 받으려면 Claude Code에서 끝에 "mp4로 저장해줘"를 붙이세요. <a href="/library/motion-graphics/">자세히</a></p>
+        <details class="prompt" open><summary>원리 영상 프롬프트</summary><div class="code"><pre><code>A 점에서 B 점까지 종이비행기가 3초 동안 이동하는 애니메이션을 위아래로 비교해서 HTML/SVG로 만들어줘.
+- 위: 직선 이동
+- 아래: 미리 그린 S자 곡선 path를 따라 이동 — 위치는 getPointAtLength, 머리 방향은 바로 앞 점과의 각도로 계산해 항상 길을 향하게, 지나온 길은 선으로 그려짐
+- ease-in-out, 세로 4:5 화면</code></pre></div></details><details class="prompt"><summary>쇼츠 장면 프롬프트</summary><div class="code"><pre><code>세로 쇼츠(9:16) &#x27;우리 집에서 가게까지 5분&#x27; 지도 장면을 HTML/SVG 애니메이션으로 만들어줘.
+- 위에서 본 단순한 동네 지도(블록, 흰 길)
+- &#x27;집&#x27;에서 &#x27;가게&#x27;까지 굽은 길을 따라 화살표가 4초 동안 이동, 머리는 길 방향, 지나온 길은 주황색으로 칠해짐
+- 자막은 위쪽 1/3 안에</code></pre></div></details>
+      </section>
+
+      <nav class="term-nav"><a href="/library/terms/mask-reveal/"><small>← 이전</small>마스크 리빌</a><a class="next" href="/library/terms/rotation-loop/"><small>다음 →</small>회전 · 무한 반복 (루프)</a></nav>
+      <p class="source">영상은 모두 Claude가 만든 HTML 애니메이션을 녹화한 것이에요. 확인 2026-12-12.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
