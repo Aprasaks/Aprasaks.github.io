@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="글리치(glitch (RGB split · slice)): 화면이 고장 난 것처럼 색이 빨강·하늘색으로 갈라지고 가로 줄들이 좌우로 밀렸다가 돌아오는 효과예요. 전환이나 강조에 짧게 써요. 비교 영상과 복사용 프롬프트.">
+  <meta name="robots" content="index,follow">
+  <title>글리치 — 이렇게 쓰면 이렇게 나옵니다 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/terms/glitch/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="글리치 — 이렇게 쓰면 이렇게 나옵니다">
+  <meta property="og:description" content="화면이 &#x27;지지직&#x27; 깨지듯 넘어가면, 뭔가 터졌다는 신호예요.">
+  <meta property="og:url" content="https://dechive.app/library/terms/glitch/">
+  <meta property="og:image" content="https://dechive.app/library/files/terms/glitch-principle.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261212d">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261212d" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/terms/">← 구도 라이브러리</a>
+      <p class="eyebrow">F09 · 장면 전환</p>
+      <h1>글리치 <span class="en">glitch (RGB split · slice)</span></h1>
+      <p class="lib-lead">화면이 &#x27;지지직&#x27; 깨지듯 넘어가면, 뭔가 터졌다는 신호예요.</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term">
+
+      <div class="formula">
+        <p class="label">프롬프트 끝에 이것만 붙이세요</p>
+        <p class="say">"장면이 바뀌는 순간 0.4초 동안 글자가 빨강·하늘색으로 좌우 갈라지고(RGB split) 가로 띠 7개가 제각각 좌우로 밀리는 글리치(glitch) 전환, 가운데에서 가장 세게"</p>
+        <button type="button" class="copy-say" data-copy="장면이 바뀌는 순간 0.4초 동안 글자가 빨강·하늘색으로 좌우 갈라지고(RGB split) 가로 띠 7개가 제각각 좌우로 밀리는 글리치(glitch) 전환, 가운데에서 가장 세게">복사</button>
+      </div>
+
+      <p class="what"><b>글리치</b> = 화면이 고장 난 것처럼 색이 빨강·하늘색으로 갈라지고 가로 줄들이 좌우로 밀렸다가 돌아오는 효과예요. 전환이나 강조에 짧게 써요.</p>
+
+      <section class="pair">
+        <figure class="stage r45"><video src="/library/files/terms/glitch-principle.mp4" poster="/library/files/terms/glitch-principle.jpg" class="ratio-45" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>원리</h2>
+          <p class="cap">&#x27;평범한 화요일 → 깜짝 세일!&#x27;. 위는 그냥 컷, 아래는 바뀌는 순간 0.4초 지지직.</p>
+          <ul class="points"><li><b>색 갈라짐</b><span>글자를 빨강·하늘색으로 하나씩 더 그려서 좌우로 살짝 밀어요.</span></li><li><b>줄 밀림</b><span>가로 띠 몇 개만 잘라서(clipPath) 좌우로 밀어요. 매 프레임 다르게.</span></li></ul>
+          
+        </div>
+      </section>
+
+      <section class="pair">
+        <figure class="stage r916"><video src="/library/files/terms/glitch-shorts.mp4" poster="/library/files/terms/glitch-shorts.jpg" class="ratio-916" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>쇼츠에 쓰면</h2>
+          <p class="cap">&#x27;오늘 밤 10시&#x27; → &#x27;전 메뉴 50%&#x27; → &#x27;딱 1시간만&#x27;. 문장 바뀔 때마다 지지직, 가끔 혼자 살짝.</p>
+          <ul class="points"><li><b>가끔 혼자</b><span>가만있다가도 가끔 0.1초 지지직 하면 &#x27;살아 있는&#x27; 화면이 돼요.</span></li><li><b>난수 고정</b><span>번호로 정한 난수를 쓰면 렌더할 때마다 같은 모양이 나와요(입자 편 참고).</span></li></ul>
+        </div>
+      </section>
+
+      <section class="use-avoid">
+        <div class="use"><h3>이럴 때 쓰세요</h3><ul><li>깜짝 발표, 세일, 반전</li><li>게임·테크 느낌 영상</li></ul></div>
+        <div class="avoid"><h3>이럴 땐 피하세요</h3><ul><li>계속 지지직하면 진짜 고장처럼 보여요</li><li>따뜻한 감성 영상엔 안 어울려요</li><li>깜빡임이 심하면 보기 힘든 사람도 있어요. 짧게</li></ul></div>
+      </section>
+
+      <section class="prompts">
+        <h2>직접 해 보기</h2>
+        <p class="cap">claude.ai나 Claude Code에 그대로 붙여넣으세요. 영상 파일로 받으려면 Claude Code에서 끝에 "mp4로 저장해줘"를 붙이세요. <a href="/library/motion-graphics/">자세히</a></p>
+        <details class="prompt" open><summary>원리 영상 프롬프트</summary><div class="code"><pre><code>&#x27;평범한 화요일&#x27; → &#x27;깜짝 세일!&#x27; 글자 장면 전환을 위아래로 비교하는 애니메이션을 HTML/SVG로 만들어줘.
+- 위: 그냥 컷
+- 아래: 바뀌는 순간 앞뒤 0.25초씩 글리치 — 글자를 빨강(#ff2a6d)·하늘색(#2af0ff)으로 하나씩 더 그려 좌우로 밀고(RGB split), 가로 띠 7개를 clipPath로 잘라 제각각 좌우로 밀기
+- 띠 위치·밀림은 프레임 번호로 계산한 고정 난수, 세기는 전환 순간 가장 크게, 세로 4:5 화면</code></pre></div></details><details class="prompt"><summary>쇼츠 장면 프롬프트</summary><div class="code"><pre><code>세로 쇼츠(9:16) 깜짝 세일 예고를 HTML/SVG 애니메이션으로 만들어줘.
+- &#x27;오늘 밤 10시&#x27;(검정) → &#x27;전 메뉴 50%&#x27;(검정, 노란 글씨) → &#x27;딱 1시간만&#x27;(빨강 배경), 2초씩
+- 바뀔 때마다 글리치(RGB 갈라짐 + 줄 밀림) 0.4초, 중간에도 가끔 0.07초 약한 글리치</code></pre></div></details>
+      </section>
+
+      <nav class="term-nav"><a href="/library/terms/whip-pan/"><small>← 이전</small>휩 팬</a><a class="next" href="/library/terms/color-temperature/"><small>다음 →</small>색온도</a></nav>
+      <p class="source">영상은 모두 Claude가 만든 HTML 애니메이션을 녹화한 것이에요. 확인 2026-12-12.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
