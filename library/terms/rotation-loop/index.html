@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="회전 · 무한 반복 (루프)(rotation · seamless loop): 회전은 물체를 축을 중심으로 돌리는 움직임, 루프는 끝 장면이 첫 장면과 같아서 이어 붙여도 티가 안 나게 반복되는 영상이에요. 비교 영상과 복사용 프롬프트.">
+  <meta name="robots" content="index,follow">
+  <title>회전 · 무한 반복 (루프) — 이렇게 쓰면 이렇게 나옵니다 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/terms/rotation-loop/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="회전 · 무한 반복 (루프) — 이렇게 쓰면 이렇게 나옵니다">
+  <meta property="og:description" content="끝나는 순간이 시작과 똑같으면, 영상이 영원히 도는 것처럼 보여요.">
+  <meta property="og:url" content="https://dechive.app/library/terms/rotation-loop/">
+  <meta property="og:image" content="https://dechive.app/library/files/terms/rotation-loop-principle.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261212d">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261212d" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/terms/">← 구도 라이브러리</a>
+      <p class="eyebrow">E13·E22 · 움직임 (모션그래픽 핵심)</p>
+      <h1>회전 · 무한 반복 (루프) <span class="en">rotation · seamless loop</span></h1>
+      <p class="lib-lead">끝나는 순간이 시작과 똑같으면, 영상이 영원히 도는 것처럼 보여요.</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term">
+
+      <div class="formula">
+        <p class="label">프롬프트 끝에 이것만 붙이세요</p>
+        <p class="say">"4초에 LP판이 정확히 두 바퀴(720도), 바깥 글자 고리는 반대로 90도 도는 끊김 없는 루프(seamless loop): 마지막 프레임 = 첫 프레임"</p>
+        <button type="button" class="copy-say" data-copy="4초에 LP판이 정확히 두 바퀴(720도), 바깥 글자 고리는 반대로 90도 도는 끊김 없는 루프(seamless loop): 마지막 프레임 = 첫 프레임">복사</button>
+      </div>
+
+      <p class="what"><b>회전 · 무한 반복 (루프)</b> = 회전은 물체를 축을 중심으로 돌리는 움직임, 루프는 끝 장면이 첫 장면과 같아서 이어 붙여도 티가 안 나게 반복되는 영상이에요.</p>
+
+      <section class="pair">
+        <figure class="stage r45"><video src="/library/files/terms/rotation-loop-principle.mp4" poster="/library/files/terms/rotation-loop-principle.jpg" class="ratio-45" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>원리</h2>
+          <p class="cap">2초마다 다시 시작해요. 위는 200도만 돌고 끝나서 &#x27;툭&#x27; 튀고, 아래는 꽃잎 하나 간격(72도)만큼 돌아 처음과 똑같아져요.</p>
+          <ul class="points"><li><b>끊기는 루프</b><span>끝 모양 ≠ 처음 모양. 반복될 때마다 튀어요.</span></li><li><b>끊김 없는 루프</b><span>360도, 또는 모양이 같아지는 각도(꽃잎 5장이면 72도)만큼만 돌려요. 속도는 일정하게(linear).</span></li></ul>
+          
+        </div>
+      </section>
+
+      <section class="pair">
+        <figure class="stage r916"><video src="/library/files/terms/rotation-loop-shorts.mp4" poster="/library/files/terms/rotation-loop-shorts.jpg" class="ratio-916" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>쇼츠에 쓰면</h2>
+          <p class="cap">&#x27;주말엔 LP 틀어 놓는 카페&#x27;. 판은 4초에 두 바퀴, 글자 고리는 반대로 천천히. 계속 반복해도 이어져요.</p>
+          <ul class="points"><li><b>쇼츠·릴스에 좋은 이유</b><span>끝과 처음이 이어지면 몇 번 돌았는지 몰라 오래 봐요.</span></li><li><b>이징은 빼기</b><span>루프 회전에 ease를 넣으면 반복마다 멈칫해요. 일정한 속도로.</span></li></ul>
+        </div>
+      </section>
+
+      <section class="use-avoid">
+        <div class="use"><h3>이럴 때 쓰세요</h3><ul><li>로딩, 배경, 로고, 매장 간판 영상</li><li>쇼츠 전체를 루프로 만들어 다시 보게 하기</li></ul></div>
+        <div class="avoid"><h3>이럴 땐 피하세요</h3><ul><li>회전 속도가 반복마다 바뀌면(이징) 멈칫해요</li><li>모든 게 돌면 어지러워요. 하나만</li></ul></div>
+      </section>
+
+      <section class="prompts">
+        <h2>직접 해 보기</h2>
+        <p class="cap">claude.ai나 Claude Code에 그대로 붙여넣으세요. 영상 파일로 받으려면 Claude Code에서 끝에 "mp4로 저장해줘"를 붙이세요. <a href="/library/motion-graphics/">자세히</a></p>
+        <details class="prompt" open><summary>원리 영상 프롬프트</summary><div class="code"><pre><code>꽃잎 5장짜리 꽃이 2초마다 반복 재생되는 애니메이션을 위아래로 비교해서 HTML/SVG로 만들어줘.
+- 위: 2초에 200도 회전 — 반복할 때 튐, 진행 막대 끝에 &#x27;툭!&#x27;
+- 아래: 2초에 72도(꽃잎 한 칸) 회전 — 끝 = 처음이라 끊김 없음
+- 일정한 속도(linear), 세로 4:5 화면</code></pre></div></details><details class="prompt"><summary>쇼츠 장면 프롬프트</summary><div class="code"><pre><code>세로 쇼츠(9:16) &#x27;주말엔 LP 틀어 놓는 카페&#x27; 루프 영상을 HTML/SVG로 만들어줘.
+- 가운데 LP판이 4초에 정확히 두 바퀴(linear), 바깥에 &#x27;OPEN · 토일 · 12-20시&#x27; 글자 고리가 반대로 90도
+- 톤암이 살짝 흔들림(4초에 정수 번)
+- 4초짜리를 반복해도 끊김 없게: t=0과 t=4가 똑같아야 함</code></pre></div></details>
+      </section>
+
+      <nav class="term-nav"><a href="/library/terms/mask-reveal/"><small>← 이전</small>마스크 리빌</a><a class="next" href="/library/terms/kinetic-typography/"><small>다음 →</small>키네틱 타이포</a></nav>
+      <p class="source">영상은 모두 Claude가 만든 HTML 애니메이션을 녹화한 것이에요. 확인 2026-12-12.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
