@@ -77,15 +77,15 @@
           <tr><td><b>정가로 치면</b></td><td>약 $0.52</td><td>약 $0.69</td><td>약 $1.18<br>약 $1.09</td></tr>
         </tbody>
       </table>
-      <div class="tip"><strong>왜 이렇게 오래 걸렸어요?</strong>Remotion은 영상을 찍을 때 쓰는 브라우저를 따로 받아 오는데, 이 Mac에서는 그 브라우저가 켜지자마자 꺼졌어요(<code>icudtl.dat not found</code> 오류). 새 폴더에서 다시 해도 똑같았어요. 두 번 다 Claude가 원인을 찾다가 다른 브라우저로 바꿔서 렌더에 성공했어요(주고받은 횟수가 35~37번으로 늘어난 이유). 제가 직접 확인해 보니 기본 렌더는 1초 만에 실패하고, <code>--chrome-mode=chrome-for-testing</code> 옵션을 붙이면 17초 만에 렌더됐어요. 다른 컴퓨터에서는 문제가 없을 수도 있어요.</div>
+      <div class="tip"><strong>왜 이렇게 오래 걸렸어요?</strong>Remotion은 영상을 찍을 때 쓰는 브라우저를 따로 받아 오는데, 이 Mac에서는 그 브라우저가 켜지자마자 꺼졌어요(<code>icudtl.dat not found</code> 오류). 새 폴더에서 다시 해도 똑같았어요. 두 번 다 Claude가 원인을 찾다가 다른 브라우저로 바꿔서 렌더에 성공했어요(주고받은 횟수가 35~37번으로 늘어난 이유). 제가 직접 확인해 보니 기본 렌더는 1초 만에 실패하고, <code>--chrome-mode=chrome-for-testing</code> 옵션을 붙이면 17초 만에 렌더됐어요. 다른 컴퓨터에서는 문제가 없을 수도 있어요.<br><br>2회차가 더 빨랐던 데는 이유가 있어요. Claude가 바로 옆에 남아 있던 1회차 폴더를 보고 같은 문제를 더 빨리 알아챘어요. 그래서 2회차 숫자는 완전히 처음 하는 경우보다 조금 유리하게 나온 값이에요.</div>
       <div class="tip"><strong>돈이 이만큼 나가나요?</strong>"정가로 치면"은 API 정가를 환산한 숫자예요. Claude 유료 구독(Pro·Max)으로 Claude Code를 쓰면 따로 청구되지 않고, 구독의 사용 한도에서 빠져요. 토큰 설명은 <a href="/library/hyperframes/">앞 글</a>에 있어요.</div>
 
       <h2><span class="step">04</span>Remotion 장단점</h2>
       <p><strong>좋은 점</strong></p>
       <ul>
-        <li><strong>손으로 고치는 화면(Studio)</strong>: 카드 문구, 색, 등장 타이밍을 Claude 없이 직접 바꿀 수 있어요.</li>
-        <li><strong>가장 많이 쓰여요</strong>: 자료·예제·질문 답이 제일 많아요.</li>
-        <li><strong>공식 Claude 스킬</strong>: 자막, 지도, 3D 등 14개 스킬이 프로젝트 폴더 안에 깔려요(Claude 전체 설정은 안 건드렸어요).</li>
+        <li><strong>손으로 고치는 화면(Studio)</strong>: 브라우저에서 영상을 보며 고치는 편집 화면이 있어요. 이번에 Claude는 카드·스티커의 문구와 타이밍을 Studio에서 바꿀 수 있게 만들었다고 보고했어요(직접 눌러 보진 않았어요).</li>
+        <li><strong>가장 자주 추천돼요</strong>: Claude로 영상 만드는 도구를 소개하는 글에 가장 자주 나와요.</li>
+        <li><strong>공식 Claude 스킬</strong>: 자막, 지도, 렌더 등 14개 스킬이 프로젝트 폴더 안에 깔려요(Claude 전체 설정은 안 건드렸어요).</li>
         <li><strong>틀로 찍어내기</strong>: 문구만 바꿔서 같은 영상을 여러 개 만드는 데 강해요.</li>
       </ul>
       <p><strong>아쉬운 점</strong></p>
@@ -93,7 +93,7 @@
         <li><strong>회사는 유료</strong>: 개인과 3명 이하 팀은 무료(상업용 포함), 그보다 큰 회사는 회사 라이선스가 필요해요.</li>
         <li><strong>설치가 무거워요</strong>: 폴더 하나에 패키지 200개 넘게 깔려요. 리액트(React) 코드라 사람이 직접 읽기엔 어려워요.</li>
         <li><strong>렌더 브라우저 문제</strong>: 이 Mac(macOS 26.5.1)에서는 두 번 다 기본 브라우저가 안 켜졌어요. 옵션 하나로 해결돼요(아래).</li>
-        <li><strong>한글 글꼴</strong>: Noto Sans KR은 불러올 파일이 너무 많아서, Claude가 굵기 하나짜리 글꼴(Jua)로 바꿨어요.</li>
+        <li><strong>한글 글꼴</strong>: 1회차는 Noto Sans KR이 불러올 파일이 많다며 Claude가 다른 글꼴(Jua)로 바꿨어요. 2회차는 Noto Sans KR로 문제없이 됐어요.</li>
       </ul>
 
       <h2><span class="step">05</span>따라 하기</h2>
