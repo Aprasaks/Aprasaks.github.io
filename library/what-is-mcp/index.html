@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="MCP가 뭔지, 스킬과 뭐가 다른지, claude.ai 커넥터와 Claude Code에서 어떻게 붙이는지.">
+  <meta name="robots" content="index,follow">
+  <title>MCP가 뭐예요? Claude를 다른 앱에 꽂는 단자 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/what-is-mcp/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="MCP가 뭐예요? Claude를 다른 앱에 꽂는 단자">
+  <meta property="og:description" content="MCP가 뭔지, 스킬과 뭐가 다른지, claude.ai 커넥터와 Claude Code에서 어떻게 붙이는지.">
+  <meta property="og:url" content="https://dechive.app/library/what-is-mcp/">
+  <meta property="og:image" content="https://dechive.app/assets/hero-thought.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213f">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261213f" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/#g-start">← 자료실 · 처음이라면</a>
+      <p class="eyebrow">STEP 3 / 3 · 처음이라면</p>
+      <h1>MCP가 뭐예요?<br><em>Claude를 다른 앱에 꽂는 단자</em></h1>
+      <p class="lib-lead">MCP는 Claude를 지메일, 노션 같은 다른 앱에 연결하는 공통 규격이에요. AI용 USB-C 단자라고 생각하면 돼요.</p>
+      <ul class="facts">
+        <li><b>읽는 시간</b>약 4분</li>
+        <li><b>확인</b>2026-12-13 · 공식 문서 기준</li>
+      </ul>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap doc">
+
+      <div class="tldr"><p class="t">바쁘면 이것만</p><ul><li>MCP = <b>Claude 같은 AI를 바깥 앱(지메일, 노션, 깃허브 등)에 연결하는 공통 규격</b>이에요. 공식 비유는 "AI용 USB-C 단자".</li><li>스킬이 <b>방법</b>을 알려 준다면, MCP는 그 앱에 <b>손이 닿게</b> 해 줘요.</li><li>claude.ai에서는 <b>커넥터(Connectors)</b>라는 이름으로 붙여요.</li></ul></div>
+
+      <h2><span class="step">01</span>MCP가 뭐예요?</h2>
+      <p><strong>Model Context Protocol</strong>의 줄임말이에요. 이름은 어렵지만 뜻은 하나예요. <strong>AI와 다른 프로그램이 대화하는 약속된 방식</strong>이에요.</p>
+      <p>USB-C를 떠올려 보세요. 충전기, 모니터, 외장하드가 단자 하나로 다 꽂히죠. MCP도 그래요. 앱마다 따로 연결법을 만들 필요 없이, MCP 규격만 맞추면 Claude에 꽂혀요. Anthropic이 만들어 공개한 표준이라 다른 AI 앱들도 같이 써요.</p>
+
+      <h2><span class="step">02</span>없으면 뭐가 안 돼요?</h2>
+      <p>Claude한테 "내 노션에 있는 회의록 정리해 줘"라고 하면, MCP가 없을 땐 Claude가 <strong>노션을 열 수가 없어요.</strong> 회의록을 복사해서 붙여 줘야 하죠. 노션을 MCP로 연결해 두면 Claude가 직접 찾아서 읽고 정리해요.</p>
+      <table class="compare">
+        <thead><tr><th></th><th>스킬</th><th>MCP</th></tr></thead>
+        <tbody>
+          <tr><td><b>하는 일</b></td><td>일하는 <b>방법</b>을 알려 줌</td><td>다른 앱에 <b>손이 닿게</b> 해 줌</td></tr>
+          <tr><td><b>비유</b></td><td>업무 매뉴얼</td><td>사무실 출입증</td></tr>
+          <tr><td><b>예</b></td><td>"보고서는 이 양식으로"</td><td>지메일·노션·깃허브 읽고 쓰기</td></tr>
+        </tbody>
+      </table>
+      <p>둘은 같이 쓸 때 제일 좋아요. MCP로 노션에 들어가고, 스킬에 적힌 양식대로 정리하는 식이에요.</p>
+
+      <h2><span class="step">03</span>어떻게 붙여요?</h2>
+      <table class="compare">
+        <thead><tr><th>어디서</th><th>어떻게</th></tr></thead>
+        <tbody>
+          <tr><td><b>claude.ai · 앱</b></td><td><b>커넥터</b>라고 불러요. 지메일·노션 같은 건 목록에서 골라 연결하고, 목록에 없는 건 Customize → Connectors → + Add → Add custom connector에 주소를 넣어요. 무료 요금제는 직접 추가하는 커넥터가 1개까지예요</td></tr>
+          <tr><td><b>Claude Code</b></td><td>터미널에서 한 줄이에요 (아래)</td></tr>
+        </tbody>
+      </table>
+<div class="cmd"><p class="cmd-label">Claude Code에서 MCP 붙이기</p><pre><code>claude mcp add &lt;이름&gt; &lt;주소&gt;</code></pre><button type="button" class="copy-say" data-copy="claude mcp add &lt;이름&gt; &lt;주소&gt;">복사</button></div><div class="cmd"><p class="cmd-label">붙은 것 확인하기</p><pre><code>claude mcp list</code></pre><button type="button" class="copy-say" data-copy="claude mcp list">복사</button></div>
+      <p>이 자료실을 만드는 우리 작업실에도 지메일과 노션이 MCP로 붙어 있어요. 그래서 "메일 찾아 줘", "노션에 정리해 줘"를 Claude가 직접 해요.</p>
+
+      <h2><span class="step">04</span>붙이기 전에 꼭</h2>
+      <div class="tip"><strong>주의</strong>MCP를 연결하면 Claude가 그 계정의 내용을 <b>읽고, 때로는 쓸 수도</b> 있어요. 필요한 앱만, 만든 곳이 분명한 것만 붙이세요. 모르는 사람이 준 주소는 넣지 마세요.</div>
+
+      <div class="three">
+        <p class="t">셋을 한 번에</p>
+        <table class="compare">
+          <thead><tr><th></th><th>한 줄로</th><th>비유</th></tr></thead>
+          <tbody>
+            <tr><td><b>오픈소스</b></td><td>설계도가 공개된 무료 프로그램</td><td>누구나 빌려 쓰는 공구</td></tr>
+            <tr><td><b>스킬</b></td><td>Claude가 꺼내 보는 일하는 방법</td><td>업무 매뉴얼</td></tr>
+            <tr><td><b>MCP</b></td><td>Claude를 다른 앱에 연결하는 규격</td><td>USB-C 단자</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <nav class="stepnav"><a href="/library/what-is-skill/">← STEP 2. 스킬이 뭐예요?</a><a href="/library/skills/">스킬 사전 보러 가기 →</a></nav>
+      <p class="source">출처: <a href="https://modelcontextprotocol.io/docs/getting-started/intro" target="_blank" rel="noopener noreferrer">MCP 공식 소개</a> · <a href="https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp" target="_blank" rel="noopener noreferrer">Claude 도움말: 커스텀 커넥터</a> · Claude Code 2.1에서 <code>claude mcp</code> 명령 직접 확인. 2026-12-13 기준이며, 바뀔 수 있어요.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>

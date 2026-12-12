@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Claude 스킬이 뭔지, SKILL.md 안에 뭐가 들었는지, 어디서 어떻게 쓰는지, 깔기 전에 뭘 확인할지.">
+  <meta name="robots" content="index,follow">
+  <title>스킬이 뭐예요? Claude에게 주는 업무 매뉴얼 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/what-is-skill/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="스킬이 뭐예요? Claude에게 주는 업무 매뉴얼">
+  <meta property="og:description" content="Claude 스킬이 뭔지, SKILL.md 안에 뭐가 들었는지, 어디서 어떻게 쓰는지, 깔기 전에 뭘 확인할지.">
+  <meta property="og:url" content="https://dechive.app/library/what-is-skill/">
+  <meta property="og:image" content="https://dechive.app/assets/hero-thought.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213f">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261213f" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/#g-start">← 자료실 · 처음이라면</a>
+      <p class="eyebrow">STEP 2 / 3 · 처음이라면</p>
+      <h1>스킬이 뭐예요?<br><em>Claude에게 주는 업무 매뉴얼</em></h1>
+      <p class="lib-lead">스킬은 Claude에게 주는 업무 매뉴얼이에요. 깔아 두면 그 일을 할 때마다 같은 방법으로, 더 잘해요.</p>
+      <ul class="facts">
+        <li><b>읽는 시간</b>약 4분</li>
+        <li><b>확인</b>2026-12-13 · 공식 문서 기준</li>
+      </ul>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap doc">
+
+      <div class="tldr"><p class="t">바쁘면 이것만</p><ul><li>스킬 = <b>Claude가 특정 일을 할 때 꺼내 보는 업무 매뉴얼</b>이에요. 폴더 하나에 <code>SKILL.md</code> 파일 하나가 기본이에요.</li><li>평소엔 이름과 한 줄 설명만 기억하고, 맞는 일이 오면 그때 매뉴얼을 펼쳐요.</li><li>claude.ai(유료 요금제), Claude Code, API에서 써요. 남이 만든 스킬은 깔기 전에 검사하세요.</li></ul></div>
+
+      <h2><span class="step">01</span>스킬이 뭐예요?</h2>
+      <p>새로 온 직원에게 "보고서는 이 양식으로, 이 순서로 써" 하고 <strong>업무 매뉴얼</strong>을 주잖아요. 스킬이 Claude에게 주는 그 매뉴얼이에요.</p>
+      <p>Claude는 원래도 똑똑하지만, 우리 회사 양식이나 특정 프로그램 쓰는 법은 몰라요. 스킬을 깔아 두면 <strong>그 일을 할 때마다 같은 방법으로, 더 잘</strong> 해요.</p>
+
+      <h2><span class="step">02</span>안에 뭐가 들어 있어요?</h2>
+      <p>폴더 하나예요. 꼭 있어야 하는 건 <code>SKILL.md</code> 파일 하나고, 맨 위에 <strong>이름(name)</strong>과 <strong>설명(description)</strong>을 적어요. 그 아래가 매뉴얼 본문이에요. 필요하면 참고 파일이나 실행할 코드를 같이 넣어요.</p>
+<div class="cmd"><p class="cmd-label">SKILL.md 예시 (이게 전부일 수도 있어요)</p><pre><code>---
+name: weekly-report
+description: 주간 보고서를 쓸 때 사용. 우리 팀 양식과 순서를 따른다.
+---
+
+# 주간 보고서 쓰는 법
+1. 맨 위에 이번 주 한 줄 요약
+2. 한 일 / 막힌 일 / 다음 주 할 일 순서
+3. 숫자는 지난주와 비교해서 적기</code></pre><button type="button" class="copy-say" data-copy="---
+name: weekly-report
+description: 주간 보고서를 쓸 때 사용. 우리 팀 양식과 순서를 따른다.
+---
+
+# 주간 보고서 쓰는 법
+1. 맨 위에 이번 주 한 줄 요약
+2. 한 일 / 막힌 일 / 다음 주 할 일 순서
+3. 숫자는 지난주와 비교해서 적기">복사</button></div>
+
+      <h2><span class="step">03</span>많이 깔면 느려지지 않아요?</h2>
+      <p>아니에요. Claude는 처음엔 <strong>스킬마다 이름과 설명만</strong> 읽어 둬요. "주간 보고서 써 줘"처럼 설명과 맞는 일이 오면 그때 본문을 펼쳐요. 책장에 매뉴얼을 꽂아 두고 제목만 보다가, 필요한 책만 꺼내는 셈이에요.</p>
+      <div class="tip"><strong>TIP</strong>그래서 스킬은 <b>설명(description)</b>이 제일 중요해요. "언제 쓰는지"가 분명해야 Claude가 알아서 꺼내요.</div>
+
+      <h2><span class="step">04</span>어디서 써요?</h2>
+      <table class="compare">
+        <thead><tr><th>어디서</th><th>어떻게</th></tr></thead>
+        <tbody>
+          <tr><td><b>claude.ai · 앱</b></td><td>스킬 폴더를 zip으로 올려요. 유료 요금제(Pro·Max·Team 등)이고 코드 실행이 켜져 있어야 해요</td></tr>
+          <tr><td><b>Claude Code</b></td><td>내 컴퓨터 <code>~/.claude/skills/</code>(나 전용)나 프로젝트의 <code>.claude/skills/</code>에 폴더를 넣어요. 플러그인으로 한 번에 깔기도 해요</td></tr>
+          <tr><td><b>API</b></td><td>개발자가 앱을 만들 때 붙여요</td></tr>
+        </tbody>
+      </table>
+      <p>한 곳에 올린 스킬이 다른 곳으로 <strong>자동으로 옮겨지지는 않아요.</strong> claude.ai에 올렸으면 Claude Code에는 따로 넣어야 해요.</p>
+      <p><strong>플러그인</strong>은 스킬 여러 개와 명령어 등을 한 꾸러미로 묶은 거예요. <a href="/library/skills/">스킬 사전</a>에 있는 것 중 상당수가 플러그인으로 깔려요.</p>
+
+      <h2><span class="step">05</span>깔기 전에 꼭</h2>
+      <div class="tip"><strong>주의</strong>스킬에는 실행되는 코드가 들어 있을 수 있어요. 남이 만든 스킬은 공식 저장소에서만 받고, 깔기 전에 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요. 뭘 깔지 모르겠으면 <a href="/library/skills/find-skills/">find-skills</a>부터 보세요.</div>
+
+      <div class="three">
+        <p class="t">셋을 한 번에</p>
+        <table class="compare">
+          <thead><tr><th></th><th>한 줄로</th><th>비유</th></tr></thead>
+          <tbody>
+            <tr><td><b>오픈소스</b></td><td>설계도가 공개된 무료 프로그램</td><td>누구나 빌려 쓰는 공구</td></tr>
+            <tr><td><b>스킬</b></td><td>Claude가 꺼내 보는 일하는 방법</td><td>업무 매뉴얼</td></tr>
+            <tr><td><b>MCP</b></td><td>Claude를 다른 앱에 연결하는 규격</td><td>USB-C 단자</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <nav class="stepnav"><a href="/library/open-source/">← STEP 1. 오픈소스가 뭐예요?</a><a href="/library/what-is-mcp/">STEP 3. MCP가 뭐예요? →</a></nav>
+      <p class="source">출처: <a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" target="_blank" rel="noopener noreferrer">Claude 문서: Agent Skills</a> · Claude Code 2.1에서 <code>claude plugin</code> 명령 직접 확인. 2026-12-13 기준이며, 바뀔 수 있어요.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>

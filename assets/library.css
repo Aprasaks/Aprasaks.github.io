@@ -328,3 +328,11 @@ button{font:inherit;cursor:pointer}
   .gwide .gsub{display:block;font-size:11.5px}
   .gwide .gcount{margin-top:4px}
 }
+.ggroup h2 small a{color:var(--gold-deep);border-bottom:1px solid currentColor;text-decoration:none}
+@media (max-width:560px){.gstep span{display:block;font-size:11.5px;line-height:1.35}.gstep b{font-size:16px}}
+.three{margin:56px 0 0;padding:20px 22px;background:#efe7d8;border-radius:12px}
+.three .t{margin:0 0 10px;font:600 13px/1 var(--sans);letter-spacing:.06em;color:var(--gold-deep)}
+.three .compare{margin:0}
+.stepnav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:36px 0 0;font:500 14px/1.5 var(--sans)}
+.stepnav a{border-bottom:1px solid var(--gold-deep)}
+.doc .cmd code{padding:0;background:none;color:inherit;font:inherit}
