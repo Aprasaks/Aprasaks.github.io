@@ -4,789 +4,168 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171714">
-  <meta name="description" content="DECHIVE 자료실 — Claude로 모션그래픽·영상 만들기. 구도 라이브러리, 도구 비교, 복사해서 쓰는 프롬프트와 실제로 만든 결과 영상.">
+  <meta name="description" content="Claude로 모션그래픽 영상 만들기. 구도·샷·앵글·카메라·움직임·전환·색·화면·편집 9개 분야, 용어 101개를 영상과 복사할 문장으로. 도구 비교 3편.">
   <meta name="robots" content="index,follow">
-  <title>영상 — Claude로 영상 만들기 | DECHIVE 자료실</title>
+  <title>모션그래픽: Claude로 영상 만들기 | DECHIVE 자료실</title>
   <link rel="canonical" href="https://dechive.app/library/video/">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:site_name" content="DECHIVE">
-  <meta property="og:title" content="영상 — Claude로 영상 만들기, 보고 따라 하기">
-  <meta property="og:description" content="복사해서 붙여넣고, 결과를 보고 따라 하면 되는 AI 실전 자료.">
+  <meta property="og:title" content="모션그래픽: 보고 골라서, Claude에게 그대로 말하기">
+  <meta property="og:description" content="분야 9개, 용어 101개, 도구 비교 3편.">
   <meta property="og:url" content="https://dechive.app/library/video/">
   <meta property="og:image" content="https://dechive.app/assets/hero-thought.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261213c">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213g">
   <link rel="stylesheet" href="/assets/site-header.css">
-  <script src="/assets/library.js?v=20261213a" defer></script>
+  <script src="/assets/library.js?v=20261213g" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero lib-hero-short">
+  <section class="lib-hero lib-hero-home">
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
     </header>
     <div class="wrap">
       <a class="crumb" href="/library/">← 자료실</a>
-      <p class="eyebrow">LIBRARY · 영상</p>
-      <h1>영상<br><em>Claude로 영상 만들기, 보고 따라 하기</em></h1>
-      <p class="lib-lead">입문 두 편, 구도 101개, 도구 비교 세 편. 영상으로 확인하고 프롬프트는 복사해서 쓰세요.</p>
-      <nav class="jump" aria-label="자료실 구역">
-        <a href="#start">처음이라면</a>
-        <a href="#terms">영상 구도 101</a>
-        <a href="#tools">도구 비교</a>
-      </nav>
+      <h1>모션그래픽<br><em>보고 골라서, Claude에게 그대로 말하기</em></h1>
+      <p class="lib-lead">말 하나에 영상 하나. 분야를 고르면 용어마다 영상과 복사할 문장이 있어요.</p>
+      <nav class="gjump" aria-label="구역 바로가기"><a href="#v-start">처음이라면</a><a href="#v-cats">분야별</a><a href="/library/terms/">전체 지도</a><a href="#tools">도구 비교</a></nav>
     </div>
   </section>
 
-  <main class="paper" id="content">
+  <main class="glass" id="content">
     <div class="wrap">
-
-      <section class="shelf" id="start">
-        <header class="shelf-head">
-          <h2>처음이라면 여기부터</h2>
-          <p>두 편만 보면 나머지가 쉬워져요.</p>
-        </header>
-        <ul class="starts">
-          <li>
-            <a href="/library/motion-graphics/">
-              <img src="/library/files/posters/motion-graphics.jpg" alt="Claude가 만든 쇼츠 오프닝 장면" loading="lazy">
-              <span class="n">1</span>
-              <h3>Claude로 영상 만들기: 모션그래픽이 뭔지부터</h3>
-              <p>Claude는 영상을 그리지 않고 설계해요. mp4 받는 법과 부탁하는 공식까지.</p>
-            </a>
-          </li>
-          <li>
-            <a href="/library/open-source/">
-              <div class="art art-tools" aria-hidden="true"><span>HyperFrames</span><span>Remotion</span><span>GSAP</span><span>Manim</span></div>
-              <span class="n">2</span>
-              <h3>오픈소스가 뭐예요? Claude한테 공구 쥐여 주기</h3>
-              <p>공짜인데 조건이 있는 이유, 그리고 Claude가 쓰는 대표 공구 4개.</p>
-            </a>
-          </li>
-        </ul>
-      </section>
-
-      <section class="shelf" id="terms">
-        <header class="shelf-head">
-          <h2>영상 구도 라이브러리 <span class="count">101 / 101</span></h2>
-          <p>이렇게 쓰면 이렇게 나옵니다. 말 하나에 영상 하나.</p>
-          <a class="more" href="/library/terms/">101개 전체 지도 →</a>
-        </header>
-        <div class="tile-groups">
-        <!-- TERMS-TILES -->
-        <nav class="tg-nav" aria-label="묶음 바로가기"><a href="#t-A"><b>A</b>화면 구성<em>14/14</em></a><a href="#t-B"><b>B</b>샷 크기<em>7/7</em></a><a href="#t-C"><b>C</b>앵글<em>8/8</em></a><a href="#t-D"><b>D</b>카메라 움직임<em>13/13</em></a><a href="#t-E"><b>E</b>움직임<em>24/24</em></a><a href="#t-F"><b>F</b>장면 전환<em>11/11</em></a><a href="#t-G"><b>G</b>색과 빛<em>11/11</em></a><a href="#t-H"><b>H</b>화면 비율과 레이아웃<em>6/6</em></a><a href="#t-I"><b>I</b>리듬과 편집<em>7/7</em></a></nav>
-        <div class="tile-group" id="t-A">
-          <h3 class="tg-head"><span class="letter">A</span>화면 구성 (구도)<small>어디에 놓을까</small><em>14 / 14</em></h3>
-          <ul class="tiles">
-            <li class="tile">
-              <a href="/library/terms/rule-of-thirds/">
-                <video data-src="/library/files/terms/thirds-preview.mp4" poster="/library/files/terms/thirds-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A01</span>
-                <h3>3분할 구도</h3>
-                <p>주인공은 3분할 선이 만나는 점에, 자막은 반대쪽 빈 공간에</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/symmetry/">
-                <video data-src="/library/files/terms/symmetry-preview.mp4" poster="/library/files/terms/symmetry-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A02</span>
-                <h3>대칭</h3>
-                <p>정면에서 가운데 세로줄 기준 좌우 대칭(symmetry) 구도로, 문은 정확히 가운데</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/golden-spiral/">
-                <video data-src="/library/files/terms/golden-spiral-preview.mp4" poster="/library/files/terms/golden-spiral-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A03</span>
-                <h3>황금 나선</h3>
-                <p>황금비(1:1.618) 화면을 정사각형으로 나눈 황금 나선(golden spiral)이 감겨 들어가는 점, 오른쪽 아래 약 72% 지점에 커피잔을 두는 구도로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/leading-lines/">
-                <video data-src="/library/files/terms/leading-lines-preview.mp4" poster="/library/files/terms/leading-lines-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A04</span>
-                <h3>유도선</h3>
-                <p>길과 가로등 줄이 주인공 쪽 한 점으로 모이는 유도선(leading lines) 구도로, 주인공은 그 끝에</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/frame-within-frame/">
-                <video data-src="/library/files/terms/frame-within-frame-preview.mp4" poster="/library/files/terms/frame-within-frame-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A05</span>
-                <h3>프레임 속 프레임</h3>
-                <p>문 밖에서 문틀 너머로 들여다보는 프레임 속 프레임(frame within a frame) 구도로, 주인공은 문틀 한가운데</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/negative-space/">
-                <video data-src="/library/files/terms/negative-space-preview.mp4" poster="/library/files/terms/negative-space-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A06</span>
-                <h3>여백</h3>
-                <p>주인공은 작게 한쪽에 두고, 화면의 3분의 2는 단색 배경으로 비워 둔(negative space) 차분한 구도로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/diagonal/">
-                <video data-src="/library/files/terms/diagonal-preview.mp4" poster="/library/files/terms/diagonal-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A07</span>
-                <h3>대각선 구도</h3>
-                <p>주인공이 왼쪽 아래에서 오른쪽 위로 화면 대각선을 따라 올라가는 대각선 구도(diagonal composition)로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/headroom-lead-room/">
-                <video data-src="/library/files/terms/headroom-lead-room-preview.mp4" poster="/library/files/terms/headroom-lead-room-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A08–09</span>
-                <h3>머리 위 공간 · 시선 쪽 여백</h3>
-                <p>머리 위는 손가락 한두 개만큼만 비우고(headroom), 사람이 보는 쪽에 화면의 3분의 2를 비워 두는(lead room) 구도로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/depth-layers/">
-                <video data-src="/library/files/terms/depth-layers-preview.mp4" poster="/library/files/terms/depth-layers-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A10</span>
-                <h3>전경·중경·배경</h3>
-                <p>전경에 흐린 꽃, 중경에 주인공, 배경에 창밖 세 겹(foreground, midground, background) 구도로, 전경은 크게 흐리게</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/pattern-break/">
-                <video data-src="/library/files/terms/pattern-break-preview.mp4" poster="/library/files/terms/pattern-break-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A11</span>
-                <h3>반복과 깨기</h3>
-                <p>같은 물건 9개를 3×3으로 반복하고 딱 하나만 색을 다르게 바꿔 살짝 커지게 하는 반복 깨기(break the pattern) 구도로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/scale-contrast/">
-                <video data-src="/library/files/terms/scale-contrast-preview.mp4" poster="/library/files/terms/scale-contrast-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A12</span>
-                <h3>크기 대비</h3>
-                <p>주인공 하나는 화면 폭의 40% 크기로 가운데, 나머지는 그 3분의 1 크기로 양옆 아래에 두는 크기 대비(scale contrast) 구도로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/rule-of-odds/">
-                <video data-src="/library/files/terms/rule-of-odds-preview.mp4" poster="/library/files/terms/rule-of-odds-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A13</span>
-                <h3>홀수 법칙</h3>
-                <p>물건은 3개(홀수)를 삼각형으로 살짝 겹쳐 놓는 홀수 법칙(rule of odds) 배치로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/visual-balance/">
-                <video data-src="/library/files/terms/visual-balance-preview.mp4" poster="/library/files/terms/visual-balance-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">A14</span>
-                <h3>시각적 무게 균형</h3>
-                <p>왼쪽 아래에 크고 차분한 주인공을 두고, 오른쪽 위에 작지만 진한 빨간색 포인트 하나를 둬서 대각선으로 무게를 맞추는 비대칭 균형(asymmetrical balance) 구도로</p>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="tile-group" id="t-B">
-          <h3 class="tg-head"><span class="letter">B</span>샷 크기<small>얼마나 가까이</small><em>7 / 7</em></h3>
-          <ul class="tiles">
-            <li class="tile">
-              <a href="/library/terms/extreme-wide/">
-                <video data-src="/library/files/terms/extreme-wide-preview.mp4" poster="/library/files/terms/extreme-wide-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">B01</span>
-                <h3>익스트림 와이드</h3>
-                <p>사람은 화면 높이의 3% 정도로 아주 작게, 산·하늘·들판이 화면을 가득 채우는 익스트림 와이드 샷(extreme wide shot)으로, 사람 얼굴에서 시작해 3초 동안 감속하며 크게 물러나며</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/shot-size/">
-                <video data-src="/library/files/terms/shot-size-preview.mp4" poster="/library/files/terms/shot-size-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">B02–04</span>
-                <h3>샷 크기 3단계</h3>
-                <p>와이드 → 미디엄 → 클로즈업 순서로 컷을 나눠서</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/extreme-closeup-detail/">
-                <video data-src="/library/files/terms/extreme-closeup-detail-preview.mp4" poster="/library/files/terms/extreme-closeup-detail-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">B05–06</span>
-                <h3>익스트림 클로즈업 · 디테일 샷</h3>
-                <p>풀 샷 → 김 나는 커피잔만 가득한 디테일 샷(detail shot) → 눈과 입만 가득한 익스트림 클로즈업(extreme close-up) 순서로 컷</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/two-shot-over-shoulder/">
-                <video data-src="/library/files/terms/two-shot-over-shoulder-preview.mp4" poster="/library/files/terms/two-shot-over-shoulder-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">B07–06</span>
-                <h3>투샷 · 어깨 너머</h3>
-                <p>대화 장면은 처음 투샷(two shot)으로 둘의 위치를 보여 준 뒤, 듣는 사람의 뒷머리와 어깨를 화면 한쪽 아래에 크게 걸고 말하는 사람 얼굴을 반대쪽에 두는 어깨 너머 샷(over-the-shoulder shot)으로 번갈아</p>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="tile-group" id="t-C">
-          <h3 class="tg-head"><span class="letter">C</span>앵글<small>어디서 볼까</small><em>8 / 8</em></h3>
-          <ul class="tiles">
-            <li class="tile">
-              <a href="/library/terms/eye-level-pov/">
-                <video data-src="/library/files/terms/eye-level-pov-preview.mp4" poster="/library/files/terms/eye-level-pov-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">C01–07</span>
-                <h3>눈높이 · 1인칭 시점</h3>
-                <p>주인공의 손이 화면 아래 양쪽에서 메뉴판을 들고 있고, 걸음에 맞춰 화면이 살짝 흔들리는 1인칭 시점(POV shot)으로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/low-high-angle/">
-                <video data-src="/library/files/terms/angle-preview.mp4" poster="/library/files/terms/angle-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">C02–03</span>
-                <h3>로우 앵글 vs 하이 앵글</h3>
-                <p>카메라는 낮은 곳에서 올려다보는 로우 앵글로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/top-down/">
-                <video data-src="/library/files/terms/top-down-preview.mp4" poster="/library/files/terms/top-down-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">C04</span>
-                <h3>탑뷰</h3>
-                <p>카메라는 바로 위에서 수직으로 내려다보는 탑뷰(flat lay)로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/dutch-angle/">
-                <video data-src="/library/files/terms/dutch-angle-preview.mp4" poster="/library/files/terms/dutch-angle-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">C05</span>
-                <h3>더치 앵글 (기울이기)</h3>
-                <p>카메라를 옆으로 15도 기울인 더치 앵글(dutch angle)로, 살짝 흔들리게</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/isometric/">
-                <video data-src="/library/files/terms/isometric-preview.mp4" poster="/library/files/terms/isometric-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">C08</span>
-                <h3>아이소메트릭</h3>
-                <p>가게들을 아이소메트릭(isometric) 시점으로, 바닥 선은 좌우 30도로 기울고 멀어져도 크기가 줄지 않게, 윗면·왼면·오른면을 밝음·중간·어두움 세 톤으로 칠해서 하나씩 톡 튀어나오게</p>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="tile-group" id="t-D">
-          <h3 class="tg-head"><span class="letter">D</span>카메라 움직임<small>어떻게 움직일까</small><em>13 / 13</em></h3>
-          <ul class="tiles">
-            <li class="tile">
-              <a href="/library/terms/zoom-vs-dolly/">
-                <video data-src="/library/files/terms/zoom-vs-dolly-preview.mp4" poster="/library/files/terms/zoom-vs-dolly-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">D01–02</span>
-                <h3>줌 vs 돌리</h3>
-                <p>줌 말고 카메라가 천천히 다가가는 돌리 인(push in)으로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/pan-tilt/">
-                <video data-src="/library/files/terms/pan-tilt-preview.mp4" poster="/library/files/terms/pan-tilt-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">D03–04</span>
-                <h3>팬 · 틸트</h3>
-                <p>카메라는 고정하고 간판에서 출입문 앞 사장님까지 3초 동안 천천히 내려가는 틸트 다운(tilt down), 이어서 창문에서 바리스타까지 좌우로 훑는 팬(pan)</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/tracking-crane/">
-                <video data-src="/library/files/terms/tracking-crane-preview.mp4" poster="/library/files/terms/tracking-crane-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">D05–06</span>
-                <h3>트래킹 · 크레인</h3>
-                <p>걷는 사람 옆에서 같은 속도로 따라가 사람은 화면 가운데에 있고 건물들이 뒤로 흘러가는 트래킹(tracking shot), 이어서 카메라가 위로 올라가며 넓어져 &#x27;토요 장터&#x27; 간판이 드러나는 크레인 업(crane up)</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/orbit/">
-                <video data-src="/library/files/terms/orbit-preview.mp4" poster="/library/files/terms/orbit-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">D07</span>
-                <h3>오빗</h3>
-                <p>제품은 가운데 고정, 카메라가 주변을 천천히 한 바퀴 도는 오빗(orbit 360)으로, 뒤 배경은 반대 방향으로 흐르게</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/dolly-zoom/">
-                <video data-src="/library/files/terms/dolly-zoom-preview.mp4" poster="/library/files/terms/dolly-zoom-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">D08</span>
-                <h3>돌리 줌 (버티고)</h3>
-                <p>주인공 크기는 그대로 두고 배경만 쭉 커지는 돌리 줌(dolly zoom, vertigo): 카메라는 뒤로, 렌즈는 줌 인을 동시에</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/handheld-locked-off/">
-                <video data-src="/library/files/terms/handheld-locked-off-preview.mp4" poster="/library/files/terms/handheld-locked-off-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">D09–13</span>
-                <h3>핸드헬드 · 고정 카메라</h3>
-                <p>손에 든 것처럼 화면 위치가 ±20px, 기울기가 ±1도 정도로 불규칙하게 천천히 흔들리는 핸드헬드(handheld) 카메라: 빠르기가 다른 사인 곡선 3개를 더해서</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/snap-zoom/">
-                <video data-src="/library/files/terms/snap-zoom-preview.mp4" poster="/library/files/terms/snap-zoom-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">D10</span>
-                <h3>스냅 줌</h3>
-                <p>0.15초 만에 얼굴로 확 당겨지는 스냅 줌(snap zoom, crash zoom), 멈출 때 0.4초 흔들림과 하얀 번쩍임</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/rack-focus/">
-                <video data-src="/library/files/terms/rack-focus-preview.mp4" poster="/library/files/terms/rack-focus-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">D11</span>
-                <h3>초점 이동 (랙 포커스)</h3>
-                <p>앞의 반지 상자에 맞춰져 있던 초점이 1초 동안 뒤의 사람으로 옮겨 가는 초점 이동(rack focus): 앞은 점점 흐려지고 뒤는 점점 선명하게</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/ken-burns/">
-                <video data-src="/library/files/terms/ken-burns-preview.mp4" poster="/library/files/terms/ken-burns-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">D12</span>
-                <h3>켄 번스 효과</h3>
-                <p>사진 한 장을 7초 동안 아주 천천히 확대하며 주인공 쪽으로 옮겨 가는 켄 번스 효과(Ken Burns)로</p>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="tile-group" id="t-E">
-          <h3 class="tg-head"><span class="letter">E</span>움직임 (모션그래픽 핵심)<small></small><em>24 / 24</em></h3>
-          <ul class="tiles">
-            <li class="tile">
-              <a href="/library/terms/easing/">
-                <video data-src="/library/files/terms/easing-preview.mp4" poster="/library/files/terms/easing-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E01</span>
-                <h3>이징</h3>
-                <p>움직임은 전부 ease-in-out으로, 강조할 것 하나만 bounce로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/ease-in-out/">
-                <video data-src="/library/files/terms/ease-in-out-preview.mp4" poster="/library/files/terms/ease-in-out-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E02</span>
-                <h3>이즈 인 vs 이즈 아웃</h3>
-                <p>화면에 들어오는 알림 카드는 0.7초 ease-out(빠르게 와서 부드럽게 멈춤), 나갈 때는 0.6초 ease-in(천천히 출발해 빠르게 사라짐)으로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/elastic-overshoot/">
-                <video data-src="/library/files/terms/elastic-overshoot-preview.mp4" poster="/library/files/terms/elastic-overshoot-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E03–04</span>
-                <h3>엘라스틱 · 오버슈트</h3>
-                <p>할인 스티커는 1.6초 엘라스틱(elastic)으로 띠용띠용 커지며 붙고, 아래 버튼은 0.6초 오버슈트(overshoot, back easing)로 살짝 지나쳤다 제자리에</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/stagger/">
-                <video data-src="/library/files/terms/stagger-preview.mp4" poster="/library/files/terms/stagger-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E05</span>
-                <h3>스태거</h3>
-                <p>목록은 0.12초씩 시차를 두고 하나씩 차례로(stagger) 등장하게</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/anticipation-squash/">
-                <video data-src="/library/files/terms/anticipation-squash-preview.mp4" poster="/library/files/terms/anticipation-squash-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E06–07</span>
-                <h3>예비 동작 · 찌그러짐과 늘어남</h3>
-                <p>뛰기 전에 납작하게 움츠리는 예비 동작(anticipation), 뛸 때는 세로로 늘어나고 착지할 때는 납작하게 찌그러졌다가 출렁이며 돌아오는(squash and stretch) 말랑한 움직임으로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/follow-through/">
-                <video data-src="/library/files/terms/follow-through-preview.mp4" poster="/library/files/terms/follow-through-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E08</span>
-                <h3>따라오는 움직임</h3>
-                <p>캐릭터 몸은 0.9초에 딱 멈추고, 더듬이·팔은 그 뒤 약 1초 동안 앞으로 휘청 넘어갔다가 점점 약하게 출렁이며 멈추는 따라오는 움직임(follow-through): 달릴 땐 뒤로 젖혀지기</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/parallax/">
-                <video data-src="/library/files/terms/parallax-preview.mp4" poster="/library/files/terms/parallax-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E09</span>
-                <h3>패럴랙스</h3>
-                <p>배경을 4겹으로 나눠 먼 것은 느리게, 가까운 것은 빠르게(parallax) 움직이게</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/morph/">
-                <video data-src="/library/files/terms/morph-preview.mp4" poster="/library/files/terms/morph-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E10</span>
-                <h3>모프 (형태 변형)</h3>
-                <p>동그라미 → 하트 → 별이 0.8초씩 끊김 없이 녹아서 바뀌는 모프(shape morphing): 세 모양을 같은 개수(120개)의 점으로 그리고 점끼리 위치와 색을 이어서 보간</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/mask-reveal/">
-                <video data-src="/library/files/terms/mask-reveal-preview.mp4" poster="/library/files/terms/mask-reveal-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E11</span>
-                <h3>마스크 리빌</h3>
-                <p>글자는 페이드 말고 보이지 않는 줄 아래에서 솟아오르는 마스크 리빌로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/motion-path/">
-                <video data-src="/library/files/terms/motion-path-preview.mp4" poster="/library/files/terms/motion-path-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E12</span>
-                <h3>경로 따라 이동</h3>
-                <p>미리 그린 곡선 경로(SVG path)를 따라 종이비행기가 3초 동안 이동하고, 머리는 항상 길의 방향을 향하며(auto-orient), 지나온 길은 선으로 그려지는 경로 따라 이동(motion path)</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/rotation-loop/">
-                <video data-src="/library/files/terms/rotation-loop-preview.mp4" poster="/library/files/terms/rotation-loop-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E13–22</span>
-                <h3>회전 · 무한 반복 (루프)</h3>
-                <p>4초에 LP판이 정확히 두 바퀴(720도), 바깥 글자 고리는 반대로 90도 도는 끊김 없는 루프(seamless loop): 마지막 프레임 = 첫 프레임</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/timing/">
-                <video data-src="/library/files/terms/timing-preview.mp4" poster="/library/files/terms/timing-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E14</span>
-                <h3>속도감 (타이밍)</h3>
-                <p>가벼운 탁구공은 0.35초 만에 떨어져 여러 번 통통 튀고, 무거운 볼링공은 1.1초에 걸쳐 떨어져 거의 안 튀고 바닥이 쿵 흔들리는 타이밍(timing) 차이로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/kinetic-typography/">
-                <video data-src="/library/files/terms/kinetic-typography-preview.mp4" poster="/library/files/terms/kinetic-typography-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E15</span>
-                <h3>키네틱 타이포</h3>
-                <p>문장을 단어 단위로 나눠 말하는 박자에 맞춰 하나씩 움직이는 키네틱 타이포로, 핵심 단어는 크게 도장 찍듯</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/typewriter/">
-                <video data-src="/library/files/terms/typewriter-preview.mp4" poster="/library/files/terms/typewriter-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E16</span>
-                <h3>타자기 효과</h3>
-                <p>글자는 한 자씩 써지는 타자기 효과로, 한글은 ㄱ→가→각처럼 자모 단위로 조립되고 깜빡이는 커서</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/count-up/">
-                <video data-src="/library/files/terms/count-up-preview.mp4" poster="/library/files/terms/count-up-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E17</span>
-                <h3>숫자 올라가기</h3>
-                <p>숫자는 0부터 목표 값까지 2초 동안 올라가는 카운트업(count up)으로, 끝에서 천천히 멈추게(ease-out), 쉼표 넣고 자릿수 폭 고정</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/line-drawing/">
-                <video data-src="/library/files/terms/line-drawing-preview.mp4" poster="/library/files/terms/line-drawing-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E18</span>
-                <h3>선 그려지기</h3>
-                <p>선 그림을 펜이 지나가듯 한 획씩 그려지게(stroke animation, line drawing), 획마다 시차를 두고</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/pop/">
-                <video data-src="/library/files/terms/pop-preview.mp4" poster="/library/files/terms/pop-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E19</span>
-                <h3>팝</h3>
-                <p>배지는 0에서 1.2배로 넘쳤다가 1배로 돌아오는 팝(back easing, overshoot)으로, 살짝 찌그러지며 등장</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/wiggle-float/">
-                <video data-src="/library/files/terms/wiggle-float-preview.mp4" poster="/library/files/terms/wiggle-float-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E20–21</span>
-                <h3>흔들기 · 떠다니기</h3>
-                <p>알림 종은 2초마다 0.8초씩 좌우로 부르르 흔들리고(wiggle), 카드는 위아래로 천천히 떠다니게(float) 그림자도 같이 커졌다 작아지게</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/particles/">
-                <video data-src="/library/files/terms/particles-preview.mp4" poster="/library/files/terms/particles-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E23</span>
-                <h3>입자 효과</h3>
-                <p>제목이 톡 튀어나오는 순간 양쪽 아래에서 색종이가 터져 올라갔다 중력으로 떨어지고(confetti), 주변에 반짝이가 깜빡이는 입자 효과로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/shadow-depth/">
-                <video data-src="/library/files/terms/shadow-depth-preview.mp4" poster="/library/files/terms/shadow-depth-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">E24</span>
-                <h3>그림자로 깊이 만들기</h3>
-                <p>상자가 떠오를수록 바닥 그림자는 제자리에서 작아지고(폭 -30%) 더 흐려지고(blur 4→20) 더 연해지는(35%→15%) 그림자 깊이(drop shadow elevation) 표현으로</p>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="tile-group" id="t-F">
-          <h3 class="tg-head"><span class="letter">F</span>장면 전환<small>어떻게 넘길까</small><em>11 / 11</em></h3>
-          <ul class="tiles">
-            <li class="tile">
-              <a href="/library/terms/transitions/">
-                <video data-src="/library/files/terms/transitions-preview.mp4" poster="/library/files/terms/transitions-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">F01–05</span>
-                <h3>전환 3종: 컷 · 페이드 · 푸시</h3>
-                <p>장면 사이는 기본은 컷, 시간이 흐를 땐 검정 페이드, 다음 항목으로 넘길 땐 옆으로 미는 푸시 전환으로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/dissolve-wipe-circle/">
-                <video data-src="/library/files/terms/dissolve-wipe-circle-preview.mp4" poster="/library/files/terms/dissolve-wipe-circle-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">F03–10</span>
-                <h3>디졸브 · 와이프 · 원형 리빌</h3>
-                <p>다음 장면은 창문 불빛에서 원이 커지며 열리는 원형 리빌(circle reveal) 전환으로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/zoom-blur-transition/">
-                <video data-src="/library/files/terms/zoom-blur-transition-preview.mp4" poster="/library/files/terms/zoom-blur-transition-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">F06–11</span>
-                <h3>줌 전환 · 블러 전환</h3>
-                <p>가게 출입문을 향해 0.4초 동안 가속하며 확대(+흐림) → 가게 안 장면이 3배 확대·흐린 상태에서 0.6초 동안 감속하며 제자리로 돌아오는 줌 전환(zoom transition)</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/match-cut/">
-                <video data-src="/library/files/terms/match-cut-preview.mp4" poster="/library/files/terms/match-cut-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">F07</span>
-                <h3>매치 컷</h3>
-                <p>도넛과 달을 화면의 같은 위치, 같은 크기로 맞춘 매치 컷(match cut): 도넛이 천천히 커지다가 그 크기 그대로 달로 컷, 달은 천천히 작아짐</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/whip-pan/">
-                <video data-src="/library/files/terms/whip-pan-preview.mp4" poster="/library/files/terms/whip-pan-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">F08</span>
-                <h3>휩 팬</h3>
-                <p>두 장면을 옆으로 이어 붙이고 0.35초 만에 옆 장면으로 확 미끄러지게, 움직이는 동안만 가로 모션 블러(blur)가 세게 걸리는 휩 팬(whip pan) 전환</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/glitch/">
-                <video data-src="/library/files/terms/glitch-preview.mp4" poster="/library/files/terms/glitch-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">F09</span>
-                <h3>글리치</h3>
-                <p>장면이 바뀌는 순간 0.4초 동안 글자가 빨강·하늘색으로 좌우 갈라지고(RGB split) 가로 띠 7개가 제각각 좌우로 밀리는 글리치(glitch) 전환, 가운데에서 가장 세게</p>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="tile-group" id="t-G">
-          <h3 class="tg-head"><span class="letter">G</span>색과 빛<small>어떤 분위기로</small><em>11 / 11</em></h3>
-          <ul class="tiles">
-            <li class="tile">
-              <a href="/library/terms/color-temperature/">
-                <video data-src="/library/files/terms/color-temperature-preview.mp4" poster="/library/files/terms/color-temperature-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">G01</span>
-                <h3>색온도</h3>
-                <p>화면 전체 색온도는 따뜻한 주황빛(warm)으로, 스탠드 불빛이 퍼지게</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/complementary-monotone/">
-                <video data-src="/library/files/terms/complementary-monotone-preview.mp4" poster="/library/files/terms/complementary-monotone-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">G02–03</span>
-                <h3>보색 대비 · 단색</h3>
-                <p>주인공이 분홍·빨강이면 배경은 그 보색인 민트·초록 계열로 깔아 주인공이 튀어나오는 보색 대비(complementary colors) 배색으로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/gradient-glass/">
-                <video data-src="/library/files/terms/gradient-glass-preview.mp4" poster="/library/files/terms/gradient-glass-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">G04–11</span>
-                <h3>그라데이션 배경 · 글래스모피즘</h3>
-                <p>크게 흐린 색 덩어리 4개(분홍·파랑·노랑·민트)가 천천히 떠다니는 그라데이션 배경 위에, 뒤를 한 번 더 흐리게 비추는 반투명 흰 유리 카드(glassmorphism)와 얇은 흰 테두리</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/high-low-key/">
-                <video data-src="/library/files/terms/high-low-key-preview.mp4" poster="/library/files/terms/high-low-key-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">G05</span>
-                <h3>하이 키 · 로우 키</h3>
-                <p>화면 대부분을 어둡게 누르고 스탠드 한 곳만 빛이 퍼지는 로우 키(low key) 조명으로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/backlight-glow/">
-                <video data-src="/library/files/terms/backlight-glow-preview.mp4" poster="/library/files/terms/backlight-glow-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">G06–07</span>
-                <h3>역광 · 윤곽 빛 · 빛 번짐</h3>
-                <p>노을 지는 해가 사람 바로 뒤에 있는 역광(backlight): 사람은 거의 검은 실루엣, 테두리에 얇은 노란 윤곽 빛(rim light), 해 주변은 크게 흐린 빛 번짐(bloom, glow)</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/vignette/">
-                <video data-src="/library/files/terms/vignette-preview.mp4" poster="/library/files/terms/vignette-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">G08</span>
-                <h3>비네팅</h3>
-                <p>가장자리를 둥글게 어둡게 하는 비네팅(vignette)을 살짝 넣어 가운데로 시선이 모이게</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/film-grain/">
-                <video data-src="/library/files/terms/film-grain-preview.mp4" poster="/library/files/terms/film-grain-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">G09</span>
-                <h3>필름 질감</h3>
-                <p>매 프레임 바뀌는 자잘한 입자(film grain, feTurbulence) 20%, 살짝 바랜 세피아 색, 가장자리 어둡게, 미세한 밝기 깜빡임, 가끔 세로 긁힘과 먼지 점을 얹은 필름 질감</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/accent-color/">
-                <video data-src="/library/files/terms/accent-color-preview.mp4" poster="/library/files/terms/accent-color-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">G10</span>
-                <h3>포인트 컬러</h3>
-                <p>배경과 다른 요소는 회색조로 낮추고 주인공 하나만 진한 빨강으로 남기는 포인트 컬러(accent color)로</p>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="tile-group" id="t-H">
-          <h3 class="tg-head"><span class="letter">H</span>화면 비율과 레이아웃<small>어떤 판에</small><em>6 / 6</em></h3>
-          <ul class="tiles">
-            <li class="tile">
-              <a href="/library/terms/aspect-ratio/">
-                <video data-src="/library/files/terms/aspect-ratio-preview.mp4" poster="/library/files/terms/aspect-ratio-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">H01</span>
-                <h3>화면 비율</h3>
-                <p>세로 9:16(1080×1920) 화면으로, 주인공은 가운데 세로로 꽉 차게</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/safe-zone/">
-                <video data-src="/library/files/terms/safe-zone-preview.mp4" poster="/library/files/terms/safe-zone-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">H02</span>
-                <h3>안전 영역</h3>
-                <p>글자와 주인공은 안전 영역 안에: 위 250px, 아래 420px, 오른쪽 180px은 비워 두기 (1080×1920 기준)</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/split-screen/">
-                <video data-src="/library/files/terms/split-screen-preview.mp4" poster="/library/files/terms/split-screen-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">H03</span>
-                <h3>분할 화면</h3>
-                <p>화면을 위아래 반으로 나눈 분할 화면(split screen): 위는 엄마, 아래는 나, 가운데 흰 선, 두 칸이 위·아래에서 밀려 들어오게</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/letterbox/">
-                <video data-src="/library/files/terms/letterbox-preview.mp4" poster="/library/files/terms/letterbox-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">H04</span>
-                <h3>레터박스</h3>
-                <p>위아래 검은 띠로 2.39:1 영화 비율을 만드는 레터박스(letterbox, cinematic bars)를 1초 동안 닫히듯 들어오게, 띠 위에는 자간 넓은 작은 글씨</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/grid-layout/">
-                <video data-src="/library/files/terms/grid-layout-preview.mp4" poster="/library/files/terms/grid-layout-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">H05</span>
-                <h3>그리드 (줄 맞추기)</h3>
-                <p>카드 6개를 같은 크기로 2열(또는 3열) 그리드(grid layout)에 맞추고, 칸 사이 간격과 바깥 여백을 모두 같게</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/lower-third/">
-                <video data-src="/library/files/terms/lower-third-preview.mp4" poster="/library/files/terms/lower-third-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">H06</span>
-                <h3>자막 위치 (로워 서드)</h3>
-                <p>이름표는 화면 하단 3분의 1 왼쪽에서 미끄러져 들어오는 로워 서드(lower third)로: 진한 바탕, 노란 세로줄, 이름 크게 + 직함 작게</p>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="tile-group" id="t-I">
-          <h3 class="tg-head"><span class="letter">I</span>리듬과 편집<small>어떻게 붙일까</small><em>7 / 7</em></h3>
-          <ul class="tiles">
-            <li class="tile">
-              <a href="/library/terms/3-second-hook/">
-                <video data-src="/library/files/terms/3-second-hook-preview.mp4" poster="/library/files/terms/3-second-hook-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">I01</span>
-                <h3>3초 훅</h3>
-                <p>첫 1초에 결과 장면과 질문 자막을 먼저 보여주고(훅), 설명은 그다음에</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/beat-sync/">
-                <video data-src="/library/files/terms/beat-sync-preview.mp4" poster="/library/files/terms/beat-sync-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">I02</span>
-                <h3>박자 맞추기</h3>
-                <p>120BPM 음악에 맞춰 정확히 0.5초마다 메뉴 카드를 바꾸고, 바뀌는 순간 카드가 6% 톡 커졌다 돌아오며 아주 짧게 번쩍이는 박자 맞추기(cut on the beat)</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/slow-motion-fast-forward/">
-                <video data-src="/library/files/terms/slow-motion-fast-forward-preview.mp4" poster="/library/files/terms/slow-motion-fast-forward-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">I03</span>
-                <h3>슬로모션 · 빨리감기</h3>
-                <p>오픈 준비 2시간은 시계 바늘이 빙글빙글 도는 빨리감기(fast forward) 3.5초로, 커피 첫 방울이 떨어져 튀는 1초는 4배 느린 슬로모션(slow motion) 4초로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/freeze-frame/">
-                <video data-src="/library/files/terms/freeze-frame-preview.mp4" poster="/library/files/terms/freeze-frame-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">I04</span>
-                <h3>정지 화면 (프리즈 프레임)</h3>
-                <p>가장 높은 순간에 1.5초 정지 화면(freeze frame): 하얗게 번쩍 → 살짝 어둡게 → 일시정지 표시와 설명표 → 다시 재생</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/repetition-variation/">
-                <video data-src="/library/files/terms/repetition-variation-preview.mp4" poster="/library/files/terms/repetition-variation-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">I05</span>
-                <h3>반복과 변주</h3>
-                <p>월~금 다섯 장면을 같은 카메라 위치·같은 크기·같은 자막 자리로 1.2초씩 반복하고(repetition), 바뀌는 건 메뉴 하나, 마지막 금요일만 다른 메뉴로 톡 커지는 변주(variation)로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/before-after/">
-                <video data-src="/library/files/terms/before-after-preview.mp4" poster="/library/files/terms/before-after-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">I06</span>
-                <h3>전·후 비교</h3>
-                <p>같은 각도의 전·후 장면을 세로 선이 왼쪽에서 오른쪽으로 지나가며 바꾸는 슬라이더(wipe) 비교로</p>
-              </a>
-            </li>
-            <li class="tile">
-              <a href="/library/terms/end-card/">
-                <video data-src="/library/files/terms/end-card-preview.mp4" poster="/library/files/terms/end-card-principle.jpg" muted loop playsinline preload="none"></video>
-                <span class="tile-id">I07</span>
-                <h3>끝 화면</h3>
-                <p>마지막 2초는 끝 화면(end card)으로: &#x27;도움 됐다면&#x27; 한 줄 + 저장·좋아요·다음 편 아이콘이 차례로 톡 튀어나오게</p>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <!-- /TERMS-TILES -->
+      <section class="ggroup" id="v-start">
+        <h2>처음이라면 <small>이것 하나 먼저</small></h2>
+        <div class="ggrid">
+          <a class="gpanel gwide" href="/library/motion-graphics/">
+            <span class="gimg"><img src="/library/files/posters/motion-graphics.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">모션그래픽이 뭐예요?</span>
+              <span class="gsub">Claude로 첫 영상 하나 끝까지, mp4 받는 법까지</span>
+            </span>
+          </a>
         </div>
       </section>
 
-      <section class="shelf" id="tools">
-        <header class="shelf-head">
-          <h2>도구 비교</h2>
-          <p>같은 장면을 새로 켠 Claude Code에 부탁해서, 시간과 토큰을 직접 쟀어요.</p>
-        </header>
-        <ul class="tools">
-          <li>
-            <a href="/library/hyperframes/">
-              <img src="/library/files/posters/hyperframes.jpg" alt="그냥 시키기와 HyperFrames 결과 비교" loading="lazy">
-              <h3>HyperFrames</h3>
-              <p class="stat">2분 25초 · 약 $0.87<small>공식 스킬 사용</small></p>
-              <p>자동 검사·렌더 한 줄. 매일 쇼츠용.</p>
-            </a>
-          </li>
-          <li>
-            <a href="/library/remotion/">
-              <img src="/library/files/posters/remotion.jpg" alt="세 방식 결과 비교" loading="lazy">
-              <h3>Remotion</h3>
-              <p class="stat">5~11분 · 약 $1.09~1.18<small>렌더 브라우저 문제 포함</small></p>
-              <p>만든 뒤 손으로 고치기. 회사는 유료.</p>
-            </a>
-          </li>
-          <li>
-            <a href="/library/manim/">
-              <img src="/library/files/posters/manim.jpg" alt="네 방식 결과 비교" loading="lazy">
-              <h3>Manim</h3>
-              <p class="stat">1분 3초 · 약 $0.43<small>설치는 가장 까다로움</small></p>
-              <p>도형·그래프 설명 영상용.</p>
-            </a>
-          </li>
-        </ul>
-        <p class="shelf-foot">비교 기준: 그냥 Claude Code에 시키기 1분 44초 · 약 $0.52. 숫자는 이 Mac에서 한 번씩 돌린 값이에요.</p>
+      <section class="ggroup" id="v-cats">
+        <h2>분야별로 보기 <small>용어 101개 · <a href="/library/terms/">전체 지도 한 장으로 보기</a></small></h2>
+        <div class="ggrid">
+          <a class="gpanel" href="/library/terms/#cat-A">
+            <span class="gimg"><img src="/library/files/terms/thirds-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">구도</span>
+              <span class="gsub">어디에 놓을까</span>
+              <span class="gex">3분할 구도 · 가운데·대칭 구도 · 황금 나선</span>
+              <span class="gcount">14개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-B">
+            <span class="gimg"><img src="/library/files/terms/shot-size-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">샷 크기</span>
+              <span class="gsub">얼마나 가까이</span>
+              <span class="gex">익스트림 와이드 · 와이드 / 풀샷 · 익스트림 클로즈업</span>
+              <span class="gcount">7개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-C">
+            <span class="gimg"><img src="/library/files/terms/angle-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">앵글</span>
+              <span class="gsub">어디서 볼까</span>
+              <span class="gex">눈높이 · 로우 앵글 · 탑뷰 (위에서 수직)</span>
+              <span class="gcount">8개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-D">
+            <span class="gimg"><img src="/library/files/terms/dolly-zoom-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">카메라 움직임</span>
+              <span class="gsub">어떻게 따라갈까</span>
+              <span class="gex">줌 인 / 아웃 · 패닝 · 트래킹 (따라가기)</span>
+              <span class="gcount">13개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-E">
+            <span class="gimg"><img src="/library/files/terms/elastic-overshoot-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">움직임 효과</span>
+              <span class="gsub">튀고, 늘고, 떠다니기</span>
+              <span class="gex">이징 · 이즈 인 vs 이즈 아웃 · 엘라스틱</span>
+              <span class="gcount">24개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-F">
+            <span class="gimg"><img src="/library/files/terms/whip-pan-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">장면 전환</span>
+              <span class="gsub">어떻게 넘길까</span>
+              <span class="gex">컷 · 크로스 디졸브 · 줌 전환</span>
+              <span class="gcount">11개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-G">
+            <span class="gimg"><img src="/library/files/terms/backlight-glow-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">색과 빛</span>
+              <span class="gsub">어떤 분위기로</span>
+              <span class="gex">색온도 · 보색 대비 · 그라데이션 배경</span>
+              <span class="gcount">11개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-H">
+            <span class="gimg"><img src="/library/files/terms/split-screen-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">화면 비율·배치</span>
+              <span class="gsub">어떤 판에, 자막은 어디</span>
+              <span class="gex">화면 비율 · 쇼츠 안전 영역 · 분할 화면</span>
+              <span class="gcount">6개</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/terms/#cat-I">
+            <span class="gimg"><img src="/library/files/terms/3-second-hook-principle.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">리듬과 편집</span>
+              <span class="gsub">어떻게 붙일까</span>
+              <span class="gex">3초 훅 · 박자 맞추기 · 슬로모션 / 빨리감기</span>
+              <span class="gcount">7개</span>
+            </span>
+          </a>
+        </div>
       </section>
 
+      <section class="ggroup" id="tools">
+        <h2>도구 비교 <small>같은 영상을 도구만 바꿔서 직접 만들어 봄</small></h2>
+        <div class="ggrid">
+          <a class="gpanel" href="/library/remotion/">
+            <span class="gimg"><img src="/library/files/posters/remotion.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">Remotion</span>
+              <span class="gsub">세 방식 나란히</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/manim/">
+            <span class="gimg"><img src="/library/files/posters/manim.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">Manim</span>
+              <span class="gsub">네 방식 나란히</span>
+            </span>
+          </a>
+          <a class="gpanel" href="/library/hyperframes/">
+            <span class="gimg"><img src="/library/files/posters/hyperframes.jpg" alt="" loading="lazy"></span>
+            <span class="gbody">
+              <span class="gname">HyperFrames</span>
+              <span class="gsub">그냥 시키기 vs 공구 쓰기</span>
+            </span>
+          </a>
+        </div>
+      </section>
     </div>
   </main>
 
