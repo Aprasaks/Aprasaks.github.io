@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="모션그래픽이 뭔지, Claude가 영상을 만든다는 게 무슨 뜻인지, 실제로 어떻게 만드는지. Claude는 코드로 장면을 짜고, 그걸 녹화하면 mp4가 됩니다.">
+  <meta name="robots" content="index,follow">
+  <title>Claude로 영상 만들기, 모션그래픽이란? | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/motion-graphics/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="Claude로 영상 만든다는 건 — 모션그래픽 기초">
+  <meta property="og:description" content="Claude는 영상을 '그리지' 않고 '설계'합니다. 모션그래픽이 뭔지, 어떻게 mp4까지 만드는지.">
+  <meta property="og:url" content="https://dechive.app/library/motion-graphics/">
+  <meta property="og:image" content="https://dechive.app/assets/hero-thought.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261212">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/">← 자료실</a>
+      <p class="eyebrow">MOTION · 00 기초</p>
+      <h1>Claude로 영상 만들기<br><em>모션그래픽이 뭔지부터</em></h1>
+      <p class="lib-lead">"Claude가 영상을 만든다"는 말, 무슨 뜻일까요? Claude는 영상을 그리는 AI가 아니라, 영상을 설계하는 AI예요. 이 차이만 알면 뭘 부탁해야 할지 바로 보입니다.</p>
+      <ul class="facts">
+        <li><b>읽는 시간</b>약 5분</li>
+        <li><b>준비물</b>claude.ai 또는 Claude Code</li>
+        <li><b>확인</b>2026-12-12 · Claude Code 2.1.337 · macOS 26.5.1</li>
+      </ul>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap doc">
+
+      <h2><span class="step">01</span>모션그래픽이 뭐예요?</h2>
+      <p><strong>글자, 도형, 아이콘, 그림을 움직여서 만든 영상</strong>이에요. 카메라로 찍은 게 아니라 화면 안의 요소들이 움직이는 거죠.</p>
+      <ul>
+        <li>쇼츠·릴스에서 자막이 톡톡 튀어나오는 것</li>
+        <li>"TOP 3" 카드가 차례로 밀려 들어오는 것</li>
+        <li>숫자가 0에서 10,000까지 올라가는 그래프</li>
+        <li>앱 광고에서 화면이 스르륵 바뀌는 것</li>
+      </ul>
+      <p>아래 영상이 전부 모션그래픽이에요. 사람도, 카메라도 없어요.</p>
+      <div class="clips">
+        <figure class="clip tall">
+          <video src="/library/files/motion/example-cafe-top3.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          <figcaption>쇼츠 오프닝 예시 · Claude가 만든 것 (9:16)</figcaption>
+        </figure>
+      </div>
+
+      <h2><span class="step">02</span>Claude가 "영상을 만든다"는 뜻</h2>
+      <p>AI 영상에는 두 종류가 있어요.</p>
+      <table class="compare">
+        <thead><tr><th></th><th>영상 생성 AI<br>(Sora, Veo 같은 것)</th><th>Claude</th></tr></thead>
+        <tbody>
+          <tr><td><b>방식</b></td><td>장면을 통째로 <b>그려 냄</b></td><td>장면을 코드로 <b>설계함</b></td></tr>
+          <tr><td><b>잘하는 것</b></td><td>실사 같은 사람·풍경·카메라 촬영 느낌</td><td>글자, 카드, 도형, 아이콘이 정확히 움직이는 것</td></tr>
+          <tr><td><b>한글 자막</b></td><td>글자가 깨지거나 틀리기 쉬움</td><td>쓴 그대로 정확하게 나옴</td></tr>
+          <tr><td><b>고치기</b></td><td>다시 뽑으면 장면 전체가 바뀜</td><td>"카드만 더 천천히"처럼 한 군데만 고침</td></tr>
+          <tr><td><b>못 하는 것</b></td><td>정확한 글자, 정확한 타이밍</td><td>실제 사람·풍경 촬영본</td></tr>
+        </tbody>
+      </table>
+      <p>그래서 Claude한테 "영상 만들어줘"라고만 하면 엉뚱한 답이 올 수 있어요. <strong>"모션그래픽(움직이는 애니메이션)으로 만들어줘"</strong>라고 해야 Claude가 잘하는 방식으로 만들어요.</p>
+
+      <h2><span class="step">03</span>Claude는 이렇게 만들어요</h2>
+      <ol class="flow">
+        <li><b>1 · 부탁</b>"세로 쇼츠로, 카드 3장이 차례로 들어오게"</li>
+        <li><b>2 · 설계</b>Claude가 장면을 웹페이지 코드(HTML)로 짬</li>
+        <li><b>3 · 재생</b>브라우저가 그 코드를 애니메이션으로 재생</li>
+        <li><b>4 · 녹화</b>재생되는 화면을 녹화하면 mp4</li>
+      </ol>
+      <p>웹페이지 코드라고 겁먹을 필요는 없어요. 코드는 Claude가 쓰고, 우리는 말로 부탁하고 결과만 보면 돼요.</p>
+
+      <h2><span class="step">04</span>mp4까지 받는 방법 두 가지</h2>
+      <p><strong>A. claude.ai 채팅창</strong></p>
+      <ul>
+        <li>프롬프트를 보내면 오른쪽 화면에 애니메이션이 바로 재생돼요.</li>
+        <li>mp4 파일이 필요하면 그 화면을 <strong>화면 녹화</strong>로 찍으세요. (아이폰: 제어센터 → 화면 기록 / Mac: <code>Shift + Command + 5</code>)</li>
+      </ul>
+      <p><strong>B. Claude Code (유료 요금제)</strong></p>
+      <ul>
+        <li>프롬프트 끝에 <code>mp4 파일로 저장해줘</code> 한 줄만 붙이면 Claude가 직접 녹화해서 파일로 줘요.</li>
+        <li>이 자료실의 영상은 전부 이 방법으로 만들었어요. 화질·비율이 정확해서 쇼츠에 그대로 올리기 좋아요.</li>
+      </ul>
+      <div class="tip"><strong>TIP</strong>처음이라면 A로 시작하세요. 마음에 드는 장면이 나오면 그때 B로 깔끔하게 뽑으면 돼요.</div>
+
+      <h2><span class="step">05</span>부탁하는 공식</h2>
+      <p>이 6가지만 채우면 원하는 장면에 거의 맞게 나와요.</p>
+      <div class="code"><pre><code>[화면 비율]로 [무슨 영상]을 모션그래픽(HTML 애니메이션)으로 만들어줘.
+- 장면 순서: ① ___ ② ___ ③ ___
+- 들어갈 글자: "___"
+- 분위기·색: ___
+- 움직임: 전부 ease-in-out, 강조할 것만 bounce
+- 길이: 약 __초, 끝나면 반복</code></pre></div>
+      <p>예시 그대로 써 보세요.</p>
+      <div class="code"><pre><code>세로 9:16 화면으로 동네 빵집 소개 쇼츠를 모션그래픽(HTML 애니메이션)으로 만들어줘.
+- 장면 순서: ① 제목이 위에서 내려옴 ② 빵 메뉴 카드 3장이 차례로 들어옴 ③ "오늘 오후 3시 갓 구운 빵" 스티커가 톡 튀어나옴
+- 들어갈 글자: "오늘의 빵", 메뉴는 소금빵·크루아상·식빵
+- 분위기·색: 따뜻한 베이지, 귀엽게
+- 움직임: 전부 ease-in-out, 스티커만 bounce
+- 길이: 약 10초, 끝나면 반복</code></pre></div>
+
+      <h2><span class="step">06</span>결과를 바꾸는 건 "말"이에요</h2>
+      <p>위 공식의 <code>ease-in-out</code>, <code>bounce</code> 같은 말이 결과를 바꿔요. 아래는 똑같은 공 3개를 이 말 하나만 바꿔서 움직인 거예요.</p>
+      <div class="clips">
+        <figure class="clip wide">
+          <video src="/library/files/motion/easing-compare.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          <figcaption>같은 1.6초, 움직임 말(이징)만 다르게 (4:5)</figcaption>
+        </figure>
+      </div>
+      <p>이런 말이 구도, 카메라, 움직임, 전환, 색까지 100개 가까이 있어요. 이 자료실에서 <strong>"이렇게 쓰면 이렇게 나옵니다"</strong> 시리즈로 하나씩, 영상과 복사용 프롬프트를 같이 올릴게요.</p>
+
+      <p class="source">확인 방법: 이 페이지의 영상 두 개는 Claude Code(2.1.337)가 HTML 애니메이션으로 만든 뒤, 같은 Mac에서 브라우저로 녹화해 mp4로 저장한 실제 결과물이에요. 2026-12-12 기준.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
