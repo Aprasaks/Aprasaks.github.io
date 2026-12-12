@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="화면 비율(aspect ratio · 16:9 / 1:1 / 4:5 / 9:16): 화면 틀의 가로:세로 모양이에요. 올릴 곳마다 맞는 비율이 정해져 있어서, 만들기 전에 제일 먼저 정해야 해요. 비교 영상과 복사용 프롬프트.">
+  <meta name="robots" content="index,follow">
+  <title>화면 비율 — 이렇게 쓰면 이렇게 나옵니다 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/terms/aspect-ratio/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="화면 비율 — 이렇게 쓰면 이렇게 나옵니다">
+  <meta property="og:description" content="영상을 다 만들고 나서 &#x27;어, 세로였네&#x27; 하면 처음부터 다시예요.">
+  <meta property="og:url" content="https://dechive.app/library/terms/aspect-ratio/">
+  <meta property="og:image" content="https://dechive.app/library/files/terms/aspect-ratio-principle.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261212d">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261212d" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/terms/">← 구도 라이브러리</a>
+      <p class="eyebrow">H01 · 화면 비율과 레이아웃</p>
+      <h1>화면 비율 <span class="en">aspect ratio · 16:9 / 1:1 / 4:5 / 9:16</span></h1>
+      <p class="lib-lead">영상을 다 만들고 나서 &#x27;어, 세로였네&#x27; 하면 처음부터 다시예요.</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term">
+
+      <div class="formula">
+        <p class="label">프롬프트 끝에 이것만 붙이세요</p>
+        <p class="say">"세로 9:16(1080×1920) 화면으로, 주인공은 가운데 세로로 꽉 차게"</p>
+        <button type="button" class="copy-say" data-copy="세로 9:16(1080×1920) 화면으로, 주인공은 가운데 세로로 꽉 차게">복사</button>
+      </div>
+
+      <p class="what"><b>화면 비율</b> = 화면 틀의 가로:세로 모양이에요. 올릴 곳마다 맞는 비율이 정해져 있어서, 만들기 전에 제일 먼저 정해야 해요.</p>
+
+      <section class="pair">
+        <figure class="stage r45"><video src="/library/files/terms/aspect-ratio-principle.mp4" poster="/library/files/terms/aspect-ratio-principle.jpg" class="ratio-45" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>원리</h2>
+          <p class="cap">같은 카페 장면을 틀 모양만 16:9 → 1:1 → 4:5 → 9:16으로 바꿨어요.</p>
+          <ul class="points"><li><b>16:9</b><span>유튜브 가로 영상, TV. 옆 풍경까지 다 들어가요.</span></li><li><b>1:1 · 4:5</b><span>인스타 피드. 4:5가 화면을 더 많이 차지해요.</span></li><li><b>9:16</b><span>쇼츠·릴스·틱톡. 사람 하나만 남을 만큼 좁아요.</span></li></ul>
+          
+        </div>
+      </section>
+
+      <section class="pair">
+        <figure class="stage r916"><video src="/library/files/terms/aspect-ratio-shorts.mp4" poster="/library/files/terms/aspect-ratio-shorts.jpg" class="ratio-916" autoplay muted loop playsinline preload="metadata"></video></figure>
+        <div class="side">
+          <h2>쇼츠에 쓰면</h2>
+          <p class="cap">가로로 만든 영상을 쇼츠에 그대로 올리면(1번) 위아래가 텅 비어요. 세로로 다시 짜면(2번) 주인공이 꽉 차요.</p>
+          <ul class="points"><li><b>가로 그대로</b><span>검은 띠 위아래, 사람은 손톱만 해요.</span></li><li><b>세로로 다시</b><span>가운데 주인공을 기준으로 잘라서 크게. 글자도 커져요.</span></li></ul>
+        </div>
+      </section>
+
+      <section class="use-avoid">
+        <div class="use"><h3>이럴 때 쓰세요</h3><ul><li>Claude에게 맡길 때 첫 줄에 비율과 픽셀 크기(1080×1920 등)를 꼭 적기</li><li>여러 곳에 올릴 거면 9:16으로 만들고 가운데 4:5 안에 중요한 걸 두기</li></ul></div>
+        <div class="avoid"><h3>이럴 땐 피하세요</h3><ul><li>비율을 안 쓰면 Claude는 대부분 가로 16:9로 만들어요</li><li>가로 영상을 세로 틀에 억지로 늘리면 사람이 뚱뚱하거나 홀쭉해져요</li></ul></div>
+      </section>
+
+      <section class="prompts">
+        <h2>직접 해 보기</h2>
+        <p class="cap">claude.ai나 Claude Code에 그대로 붙여넣으세요. 영상 파일로 받으려면 Claude Code에서 끝에 "mp4로 저장해줘"를 붙이세요. <a href="/library/motion-graphics/">자세히</a></p>
+        <details class="prompt" open><summary>원리 영상 프롬프트</summary><div class="code"><pre><code>같은 카페 장면(바리스타, 카운터, 창문, 선반)을 화면 비율만 바꿔 보여주는 애니메이션을 HTML로 만들어줘.
+- 틀 모양이 16:9 → 1:1 → 4:5 → 9:16 순서로 부드럽게 변하고, 장면은 바리스타를 가운데 두고 잘림
+- 틀 아래에 비율 숫자와 쓰는 곳(유튜브 / 인스타 피드 / 쇼츠·릴스)
+- 세로 4:5 화면</code></pre></div></details><details class="prompt"><summary>쇼츠 장면 프롬프트</summary><div class="code"><pre><code>세로 쇼츠(9:16, 1080×1920) 화면을 HTML 애니메이션으로 만들어줘.
+- 1번: 16:9 가로 카페 장면을 가운데에 그대로 넣음(위아래 검은 띠)
+- 2번: 같은 장면을 바리스타 중심으로 세로로 다시 잘라 꽉 차게 (부드럽게 확대)
+- 위에 설명 자막: &#x27;위아래가 텅 비고 사람은 작아요&#x27; / &#x27;주인공을 가운데 두고 세로로 잘라요&#x27;</code></pre></div></details>
+      </section>
+
+      <nav class="term-nav"><a href="/library/terms/color-temperature/"><small>← 이전</small>색온도</a><a class="next" href="/library/terms/"><small>다음 →</small>전체 지도 보기</a></nav>
+      <p class="source">영상은 모두 Claude가 만든 HTML 애니메이션을 녹화한 것이에요. 확인 2026-12-12.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
