@@ -19,9 +19,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261213g">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213h">
   <link rel="stylesheet" href="/assets/site-header.css">
-  <script src="/assets/library.js?v=20261213g" defer></script>
+  <script src="/assets/library.js?v=20261213h" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">본문으로 바로가기</a>
@@ -43,15 +43,17 @@
       <p class="meta"><span class="badge">확인만</span><span>확인 2026-12-13</span><span>★ 10,658</span><span>MIT</span></p>
       <p class="what">Claude Code 에이전트 하나가 픽셀 캐릭터 하나가 돼요. 파일을 쓰면 타이핑하고, 확인을 기다리면 말풍선을 띄워요. 여러 일을 동시에 돌릴 때 누가 뭘 하는지 보여요.</p>
       <section class="when"><h2>이럴 때 쓰세요</h2><ul><li>에이전트 여러 개를 동시에 돌릴 때</li><li>작업 화면을 영상으로 보여 줄 때</li></ul></section>
+      <section class="sk-box"><h2>필요한 것</h2><ul><li>앱: Claude Code CLI가 설치·설정돼 있어야 해요.</li><li>VS Code 확장으로 쓰면 VS Code 1.105.0 이상이 필요해요.</li><li>독립 실행(npx)으로 쓰면 Node.js 20 이상이 필요해요.</li><li>운영체제: Windows, Linux, macOS.</li><li>비용: MIT 라이선스 오픈소스예요. 따로 드는 비용은 없어요</li></ul><p class="ww"><b>Claude 말고도</b> 지금은 Claude Code만 지원해요. Codex, Gemini, Cursor 등은 앞으로 지원할 계획(로드맵)이라고 적혀 있어요.</p></section>
       <section class="prompts">
         <h2>설치</h2>
         <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
-        <div class="cmd"><p class="cmd-label">바로 실행</p><pre><code>npx pixel-agents</code></pre><button type="button" class="copy-say" data-copy="npx pixel-agents">복사</button></div>
+        <div class="cmd"><p class="cmd-label">VS Code를 쓴다면</p><pre><code>VS Code 확장 마켓에서 &quot;Pixel Agents&quot; 검색 후 설치</code></pre><button type="button" class="copy-say" data-copy="VS Code 확장 마켓에서 &quot;Pixel Agents&quot; 검색 후 설치">복사</button></div><div class="cmd"><p class="cmd-label">터미널만 쓴다면 (Node.js 20 이상)</p><pre><code>npx pixel-agents</code></pre><button type="button" class="copy-say" data-copy="npx pixel-agents">복사</button></div>
       </section>
       <section class="prompts">
         <h2>설치하고 첫 부탁</h2>
         <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>pixel-agents를 켜 두고, 두 가지 일을 동시에 시켜 볼게. 1) README 요약 2) 할 일 목록 정리</code></pre><button type="button" class="copy-say" data-copy="pixel-agents를 켜 두고, 두 가지 일을 동시에 시켜 볼게. 1) README 요약 2) 할 일 목록 정리">복사</button></div>
       </section>
+      <section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>캐릭터 한 명 = 에이전트 한 개</b></td><td>터미널에서 돌아가는 AI 에이전트마다 픽셀아트 캐릭터가 하나씩 생겨요.</td></tr><tr><td><b>실시간 활동 표시</b></td><td>파일을 고치면 타자를 치고, 검색하면 책을 읽는 식으로 실제 하는 일에 맞춰 움직여요. 서브에이전트도 따로 캐릭터로 나와요.</td></tr><tr><td><b>알림</b></td><td>에이전트가 입력이나 허락을 기다리거나 일을 마치면 말풍선(원하면 소리)으로 알려줘요.</td></tr><tr><td><b>Layout (사무실 편집기)</b></td><td>바닥·벽·가구를 배치하고 이름 붙은 구역(Areas)을 만들 수 있어요. JSON으로 내보내고 가져올 수 있어요.</td></tr><tr><td><b>Characters (캐릭터 꾸미기)</b></td><td>옷·머리·소품을 고르고 색을 바꾸고 픽셀을 직접 고칠 수 있어요.</td></tr><tr><td><b>사용량·컨텍스트 막대</b></td><td>요금제 한도와 에이전트마다 남은 컨텍스트(기억 공간)를 체력바처럼 보여줘요. 사용량 막대는 설정에서 켜야 해요.</td></tr><tr><td><b>Recent conversations</b></td><td>지난 대화를 폴더별로 보여주고, 한 번 눌러 이어서 할 수 있어요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>(VS Code 확장): VS Code Marketplace 또는 Open VSX에서 Pixel Agents를 설치해요. (터미널만 쓰면 대신 &#x27;npx pixel-agents&#x27;를 실행해요.)</li><li>터미널 옆의 Pixel Agents 패널을 열어요. (npx로 실행했다면 화면에 찍힌 로컬 주소를 브라우저로 열어요.)</li><li>왼쪽 아래 + 버튼을 눌러 Directories(작업 폴더 목록)를 열어요. 처음엔 비어 있으니 + Directory로 폴더를 추가하거나 Settings에서 Show Workspace Folders를 켜요.</li><li>폴더를 누르면 그 안에서 Claude Code가 시작되고 캐릭터가 자리에 앉아 일해요.</li><li>말풍선이 뜨면 그 에이전트가 나를 기다린다는 뜻이니 확인해 줘요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>작은 사무실 화면에서 캐릭터들이 책상으로 걸어가 앉고, 파일을 고칠 땐 타자를 치고, 검색할 땐 책을 읽어요. 에이전트가 허락을 기다리면 그 캐릭터 머리 위에 말풍선이 떠요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>설치 방식이 두 가지예요: VS Code 확장(Marketplace·Open VSX)과 독립 실행 &#x27;npx pixel-agents&#x27;(브라우저에서 열림). 둘을 같이 켜도 되고, 사무실 배치는 공유하지만 에이전트와 설정은 따로예요.</li><li>npx로 실행하면 주소에 ?token=이 붙어요. 이 주소를 가진 사람은 에이전트를 실행하고 설정을 바꿀 수 있으니 비밀로 지켜야 해요.</li><li>Settings의 Skip Permissions를 켜면 Claude가 허락 없이 실행돼요(--dangerously-skip-permissions). 보안 위험을 감수할 때만 켜라고 해요.</li></ul></section>
       <p class="status-note"><span class="badge">확인만</span> 저장소와 README의 설치 방법까지 확인했어요. 직접 돌려 본 결과 화면은 아직 없어요. 써 보면 영상으로 채울게요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/pixel-agents-hq/pixel-agents" rel="noopener">github.com/pixel-agents-hq/pixel-agents</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
       <nav class="term-nav"><a href="/library/skills/ecc/"><small>← 이전</small>ECC (Everything Claude Code)</a><a class="next" href="/library/skills/ui-ux-pro-max/"><small>다음 →</small>UI UX Pro Max</a></nav>

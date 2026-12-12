@@ -344,3 +344,15 @@ button{font:inherit;cursor:pointer}
   .gtwo .gsub{display:block;font-size:11.5px}
 }
 @media (max-width:560px){#tools .gsub{display:block;font-size:11px}}
+/* 스킬 페이지 상세 */
+.skill section>h2{margin:34px 0 10px}
+.skill .sk-box{margin-top:30px;padding:18px 20px;border-radius:12px;background:rgba(255,255,255,.55);border:1px solid rgba(41,37,31,.10)}
+.skill .sk-box h2{margin:0 0 8px;font-size:17px}
+.skill .sk-box ul,.skill .sk-watch ul{margin:0;padding-left:20px;font:400 15px/1.85 var(--serif)}
+.skill .sk-box .ww{margin:10px 0 0;font:400 14px/1.7 var(--sans);color:var(--muted)}
+.skill .sk-box .ww b{color:var(--type);margin-right:6px}
+.skill .sk-inside .compare td:first-child{white-space:nowrap;font-family:var(--sans);font-size:13.5px}
+.skill .sk-how ol{margin:0;padding-left:22px;font:400 16px/1.9 var(--serif)}
+.skill .sk-how li{margin-bottom:4px}
+.skill .sk-ex p{margin:0;padding:16px 18px;border-left:3px solid var(--gold-deep);background:#efe7d8;font:400 15px/1.85 var(--serif)}
+@media (max-width:560px){.skill .sk-inside .compare td:first-child{white-space:normal;min-width:7em}}
