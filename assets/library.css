@@ -555,3 +555,31 @@ button{font:inherit;cursor:pointer}
 .words .st-toc a{border:1px solid rgba(41,37,31,.14);border-radius:999px;padding:7px 12px;font:500 13px/1 var(--sans);color:var(--type);background:#fbf8f2;text-decoration:none}
 .words .st-toc a b{margin-right:5px;color:var(--gold-deep)}
 @media (max-width:560px){.words .st-toc{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;scrollbar-width:none}.words .st-toc a{flex:none}}
+
+/* words v2: dictionary rows for readability */
+.words .wd-search{padding:12px 4px;background:linear-gradient(var(--paper) 78%,rgba(245,240,231,0))}
+.words .wd-search input{box-shadow:0 4px 14px -8px rgba(41,37,31,.25)}
+.wd-group{margin-top:56px}
+.wd-group:first-of-type{margin-top:28px}
+.wd-group h2{margin:0 0 4px!important;padding-bottom:12px;border-bottom:2px solid #29251f}
+.words .wd-gsub{margin:10px 0 4px}
+.wd-grid{display:block}
+.wd{display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:28px;row-gap:6px;padding:22px 4px;background:none;border:0;border-bottom:1px solid rgba(41,37,31,.12);border-radius:0}
+.wd:last-child{border-bottom:0}
+.wd>*{grid-column:2}
+.words .wd h3{grid-column:1;grid-row:1/span 4;font-size:20px;line-height:1.35}
+.words .wd h3 small{display:block;margin:6px 0 0;font-size:12.5px;line-height:1.4}
+.words .wd p{font-size:16px;line-height:1.75;color:#2f2a23}
+.words .wd .wd-ex{font-size:14px;line-height:1.6;color:#6a6257}
+.words .wd .wd-ex::before{content:'비유 · 예';display:inline-block;margin-right:8px;padding:2px 8px;border-radius:999px;background:#efe6d6;font:600 11.5px/1.5 var(--sans);color:#7a5a32}
+.words .wd .wd-more{font-size:14px;margin-top:4px}
+.wd.wd-hit,.wd:target{background:rgba(230,201,160,.18);box-shadow:none;border-radius:10px}
+@media (max-width:640px){
+  .wd{grid-template-columns:1fr;padding:18px 2px}
+  .wd>*,.words .wd h3{grid-column:1;grid-row:auto}
+  .words .wd h3{font-size:19px}
+  .words .wd h3 small{display:inline;margin-left:6px}
+  .words .wd p{font-size:15.5px}
+  .wd-group{margin-top:44px}
+}
+.words .wd .wd-more{justify-self:start;width:max-content}
