@@ -15,9 +15,7 @@
   <meta property="og:title" content="MarkItDown — 하는 일과 설치법">
   <meta property="og:description" content="PDF·워드·엑셀·PPT를 Claude가 읽기 좋은 글(마크다운)로 바꿔 주는 도구">
   <meta property="og:url" content="https://dechive.app/library/skills/markitdown/">
-  <meta property="og:image" content="https://dechive.app/library/files/og-library.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image" content="https://dechive.app/library/files/skills/markitdown-result.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/markitdown/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "MarkItDown", "item": "https://dechive.app/library/skills/markitdown/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,7 +55,7 @@
             <p class="sk-verdict">워드·파워포인트는 제목·목록·표가 거의 그대로 살아요. PDF는 글은 다 나오지만 구조가 무너져서 한 번 확인해야 해요.</p>
             <ul class="sk-facts"><li><b>변환 시간</b>파일당 0.3초</li><li><b>비용</b>0원 (변환은 내 컴퓨터)</li><li><b>버전</b>0.1.10</li></ul>
             <p class="sk-asked"><b>시킨 말</b>markitdown 샘플.pdf -o 샘플.md   (PDF·DOCX·PPTX 각각)</p>
-            
+            <div class="sk-shots"><figure><img src="/library/files/skills/markitdown-result.jpg" width="1280" height="800" alt="같은 보고서를 워드와 PDF로 바꿨을 때 (왼쪽 워드, 오른쪽 PDF)" loading="lazy"><figcaption>같은 보고서를 워드와 PDF로 바꿨을 때 (왼쪽 워드, 오른쪽 PDF)</figcaption></figure></div>
             <h3>이렇게 됐어요</h3><ul><li>PPTX가 가장 깔끔했어요. 발표자 메모까지 따라왔어요.</li><li>DOCX는 표와 목록이 살았지만, 맨 위 제목이 그냥 글로 나왔어요.</li><li>PDF는 글자는 다 나왔지만 제목 표시가 사라지고, 글머리 기호가 깨지고(cid:127), 표 칸 두 개가 합쳐졌어요.</li><li>한글은 세 형식 모두 멀쩡했어요. 크기는 50KB짜리 PDF가 1KB 글로 줄었어요.</li><li>2쪽짜리 PDF를 Claude에 요약시켜 보니, 변환본과 원본의 비용 차이는 약 4%뿐이었어요. 긴 PDF는 아직 안 해 봤어요.</li></ul>
             </section><section class="sk-box"><h2>필요한 것</h2><ul><li>Python 3.10 ~ 3.14</li><li>가상환경 권장 (venv, uv, conda 중 하나)</li><li>Claude Code 전용 스킬은 아니에요. 터미널 명령어, Python 코드, MCP 서버로 써요.</li><li>비용: 기본 변환은 내 컴퓨터에서 무료로 돌아가요. Azure 기능은 호출마다 요금이 나가요. 그림 설명·OCR은 OpenAI 같은 AI API 키가 필요해요</li></ul></section>
       <section class="prompts" id="install">
