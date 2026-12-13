@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="코딩 몰라도 Claude Code로 내 컴퓨터에 홈페이지 한 장 만들기. 준비물, 설치 한 줄, 첫 부탁 문장, 고치는 법, 막힐 때까지 순서대로.">
+  <meta name="robots" content="index,follow">
+  <title>처음 따라 하기: Claude에게 첫 작품 시켜 보기 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/start/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="Claude에게 첫 작품 시켜 보기">
+  <meta property="og:description" content="설치부터 첫 부탁, 고치기까지. 복사해서 그대로 따라 하기.">
+  <meta property="og:url" content="https://dechive.app/library/start/">
+  <meta property="og:image" content="https://dechive.app/library/files/og-library.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/start/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "처음 따라 하기", "item": "https://dechive.app/library/start/"}]}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213q">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261213q" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero ez-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/">← 자료실</a>
+      <p class="eyebrow">처음 따라 하기</p>
+      <h1>Claude에게<br><em>첫 작품 시켜 보기</em></h1>
+      <p class="lib-lead">코딩 몰라도 돼요. 이 순서대로 하면 내 컴퓨터 폴더 안에 Claude가 만든 홈페이지 한 장이 생기고, 더블클릭해서 열어 볼 수 있어요.</p>
+      <ul class="facts">
+        <li><b>준비물</b>컴퓨터 + Claude 유료 요금제(Pro 이상)</li>
+        <li><b>Claude가 만드는 시간</b>약 2분 (우리 실측)</li>
+        <li><b>확인</b>2026-12-13 · 공식 문서 기준</li>
+      </ul>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap doc start">
+      <nav class="st-toc" aria-label="순서">
+        <a href="#s0"><b>0</b>준비물</a><a href="#s1"><b>1</b>설치</a><a href="#s2"><b>2</b>폴더 열기</a>
+        <a href="#s3"><b>3</b>첫 부탁</a><a href="#s4"><b>4</b>고쳐 달라기</a><a href="#s5"><b>5</b>스킬 하나</a><a href="#s6"><b>6</b>막히면</a>
+      </nav>
+
+      <h2 id="s0"><span class="step">0</span>먼저, 뭐가 필요해요?</h2>
+      <ul class="st-check">
+        <li><b>컴퓨터</b> 맥(macOS 13 이상) 또는 윈도우(10 이상)</li>
+        <li><b>Claude 유료 요금제</b> Pro 이상이에요. <strong>무료 요금제로는 Claude Code를 못 써요.</strong> (공식 문서)</li>
+        <li><b>코딩 실력</b> 없어도 돼요. 전부 말로 시켜요.</li>
+      </ul>
+      <div class="tip"><strong>TIP</strong>Claude Code는 Claude가 내 컴퓨터 폴더에서 직접 파일을 만들고 고치는 버전이에요. 채팅창(claude.ai)은 답을 받아 내가 옮겨야 하지만, Claude Code는 결과 파일이 폴더에 바로 생겨요.</div>
+
+      <h2 id="s1"><span class="step">1</span>Claude Code 설치하기</h2>
+      <p><b>방법 A · 터미널 없이 (처음이면 이걸 추천)</b><br>Claude 데스크톱 앱을 설치하고 로그인한 뒤, 앱 위쪽의 <b>Code</b> 탭을 누르면 돼요. 화면에서 다 할 수 있어요. (<a href="https://code.claude.com/docs/en/desktop" rel="noopener">공식 안내</a>)</p>
+      <p><b>방법 B · 터미널에 한 줄</b><br>터미널(맥) 또는 PowerShell(윈도우)을 열고 아래 한 줄을 붙여 넣어요.</p>
+      <div class="cmd"><p class="cmd-label">맥</p><pre><code>curl -fsSL https://claude.ai/install.sh | bash</code></pre><button type="button" class="copy-say" data-copy="curl -fsSL https://claude.ai/install.sh | bash">복사</button></div>
+      <div class="cmd"><p class="cmd-label">윈도우 (PowerShell)</p><pre><code>irm https://claude.ai/install.ps1 | iex</code></pre><button type="button" class="copy-say" data-copy="irm https://claude.ai/install.ps1 | iex">복사</button></div>
+      <div class="cmd"><p class="cmd-label">잘 깔렸는지 확인</p><pre><code>claude --version</code></pre><button type="button" class="copy-say" data-copy="claude --version">복사</button></div>
+
+      <h2 id="s2"><span class="step">2</span>작업 폴더 하나 열기</h2>
+      <p>바탕화면에 <b>첫작품</b>이라는 빈 폴더를 만들어요. Claude는 이 폴더 안에서만 일해요.</p>
+      <ul>
+        <li><b>데스크톱 앱</b>: Code 탭에서 폴더 고르기 → <b>첫작품</b> 선택</li>
+        <li><b>터미널</b>: 아래 두 줄. 처음 실행하면 브라우저에 로그인 창이 떠요.</li>
+      </ul>
+      <div class="cmd"><p class="cmd-label">맥 터미널</p><pre><code>cd ~/Desktop/첫작품</code></pre><button type="button" class="copy-say" data-copy="cd ~/Desktop/첫작품">복사</button></div>
+      <div class="cmd"><p class="cmd-label">Claude 시작</p><pre><code>claude</code></pre><button type="button" class="copy-say" data-copy="claude">복사</button></div>
+
+      <h2 id="s3"><span class="step">3</span>첫 부탁, 복사해서 말하기</h2>
+      <p>아래 문장을 그대로 붙여 넣어요.</p>
+      <div class="cmd"><p class="cmd-label">Claude에게</p><pre><code>동네 빵집 소개 페이지를 단일 index.html로 만들어 줘. 만들기 전에 어떤 색과 글꼴을 쓸지 먼저 정해서 보여 줘.</code></pre><button type="button" class="copy-say" data-copy="동네 빵집 소개 페이지를 단일 index.html로 만들어 줘. 만들기 전에 어떤 색과 글꼴을 쓸지 먼저 정해서 보여 줘.">복사</button></div>
+      <ul>
+        <li>Claude가 먼저 <b>색과 글꼴 계획</b>을 보여 줘요.</li>
+        <li>파일을 만들거나 명령을 실행하기 전에 <b>"해도 될까요?"</b> 하고 물어요. 읽어 보고 허락하면 돼요.</li>
+        <li>끝나면 <b>첫작품</b> 폴더에 <code>index.html</code>이 생겨요. 더블클릭하면 브라우저로 열려요.</li>
+      </ul>
+      <figure class="st-shot"><img src="/library/files/skills/uiux-without.jpg" width="1280" height="800" alt="우리가 똑같이 시켰을 때 나온 페이지 (스킬 없이, 1분 42초)" loading="lazy"><figcaption>우리가 똑같이 시켰을 때 나온 페이지 (스킬 없이, 1분 42초)</figcaption></figure>
+
+      <h2 id="s4"><span class="step">4</span>마음에 안 들면, 말로 고치기</h2>
+      <p>같은 대화창에 이어서 말하면 돼요. 한 번에 하나씩 부탁하는 게 잘 돼요.</p>
+      <div class="cmd"><p class="cmd-label">예시 1</p><pre><code>배경을 더 밝게 하고, 제목 글씨를 더 크게 해 줘.</code></pre><button type="button" class="copy-say" data-copy="배경을 더 밝게 하고, 제목 글씨를 더 크게 해 줘.">복사</button></div>
+      <div class="cmd"><p class="cmd-label">예시 2</p><pre><code>휴대폰에서도 보기 좋게 고쳐 줘.</code></pre><button type="button" class="copy-say" data-copy="휴대폰에서도 보기 좋게 고쳐 줘.">복사</button></div>
+      <div class="cmd"><p class="cmd-label">예시 3</p><pre><code>메뉴마다 가격과 한 줄 설명을 넣어 줘.</code></pre><button type="button" class="copy-say" data-copy="메뉴마다 가격과 한 줄 설명을 넣어 줘.">복사</button></div>
+
+      <h2 id="s5"><span class="step">5</span>스킬 하나로 확 달라지게</h2>
+      <p>스킬은 Claude에게 주는 업무 매뉴얼이에요. 가장 쉬운 건 <b>awesome-design-md</b>예요. 설치할 것 없이, 유명 사이트의 디자인 규칙 파일(<code>DESIGN.md</code>) 하나를 폴더에 넣고 시키면 돼요.</p>
+      <div class="st-two">
+        <figure class="st-shot"><img src="/library/files/skills/designmd-without.jpg" width="1280" height="800" alt="규칙 파일 없이" loading="lazy"><figcaption>규칙 파일 없이</figcaption></figure>
+        <figure class="st-shot"><img src="/library/files/skills/designmd-with.jpg" width="1280" height="800" alt="DESIGN.md 넣고 같은 부탁" loading="lazy"><figcaption>DESIGN.md 넣고 같은 부탁</figcaption></figure>
+      </div>
+      <p class="st-small">우리 실측: 2분 48초 (없이: 1분 35초) · 약 $0.96 (없이: $0.48). <a href="/library/skills/awesome-design-md/">파일 받는 곳과 부탁 문장 보기 →</a></p>
+
+      <h2 id="s6"><span class="step">6</span>막히면</h2>
+      <ul>
+        <li><b>오류가 나면</b> 그 내용을 복사해서 Claude에게 그대로 물어요.</li>
+      </ul>
+      <div class="cmd"><p class="cmd-label">Claude에게</p><pre><code>방금 이런 오류가 났어. 무슨 뜻이고 어떻게 하면 돼? (오류 내용 붙여 넣기)</code></pre><button type="button" class="copy-say" data-copy="방금 이런 오류가 났어. 무슨 뜻이고 어떻게 하면 돼? (오류 내용 붙여 넣기)">복사</button></div>
+      <ul>
+        <li><b>계정을 바꾸고 싶으면</b> Claude 안에서 <code>/login</code></li>
+        <li><b>설치가 이상하면</b> 터미널에서 <code>claude doctor</code> (스스로 점검해 줘요)</li>
+      </ul>
+
+      <h2>다음엔 이걸 해 보세요</h2>
+      <div class="ez-wants st-next">
+        <a class="ez-want" href="/library/skills/hyperframes/"><b>쇼츠 오프닝 영상</b><span>문장 하나로 5초 세로 영상</span></a>
+        <a class="ez-want" href="/library/skills/archify/"><b>눌러 보는 흐름도</b><span>가게 예약 흐름을 그림 한 장으로</span></a>
+        <a class="ez-want" href="/library/video/"><b>영상 용어 지도</b><span>말 하나에 영상 하나</span></a>
+        <a class="ez-want" href="/library/what-is-skill/"><b>스킬이 뭐예요?</b><span>단어부터 차근차근</span></a>
+      </div>
+
+      <p class="source">출처: <a href="https://code.claude.com/docs/en/quickstart" rel="noopener">Claude Code 빠른 시작</a> · <a href="https://code.claude.com/docs/en/setup" rel="noopener">설치 안내</a> · <a href="https://code.claude.com/docs/en/desktop" rel="noopener">데스크톱 앱</a>. 2026-12-13 기준이며 바뀔 수 있어요. 결과 사진·시간·비용은 우리가 직접 돌린 값이에요.</p>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
