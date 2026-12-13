@@ -370,5 +370,5 @@ button{font:inherit;cursor:pointer}
 .skill .sk-asked b{display:block;margin-bottom:4px;font-size:11px;letter-spacing:.08em;color:var(--gold)}
 .skill .sk-shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:16px}
 .skill .sk-shots figure{margin:0}
-.skill .sk-shots img{width:100%;display:block;border-radius:8px;border:1px solid rgba(41,37,31,.12)}
+.skill .sk-shots img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid rgba(41,37,31,.12)}
 .skill .sk-shots figcaption{margin-top:6px;font:400 12.5px/1.5 var(--sans);color:var(--muted)}
