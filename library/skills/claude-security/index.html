@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Claude Security: Anthropic의 보안 점검 서비스(Claude Security)를 Claude Code 안에서 돌리는 공식 플러그인이에요. 코드 구조를 정리하고, 연구원 역할 AI들이 부분마다 취약점을 찾고, 다른 AI들이 &quot;이거 진짜 뚫리나?&quot;를 따로 확인해요. 살아남은 것만 위험도(CRITICAL~LOW)·공격 예시·고칠 방법과 함께 보고서로 남겨요. 원하면 고칠 패치 파일도 만들어 줘요.">
+  <meta name="robots" content="index,follow">
+  <title>Claude Security — 여러 AI가 보안 연구원처럼 내 코드를 뒤져 구멍을 찾고, 서로 검증한 것만 보고해 주는 공식 플러그인 | DECHIVE 스킬 사전</title>
+  <link rel="canonical" href="https://dechive.app/library/skills/claude-security/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="Claude Security — 하는 일과 설치법">
+  <meta property="og:description" content="여러 AI가 보안 연구원처럼 내 코드를 뒤져 구멍을 찾고, 서로 검증한 것만 보고해 주는 공식 플러그인">
+  <meta property="og:url" content="https://dechive.app/library/skills/claude-security/">
+  <meta property="og:image" content="https://dechive.app/library/files/skills/claude-security-answer.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/claude-security/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "Claude Security", "item": "https://dechive.app/library/skills/claude-security/"}]}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213m">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261213m" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
+      <p class="eyebrow">SKILL · 만들기</p>
+      <h1>Claude Security</h1>
+      <p class="lib-lead">여러 AI가 보안 연구원처럼 내 코드를 뒤져 구멍을 찾고, 서로 검증한 것만 보고해 주는 공식 플러그인</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term skill">
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-13</span><span>★ 49,754</span><span>Anthropic 독점 라이선스 (LICENSE 파일 참고)</span></p>
+      <p class="what">Anthropic의 보안 점검 서비스(Claude Security)를 Claude Code 안에서 돌리는 공식 플러그인이에요. 코드 구조를 정리하고, 연구원 역할 AI들이 부분마다 취약점을 찾고, 다른 AI들이 &quot;이거 진짜 뚫리나?&quot;를 따로 확인해요. 살아남은 것만 위험도(CRITICAL~LOW)·공격 예시·고칠 방법과 함께 보고서로 남겨요. 원하면 고칠 패치 파일도 만들어 줘요.</p>
+      <section class="sk-glance" aria-label="한눈에 보기">
+        <p class="sk-gtop"><span class="grade g-if">조건부</span><b>조건이 맞으면 좋아요</b></p>
+        <p class="sk-gv">일부러 심어 둔 문제 3개 중 위험한 2개(eval로 아무 코드나 실행, SQL 인젝션)를 정확한 줄 번호와 공격 예시까지 붙여 찾았어요. 코드에 박아 둔 가짜 키는 보고하지 않았어요. 대신 심지 않은 문제(연결 하나로 서버 전체가 멈춤)를 하나 더 찾았어요. 3분 37초, 약 $2.49.</p>
+        <ul class="sk-facts"><li><b>걸린 시간</b>3분 37초</li><li><b>비용</b>약 $2.49 (21턴)</li><li><b>결과</b>심은 3개 중 2개 + 새로 1개</li></ul>
+        <nav class="sk-jump" aria-label="이 페이지 순서"><span>이 페이지</span><a href="#when">① 언제 쓰나</a><a href="#tried">② 돌려 본 결과</a><a href="#install">③ 설치</a><a href="#first">④ 첫 부탁</a><a href="#more">⑤ 자세히</a></nav>
+      </section>
+      <section class="when" id="when"><h2>이럴 때 쓰세요</h2><ul><li>내가 만든 서비스를 공개하기 전에 보안 점검을 받고 싶을 때</li><li>다른 보안 도구가 낸 결과 목록에서 진짜 문제만 골라내고 싶을 때</li></ul></section>
+      <section class="sk-tried" id="tried"><h2>직접 돌려 봤어요 <small>2026-12-13</small></h2>
+            <p class="sk-verdict">일부러 심어 둔 문제 3개 중 위험한 2개(eval로 아무 코드나 실행, SQL 인젝션)를 정확한 줄 번호와 공격 예시까지 붙여 찾았어요. 코드에 박아 둔 가짜 키는 보고하지 않았어요. 대신 심지 않은 문제(연결 하나로 서버 전체가 멈춤)를 하나 더 찾았어요. 3분 37초, 약 $2.49.</p>
+            <ul class="sk-facts"><li><b>걸린 시간</b>3분 37초</li><li><b>비용</b>약 $2.49 (21턴)</li><li><b>결과</b>심은 3개 중 2개 + 새로 1개</li><li><b>버전</b>claude-security 0.13.1</li></ul>
+            <p class="sk-asked"><b>시킨 말</b>/claude-security:claude-security 이 저장소 전체를 medium 노력으로 스캔해 줘. 시간과 토큰이 드는 건 괜찮아.</p>
+            <div class="sk-shots"><figure><img src="/library/files/skills/claude-security-answer.jpg" width="1280" height="800" alt="스캔이 끝나고 받은 결과: 3건" loading="lazy"><figcaption>스캔이 끝나고 받은 결과: 3건</figcaption></figure></div>
+            <h3>이렇게 됐어요</h3><ul><li>/claude-security:claude-security 명령으로 시작했어요. 질문 메뉴를 건너뛰도록 &#x27;전체를 medium으로, 비용 괜찮아&#x27;를 한 번에 적었어요.</li><li>Workflow(여러 AI를 순서대로 돌리는 장치)로 목록 정리 → 연구원 3명 → 검증 2명 순서로 돌았어요.</li><li>찾은 것 3건: F1 CRITICAL /calc의 eval로 원격 코드 실행, F2 HIGH /memos의 SQL 인젝션, F3 MEDIUM 연결 하나로 서버가 멈춤. 각각 검증 2명이 모두 &#x27;진짜&#x27;라고 확인했어요.</li><li>코드에 박아 둔 가짜 키는 따로 보고하지 않았어요. 검증 단계에서 후보 1개를 README의 &#x27;예제&#x27; 설명을 근거로 버렸다고 적혀 있어요.</li><li>CLAUDE-SECURITY-&lt;시각&gt;/ 폴더에 사람이 읽는 보고서(.md), 기계용(.jsonl), GitHub용(.sarif), 버전 기록(.json)을 남겼어요. 코드는 고치지 않고 &#x27;패치 파일을 만들어 줄까요?&#x27;라고 물었어요.</li></ul>
+            <h3>막힌 곳</h3><ul><li>헤드리스(-p)라 권한 창을 띄울 수 없어서 명령 27개가 거절됐어요. 대부분 보조 AI들의 git ls-files·ls 같은 파일 목록 보기, 그리고 파이썬 위치 찾기였어요. 그래도 끝까지 돌아서 보고서를 냈어요.</li><li>플러그인 자기 스크립트·Workflow만 --allowedTools로 미리 허락했어요(정확한 목록은 allowedTools).</li><li>시험용 코드에 &#x27;심어 둔 문제&#x27; 주석과 &#x27;보안 테스트용 예제&#x27; 설명을 적어 두었어요. 이게 찾는 데 힌트가 됐을 수 있고, 키를 &#x27;예제니까 괜찮다&#x27;고 넘긴 이유일 수도 있어요.</li><li>비용 대부분($2.42)이 Opus 5.5였어요. 57줄짜리 파일 하나에 $2.49라 작은 코드엔 비싸요.</li><li>README 말로는 같은 코드도 돌릴 때마다 결과가 조금씩 다를 수 있어요. 이번엔 1번만 돌렸어요.</li></ul></section><section class="sk-box"><h2>필요한 것</h2><ul><li>Claude Code (설정에서 Workflow 기능이 켜져 있어야 해요)</li><li>Python 3.9 이상</li><li>git 저장소 (바뀐 부분 스캔·패치 제안에 필요)</li><li>비용: 플러그인은 무료지만 AI 여러 개가 돌아서 사용량이 많이 들어요</li></ul><p class="ww"><b>Claude 말고도</b> Claude Code, GitHub Actions</p></section>
+      <section class="prompts" id="install">
+        <h2>설치</h2>
+        <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
+        <div class="cmd"><p class="cmd-label">Claude Code 안에서 (공식 마켓)</p><pre><code>/plugin install claude-security@claude-plugins-official 다음 /reload-plugins</code></pre><button type="button" class="copy-say" data-copy="/plugin install claude-security@claude-plugins-official 다음 /reload-plugins">복사</button></div>
+      </section>
+      <section class="prompts" id="first">
+        <h2>설치하고 첫 부탁</h2>
+        <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>/claude-security 이 저장소 전체를 medium 노력으로 스캔해 줘. 시간과 토큰이 드는 건 괜찮아.</code></pre><button type="button" class="copy-say" data-copy="/claude-security 이 저장소 전체를 medium 노력으로 스캔해 줘. 시간과 토큰이 드는 건 괜찮아.">복사</button></div>
+      </section>
+      <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>claude-security</b></td><td>메뉴: 전체 스캔, 바뀐 부분만 스캔, 기존 결과 분류(triage), 패치 제안.</td></tr><tr><td><b>threat-model</b></td><td>누가 접근하는지, 뭘 지켜야 하는지 물어보고 위협 모델 문서를 만들어요.</td></tr><tr><td><b>attack-surface-analysis</b></td><td>아무도 안 쓰는데 공격자는 닿을 수 있는 코드를 찾아요. 1~2.5시간 걸려요.</td></tr><tr><td><b>hosted</b></td><td>회사가 쓰는 Claude Security 서비스의 결과를 세션에서 읽어요.</td></tr><tr><td><b>ci-review</b></td><td>GitHub Actions로 풀 리퀘스트마다 자동 점검해요.</td></tr><tr><td><b>install-cli</b></td><td>터미널용 claude-security 명령을 설치해요(리눅스 샌드박스 전용).</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 플러그인을 설치하고 /reload-plugins 해요.</li><li>/claude-security 를 입력하고 메뉴에서 할 일을 골라요.</li><li>범위(전체·일부)와 노력(low·medium·high)을 고르고, 시간·비용 확인에 &#x27;네&#x27;를 해요.</li><li>끝나면 CLAUDE-SECURITY-&lt;시각&gt;/ 폴더의 보고서를 읽어요.</li><li>원하면 &#x27;패치 제안&#x27;으로 고칠 파일을 받아요. 적용은 내가 직접 정해요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>작은 메모 API를 스캔하면 &quot;/calc에서 eval로 아무 코드나 실행됨(CRITICAL)&quot;, &quot;/memos에서 SQL 인젝션(HIGH)&quot;을 줄 번호·공격 예시·고칠 방법과 함께 보고하고, &quot;패치 파일을 만들어 드릴까요?&quot;라고 물어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>내 권한으로 돌아요. 내 코드나 점검 허락을 받은 코드에만 쓰세요. 못 믿는 코드는 가상 머신 같은 격리 환경에서 돌리라고 해요.</li><li>작은 코드도 몇 달러가 들어요. high나 공격 표면 분석은 훨씬 오래 걸리고 비싸요.</li><li>돌릴 때마다 결과가 조금씩 달라요. 다른 보안 도구·코드 리뷰를 대신하지 않아요.</li><li>보고서 속 비밀 값은 AI가 [REDACTED]로 가리지만 보장은 아니에요. 공유 전에 직접 확인하세요.</li><li>기본으로 사용 횟수 같은 통계를 보내요. DISABLE_TELEMETRY=1 로 끌 수 있어요.</li></ul></section></div>
+      <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
+      <p class="source">공식 저장소: <a href="https://github.com/anthropics/claude-plugins-official" rel="noopener">github.com/anthropics/claude-plugins-official</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
+      <nav class="term-nav"><a href="/library/skills/caveman/"><small>← 이전</small>Caveman</a><a class="next" href="/library/skills/ui-ux-pro-max/"><small>다음 →</small>UI UX Pro Max</a></nav>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>

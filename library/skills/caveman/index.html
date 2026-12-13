@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Caveman: &quot;적은 말로 될 걸 왜 많이 말해?&quot;가 구호인 도구예요. 켜 두면 인사·되풀이·&quot;제가 해 볼게요&quot; 같은 말을 빼고, 결론부터 짧은 문장으로 답해요. 코드·명령어·오류 문구는 글자 그대로 남겨요. 지금은 짧게 말하기 말고도 읽는 글 줄이기, 모델 자동 고르기 같은 기능을 묶은 큰 도구가 됐어요.">
+  <meta name="robots" content="index,follow">
+  <title>Caveman — Claude의 답을 군더더기 없이 짧게 말하게 만들어서 출력 토큰을 줄이는 플러그인 | DECHIVE 스킬 사전</title>
+  <link rel="canonical" href="https://dechive.app/library/skills/caveman/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="Caveman — 하는 일과 설치법">
+  <meta property="og:description" content="Claude의 답을 군더더기 없이 짧게 말하게 만들어서 출력 토큰을 줄이는 플러그인">
+  <meta property="og:url" content="https://dechive.app/library/skills/caveman/">
+  <meta property="og:image" content="https://dechive.app/library/files/skills/caveman-answer.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/caveman/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "Caveman", "item": "https://dechive.app/library/skills/caveman/"}]}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213m">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261213m" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
+      <p class="eyebrow">SKILL · 만들기</p>
+      <h1>Caveman</h1>
+      <p class="lib-lead">Claude의 답을 군더더기 없이 짧게 말하게 만들어서 출력 토큰을 줄이는 플러그인</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term skill">
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-13</span><span>★ 126,467</span><span>Apache-2.0</span></p>
+      <p class="what">&quot;적은 말로 될 걸 왜 많이 말해?&quot;가 구호인 도구예요. 켜 두면 인사·되풀이·&quot;제가 해 볼게요&quot; 같은 말을 빼고, 결론부터 짧은 문장으로 답해요. 코드·명령어·오류 문구는 글자 그대로 남겨요. 지금은 짧게 말하기 말고도 읽는 글 줄이기, 모델 자동 고르기 같은 기능을 묶은 큰 도구가 됐어요.</p>
+      <section class="sk-glance" aria-label="한눈에 보기">
+        <p class="sk-gtop"><span class="grade g-low">효과 작음</span><b>기대보다 차이가 작았어요</b></p>
+        <p class="sk-gv">답이 실제로 3분의 1쯤 짧아졌어요(글자 -35%, 출력 토큰 -36%). 그런데 규칙 글이 매번 따라 들어가서, 질문 하나짜리에서는 비용이 오히려 약 15% 더 나왔어요. 긴 대화에서 답을 많이 받을 때나 의미가 있어요.</p>
+        <ul class="sk-facts"><li><b>걸린 시간</b>약 10초 (없을 때 약 14초)</li><li><b>비용</b>약 $0.18 (2턴) / 없을 때 약 $0.16</li><li><b>결과</b>답 길이 -35%, 비용은 +15%</li></ul>
+        <nav class="sk-jump" aria-label="이 페이지 순서"><span>이 페이지</span><a href="#when">① 언제 쓰나</a><a href="#tried">② 돌려 본 결과</a><a href="#install">③ 설치</a><a href="#first">④ 첫 부탁</a><a href="#more">⑤ 자세히</a></nav>
+      </section>
+      <section class="when" id="when"><h2>이럴 때 쓰세요</h2><ul><li>Claude 설명이 너무 길어서 읽기 지칠 때</li><li>긴 작업 대화에서 출력 토큰을 아끼고 싶을 때</li></ul></section>
+      <section class="sk-tried" id="tried"><h2>직접 돌려 봤어요 <small>2026-12-13</small></h2>
+            <p class="sk-verdict">답이 실제로 3분의 1쯤 짧아졌어요(글자 -35%, 출력 토큰 -36%). 그런데 규칙 글이 매번 따라 들어가서, 질문 하나짜리에서는 비용이 오히려 약 15% 더 나왔어요. 긴 대화에서 답을 많이 받을 때나 의미가 있어요.</p>
+            <ul class="sk-facts"><li><b>걸린 시간</b>약 10초 (없을 때 약 14초)</li><li><b>비용</b>약 $0.18 (2턴) / 없을 때 약 $0.16</li><li><b>결과</b>답 길이 -35%, 비용은 +15%</li><li><b>버전</b>caveman 5.1.0 (Claude Code 플러그인)</li></ul>
+            <p class="sk-asked"><b>시킨 말</b>이 폴더에 있는 sample.py가 무슨 일을 하는지 설명하고, 고칠 점 3가지를 알려 줘.</p>
+            <div class="sk-shots"><figure><img src="/library/files/skills/caveman-answer.jpg" width="1280" height="800" alt="같은 질문의 답: 왼쪽 caveman 켬, 오른쪽 없음" loading="lazy"><figcaption>같은 질문의 답: 왼쪽 caveman 켬, 오른쪽 없음</figcaption></figure></div>
+            <h3>이렇게 됐어요</h3><ul><li>같은 sample.py, 같은 질문을 caveman을 켠 폴더와 아무것도 없는 폴더에서 두 번씩 물었어요.</li><li>답 길이: 켰을 때 평균 1,128자, 없을 때 1,724자. 약 35% 짧아졌어요. 출력 토큰도 998 대 1,562로 약 36% 줄었어요.</li><li>찾아낸 문제는 거의 같았어요(오류를 다 삼키는 except, 파일을 안 닫음, 입력 검사 없음). 없는 쪽이 &#x27;실행 위치에 따라 저장 파일이 바뀜&#x27;을 하나 더 짚었어요.</li><li>비용은 켰을 때 평균 $0.182, 없을 때 $0.159로 오히려 약 15% 더 나왔어요. caveman 규칙 글(약 4천 토큰)이 매 대화 처음에 들어가기 때문이에요.</li><li>말투는 &#x27;~함&#x27;, &#x27;~음&#x27;처럼 끊어 쓰는 메모체가 됐어요. 2번째 실행에선 중간부터 &#x27;~습니다&#x27;로 돌아오기도 했어요.</li></ul>
+            <h3>막힌 곳</h3><ul><li>claude -p(스크립트 실행)에서는 기본으로 꺼져 있어요. README대로 CAVEMAN_DEFAULT_MODE=caveman 환경 변수를 넣고 돌렸어요(비교 폴더에도 똑같이 넣었어요).</li><li>켤 때마다 &#x27;상태 표시줄 배지를 ~/.claude/settings.json에 설정해 드릴까요?&#x27;라고 먼저 물어요. 1번째 답 끝에 실제로 이 질문이 붙었어요. 설정 파일은 건드리지 않았어요.</li><li>플러그인이 홈 폴더 ~/.claude 안에 .caveman-active 같은 작은 기록 파일 5개와 ~/.claude/hooks/caveman-statusline.sh(상태 표시줄 스크립트)를 만들었어요. 테스트 뒤 모두 지웠어요.</li><li>README의 대표 설치법(npx @caveman-ai/cli)은 모든 AI 도구에 로컬 프록시까지 까는 방식이라 이번엔 시험하지 않았어요. 짧게 말하기(스킬) 부분만 Claude Code 플러그인으로, 이 폴더에만 깔아서 시험했어요.</li><li>질문 1개 × 2번이라 숫자는 참고용이에요. &#x27;간단히 답해 줘&#x27;라고만 써도 되는지(README가 말하는 진짜 비교 대상)는 이번에 재지 않았어요.</li></ul></section><section class="sk-box"><h2>필요한 것</h2><ul><li>Claude Code (그 밖에 30개 넘는 AI 코딩 도구 지원)</li><li>Node.js (플러그인의 자동 켜기 장치가 Node로 돌아요. 전체 설치는 22.13 이상)</li><li>비용: 오픈소스(Apache-2.0)예요. 호스팅 서비스 Caveman Cloud는 따로예요</li></ul><p class="ww"><b>Claude 말고도</b> Claude Code, Codex, Gemini CLI, Cursor, Windsurf, Cline, GitHub Copilot, opencode 등 30개 이상</p></section>
+      <section class="prompts" id="install">
+        <h2>설치</h2>
+        <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
+        <div class="cmd"><p class="cmd-label">짧게 말하기만 (Claude Code 플러그인)</p><pre><code>claude plugin marketplace add JuliusBrussee/caveman &amp;&amp; claude plugin install caveman@caveman</code></pre><button type="button" class="copy-say" data-copy="claude plugin marketplace add JuliusBrussee/caveman &amp;&amp; claude plugin install caveman@caveman">복사</button></div><div class="cmd"><p class="cmd-label">Claude Code 안에서</p><pre><code>/plugin marketplace add JuliusBrussee/caveman 다음 /plugin install caveman@caveman</code></pre><button type="button" class="copy-say" data-copy="/plugin marketplace add JuliusBrussee/caveman 다음 /plugin install caveman@caveman">복사</button></div><div class="cmd"><p class="cmd-label">전부 (컴퓨터의 AI 도구 모두에 설치)</p><pre><code>npx @caveman-ai/cli@latest</code></pre><button type="button" class="copy-say" data-copy="npx @caveman-ai/cli@latest">복사</button></div>
+      </section>
+      <section class="prompts" id="first">
+        <h2>설치하고 첫 부탁</h2>
+        <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>이 폴더에 있는 sample.py가 무슨 일을 하는지 설명하고, 고칠 점 3가지를 알려 줘.</code></pre><button type="button" class="copy-say" data-copy="이 폴더에 있는 sample.py가 무슨 일을 하는지 설명하고, 고칠 점 3가지를 알려 줘.">복사</button></div>
+      </section>
+      <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>caveman</b></td><td>기본 모드. 결론부터, 한 문장에 한 가지, 군더더기 없이 답해요.</td></tr><tr><td><b>ultracave</b></td><td>더 세게 줄여요. 한 단어면 될 땐 한 단어로 답해요.</td></tr><tr><td><b>megacave</b></td><td>한문(文言文) 말투로 글자 수를 극단적으로 줄여요.</td></tr><tr><td><b>caveman-commit</b></td><td>커밋 메시지를 짧게, 의도만 남겨 써요.</td></tr><tr><td><b>caveman-review</b></td><td>코드 리뷰를 문제 하나에 한 줄(위치·문제·고칠 방법)로 써요.</td></tr><tr><td><b>caveman-compress</b></td><td>CLAUDE.md 같은 메모 파일을 짧게 줄여 읽는 토큰을 아껴요. 원본은 따로 보관해요.</td></tr><tr><td><b>caveman-stats</b></td><td>이번 대화에서 토큰을 얼마나 썼는지 보여 줘요.</td></tr><tr><td><b>cavecrew</b></td><td>코드 찾기·작은 수정·리뷰를 짧게 말하는 보조 AI에게 맡기게 해요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 플러그인을 설치해요.</li><li>새 대화를 열면 자동으로 켜져요. 안 켜지면 /caveman 을 입력해요.</li><li>평소처럼 물어봐요. 답이 짧은 메모체로 와요.</li><li>더 줄이려면 /ultracave, 원래대로 돌아가려면 &quot;stop caveman&quot;이라고 말해요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>같은 질문에 보통 Claude는 &quot;파일을 닫지 않고, 오류를 전부 덮어 버립니다&quot;처럼 풀어서 쓰는데, caveman을 켜면 &quot;맨 except:가 오류를 전부 삼킴&quot;처럼 짧게 끊어서 답해요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>규칙 글(약 4천 토큰)이 대화 시작마다 들어가요. 질문 하나짜리 대화에선 답이 짧아져도 비용이 오히려 늘 수 있어요.</li><li>README도 &quot;간단히 답해 줘&quot; 한 줄과 비교하면 차이가 3% 정도라고 적어 두었어요.</li><li>켜면 상태 표시줄 배지를 ~/.claude/settings.json에 넣자고 먼저 권해요. 원하지 않으면 거절하면 돼요.</li><li>대표 설치법(npx @caveman-ai/cli)은 컴퓨터의 모든 AI 도구와 로컬 프록시까지 바꿔요. 짧게 말하기만 원하면 플러그인만 까는 게 안전해요.</li><li>claude -p 같은 스크립트 실행에서는 기본으로 꺼져 있어요. CAVEMAN_DEFAULT_MODE=caveman 으로 켜요.</li><li>한국어에선 말투가 중간에 &quot;~습니다&quot;로 돌아오기도 했어요.</li></ul></section></div>
+      <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
+      <p class="source">공식 저장소: <a href="https://github.com/JuliusBrussee/caveman" rel="noopener">github.com/JuliusBrussee/caveman</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
+      <nav class="term-nav"><a href="/library/skills/agency-agents/"><small>← 이전</small>The Agency (agency-agents)</a><a class="next" href="/library/skills/claude-security/"><small>다음 →</small>Claude Security</a></nav>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
