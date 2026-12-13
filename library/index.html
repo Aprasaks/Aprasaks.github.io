@@ -23,23 +23,62 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261213q">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213s">
   <link rel="stylesheet" href="/assets/site-header.css">
-  <script src="/assets/library.js?v=20261213q" defer></script>
+  <script src="/assets/library.js?v=20261213s" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero lib-hero-home ez-hero">
+  <section class="lib-hero lib-hero-home ez-hero ez-maphero">
     <header class="site-header">
       <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
     </header>
-    <div class="wrap">
-      <p class="eyebrow">DECHIVE 자료실 · Claude로 직접 해 본 것만</p>
-      <h1>Claude에게 말만 했는데<br><em>이런 게 나왔어요</em></h1>
-      <p class="lib-lead">코딩 몰라도 돼요. 아래는 전부 우리가 Claude에게 실제로 시켜서 나온 결과예요. 무슨 말을 했는지, 몇 분 걸렸는지 그대로 적었어요. 똑같이 복사해서 말하면 돼요.</p>
-      <div class="ez-cta"><a class="ez-btn" href="/library/start/">처음이라면, 따라 하기부터 →</a><a class="ez-btn ghost" href="#made">만든 것 구경하기</a></div>
-      <ul class="ez-stats"><li><b>22개</b>직접 돌려 본 스킬</li><li><b>101개</b>영상 용어 (영상 포함)</li><li><b>0원</b>여기 보는 데 드는 돈</li></ul>
+    <div class="wrap ez-hgrid">
+      <div class="ez-copy">
+        <p class="eyebrow">DECHIVE 자료실 · Claude로 직접 해 본 것만</p>
+        <h1>Claude에게 말만 했는데<br><em>이런 게 나왔어요</em></h1>
+        <p class="lib-lead">코딩 몰라도 돼요. 오른쪽 그림처럼 Claude는 스킬을 꺼내 보고, 다른 앱과 이어지고, 내 컴퓨터에 결과 파일을 만들어요. 아래 결과는 전부 우리가 실제로 시켜서 나온 거예요.</p>
+        <div class="ez-cta"><a class="ez-btn" href="/library/start/">처음이라면, 따라 하기부터 →</a><a class="ez-btn ghost" href="#made">만든 것 구경하기</a></div>
+        <ul class="ez-stats"><li><b>22개</b>직접 돌려 본 스킬</li><li><b>101개</b>영상 용어 (영상 포함)</li><li><b>0원</b>여기 보는 데 드는 돈</li></ul>
+      </div>
+      <div class="ez-map">
+      <div class="hm-wrap" data-steps="p-me;me claude;① 내가 말로 부탁해요|p-oss;oss skill;② 오픈소스에서 받은 스킬이 깔려 있어요|p-skill;skill claude;③ Claude가 스킬(매뉴얼)을 꺼내 봐요|p-mcp p-app;mcp claude;④ 필요하면 MCP로 다른 앱과 이어져요|p-out;code out;⑤ Claude Code가 내 컴퓨터에 파일을 만들어요">
+        <svg class="hm" viewBox="0 0 640 600" aria-labelledby="hm-title" role="img">
+      <title id="hm-title">Claude가 일하는 구조: 나, Claude, Claude Code, 스킬, 오픈소스, MCP, 결과물</title>
+      <defs>
+        <radialGradient id="hm-glow" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#e08a5f" stop-opacity=".55"/>
+          <stop offset="1" stop-color="#e08a5f" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <g class="hm-ring" data-n="code" tabindex="0" role="button" aria-label="Claude Code: 내 컴퓨터 작업실">
+        <circle class="hm-ring-c" cx="320" cy="300" r="128"/>
+        <text class="hm-ring-t" x="320" y="452">Claude Code · 내 컴퓨터 작업실</text>
+      </g>
+      
+      <path id="p-me" class="hm-path" d="M150 470 C 200 430, 230 390, 262 352"/>
+      <path id="p-oss" class="hm-path" d="M246 82 C 180 100, 130 130, 112 160"/>
+      <path id="p-skill" class="hm-path" d="M168 222 C 210 240, 236 256, 258 270"/>
+      <path id="p-mcp" class="hm-path" d="M472 222 C 430 240, 404 256, 382 270"/>
+      <path id="p-app" class="hm-path" d="M540 160 C 540 130, 560 112, 580 100"/>
+      <path id="p-out" class="hm-path" d="M398 374 C 440 410, 470 440, 486 470"/>
+      <circle class="hm-glow" cx="320" cy="300" r="110" fill="url(#hm-glow)"/>
+      <g class="hm-core" data-n="claude" tabindex="0" role="button" aria-label="Claude: 생각하는 두뇌">
+        <circle cx="320" cy="300" r="70"/>
+        <text class="hm-name" x="320" y="296">Claude</text>
+        <text class="hm-sub" x="320" y="324">두뇌</text>
+      </g>
+      <g class="hm-node" data-n="me" tabindex="0" role="button" aria-label="나: 말로 부탁"><rect x="10" y="460" width="164" height="80" rx="18"/><text class="hm-name" x="92" y="496">나</text><text class="hm-sub" x="92" y="524">말로 부탁</text></g><g class="hm-node" data-n="oss" tabindex="0" role="button" aria-label="오픈소스: 공개된 무료 공구"><rect x="238" y="22" width="164" height="80" rx="18"/><text class="hm-name" x="320" y="58">오픈소스</text><text class="hm-sub" x="320" y="86">공개된 무료 공구</text></g><g class="hm-node" data-n="skill" tabindex="0" role="button" aria-label="스킬: 업무 매뉴얼"><rect x="18" y="160" width="164" height="80" rx="18"/><text class="hm-name" x="100" y="196">스킬</text><text class="hm-sub" x="100" y="224">업무 매뉴얼</text></g><g class="hm-node" data-n="mcp" tabindex="0" role="button" aria-label="MCP: 다른 앱과 잇는 단자"><rect x="458" y="160" width="164" height="80" rx="18"/><text class="hm-name" x="540" y="196">MCP</text><text class="hm-sub" x="540" y="224">다른 앱과 잇는 단자</text></g><g class="hm-node" data-n="out" tabindex="0" role="button" aria-label="결과물: 파일 · 영상 · 문서"><rect x="466" y="460" width="164" height="80" rx="18"/><text class="hm-name" x="548" y="496">결과물</text><text class="hm-sub" x="548" y="524">파일 · 영상 · 문서</text></g>
+      <text class="hm-app" x="586" y="58">Gmail</text><text class="hm-app" x="600" y="84">Notion</text><text class="hm-app" x="584" y="110">Figma</text>
+      <circle class="hm-dot" r="7"/>
+    </svg>
+        <p class="hm-cap" aria-live="polite">① 내가 말로 부탁해요</p>
+        <div class="hm-info" hidden></div>
+        <p class="hm-hint">칸을 누르면 설명이 나와요</p>
+        <template data-n="me"><b>나</b><span>코딩 대신 말로 시켜요. "빵집 소개 페이지 만들어 줘" 한 문장이면 시작돼요.</span><a href="/library/start/">자세히 보기 →</a></template><template data-n="claude"><b>Claude</b><span>부탁을 이해하고, 어떤 순서로 할지 계획해요. 모르면 먼저 물어봐요.</span><a href="/library/start/">자세히 보기 →</a></template><template data-n="code"><b>Claude Code</b><span>Claude가 내 컴퓨터 폴더 안에서 직접 파일을 만들고 고치는 버전이에요. 채팅과 달리 결과가 폴더에 바로 생겨요.</span><a href="/library/start/#s1">자세히 보기 →</a></template><template data-n="oss"><b>오픈소스</b><span>설계도가 공개된 무료 프로그램이에요. 좋은 스킬과 도구는 대부분 깃허브에 무료로 올라와 있어요.</span><a href="/library/open-source/">자세히 보기 →</a></template><template data-n="skill"><b>스킬</b><span>Claude에게 주는 일하는 방법서예요. 깔아 두면 그 일을 할 때 꺼내 보고 같은 방법으로 더 잘해요.</span><a href="/library/what-is-skill/">자세히 보기 →</a></template><template data-n="mcp"><b>MCP</b><span>Claude를 지메일·노션·피그마 같은 앱에 연결하는 공통 규격이에요. AI용 USB-C 단자예요.</span><a href="/library/what-is-mcp/">자세히 보기 →</a></template><template data-n="out"><b>결과물</b><span>홈페이지(index.html), 쇼츠 영상(mp4), 보고서까지. 폴더에 생긴 파일을 열어 보면 돼요.</span><a href="/library/#made">자세히 보기 →</a></template>
+      </div>
+      </div>
     </div>
   </section>
 
@@ -123,7 +162,26 @@
       </section>
     </div>
   </main>
-
+<script>
+(()=>{const w=document.querySelector('.hm-wrap');if(!w)return;
+const svg=w.querySelector('svg'),cap=w.querySelector('.hm-cap'),info=w.querySelector('.hm-info'),dot=svg.querySelector('.hm-dot');
+const steps=w.dataset.steps.split('|').map(s=>{const [p,on,c]=s.split(';');return{p:p.split(' '),on:on.split(' '),c}});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let i=0,t0=0,timer,raf,paused=false;
+function show(k){i=k;const s=steps[i];svg.querySelectorAll('.on').forEach(e=>e.classList.remove('on'));
+ s.p.forEach(id=>svg.getElementById(id)?.classList.add('on'));
+ s.on.forEach(n=>svg.querySelectorAll(`[data-n="${n}"]`).forEach(e=>e.classList.add('on')));
+ cap.textContent=s.c;t0=performance.now();}
+function move(now){const p=svg.getElementById(steps[i].p[0]);if(p&&!reduce){const L=p.getTotalLength(),f=Math.min(1,(now-t0)/1600),pt=p.getPointAtLength(L*f);
+ dot.setAttribute('cx',pt.x);dot.setAttribute('cy',pt.y);dot.style.opacity=f<1?1:0;}raf=requestAnimationFrame(move);}
+function next(){if(!paused)show((i+1)%steps.length);}
+show(0);if(!reduce){raf=requestAnimationFrame(move);}timer=setInterval(next,reduce?4000:2600);
+svg.querySelectorAll('[data-n]').forEach(g=>{const open=()=>{const tp=w.querySelector(`template[data-n="${g.dataset.n}"]`);
+ info.innerHTML='';info.append(tp.content.cloneNode(true));const x=document.createElement('button');x.type='button';x.className='hm-x';x.textContent='닫기';x.onclick=()=>{info.hidden=true;paused=false;g.classList.remove('pick');};info.append(x);info.hidden=false;paused=true;
+ svg.querySelectorAll('.pick').forEach(e=>e.classList.remove('pick'));g.classList.add('pick');};
+ g.addEventListener('click',open);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});
+document.addEventListener('visibilitychange',()=>{paused=document.hidden||!info.hidden;});
+})();
+</script>
   <footer class="lib-footer">
     <div class="wrap">
       <span>© DECHIVE</span>
