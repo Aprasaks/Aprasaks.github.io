@@ -21,9 +21,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261213j">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213m">
   <link rel="stylesheet" href="/assets/site-header.css">
-  <script src="/assets/library.js?v=20261213j" defer></script>
+  <script src="/assets/library.js?v=20261213m" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">본문으로 바로가기</a>
@@ -44,7 +44,13 @@
     <div class="wrap term skill">
       <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-13</span><span>★ 162,858</span><span>MIT</span></p>
       <p class="what">Claude가 만든 화면이 다 비슷하고 촌스러울 때 넣는 디자인 스킬이에요. 색, 글꼴, 배치 같은 규칙을 Claude가 참고하게 해 줘요.</p>
-      <section class="when"><h2>이럴 때 쓰세요</h2><ul><li>홈페이지·랜딩 페이지 만들 때</li><li>결과 화면이 늘 비슷할 때</li></ul></section>
+      <section class="sk-glance" aria-label="한눈에 보기">
+        <p class="sk-gtop"><span class="grade g-low">효과 작음</span><b>기대보다 차이가 작았어요</b></p>
+        <p class="sk-gv">접근성·다크 모드·색 대비를 빠뜨리지 않게 해 줘요. 하지만 &quot;더 예쁜 결과&quot;는 이번 시험에선 차이가 거의 없었어요.</p>
+        <ul class="sk-facts"><li><b>걸린 시간</b>2분 14초 (없이: 1분 42초)</li><li><b>비용</b>약 $0.75 (없이: $0.50)</li></ul>
+        <nav class="sk-jump" aria-label="이 페이지 순서"><span>이 페이지</span><a href="#when">① 언제 쓰나</a><a href="#tried">② 돌려 본 결과</a><a href="#install">③ 설치</a><a href="#first">④ 첫 부탁</a><a href="#more">⑤ 자세히</a></nav>
+      </section>
+      <section class="when" id="when"><h2>이럴 때 쓰세요</h2><ul><li>홈페이지·랜딩 페이지 만들 때</li><li>결과 화면이 늘 비슷할 때</li></ul></section>
       <section class="sk-tried" id="tried"><h2>직접 돌려 봤어요 <small>2026-12-13</small></h2>
             <p class="sk-verdict">접근성·다크 모드·색 대비를 빠뜨리지 않게 해 줘요. 하지만 &quot;더 예쁜 결과&quot;는 이번 시험에선 차이가 거의 없었어요.</p>
             <ul class="sk-facts"><li><b>걸린 시간</b>2분 14초 (없이: 1분 42초)</li><li><b>비용</b>약 $0.75 (없이: $0.50)</li></ul>
@@ -52,16 +58,16 @@
             <div class="sk-shots"><figure><img src="/library/files/skills/uiux-with.jpg" width="1280" height="800" alt="스킬 켜고 만든 페이지" loading="lazy"><figcaption>스킬 켜고 만든 페이지</figcaption></figure><figure><img src="/library/files/skills/uiux-without.jpg" width="1280" height="800" alt="같은 말, 스킬 없이 만든 페이지" loading="lazy"><figcaption>같은 말, 스킬 없이 만든 페이지</figcaption></figure></div>
             <h3>이렇게 됐어요</h3><ul><li>스킬의 디자인 검색이 갈색·크림색 색 조합과 색 코드를 근거와 함께 내놨어요.</li><li>그런데 빵집에 스타트업·게임용 스타일, 한글이 없는 어린이 앱 글꼴을 추천해서 Claude가 그건 버렸어요.</li><li>결과 화면은 스킬 없이 만든 것과 눈으로 거의 같았어요. 차이는 다크 모드가 들어간 정도예요.</li></ul>
             <h3>막힌 곳</h3><ul><li>헤드리스 실행이라 &quot;먼저 보여 주고 기다리기&quot;는 안 됐어요. 두 쪽 다 바로 파일까지 썼어요.</li></ul></section><section class="sk-box"><h2>필요한 것</h2><ul><li>Claude Code (또는 공식 안내에 적힌 다른 AI 코딩 도구)</li><li>Python 3.x (검색 스크립트용, 기본 기능만 써서 추가 설치나 인터넷 연결은 하지 않는다고 적혀 있어요)</li><li>uipro 명령어로 설치할 때는 npm(Node) 필요: npm install -g ui-ux-pro-max-cli</li><li>비용: 이 저장소(Basic)는 오픈소스로 무료예요. 로고·브랜드·배너 등이 들어간 유료 Premium 버전이 따로 있어요</li></ul><p class="ww"><b>Claude 말고도</b> Cursor, Windsurf, Antigravity, GitHub Copilot, Kiro, Codex CLI, Gemini CLI, Roo Code, Continue, OpenCode, Trae, Amazon Q Developer 등 20개가 넘는 AI 도구 (uipro init --ai &lt;이름&gt;)</p></section>
-      <section class="prompts">
+      <section class="prompts" id="install">
         <h2>설치</h2>
         <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
         <div class="cmd"><p class="cmd-label">마켓 추가 (Claude Code 안에서)</p><pre><code>/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill</code></pre><button type="button" class="copy-say" data-copy="/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill">복사</button></div><div class="cmd"><p class="cmd-label">설치</p><pre><code>/plugin install ui-ux-pro-max@ui-ux-pro-max-skill</code></pre><button type="button" class="copy-say" data-copy="/plugin install ui-ux-pro-max@ui-ux-pro-max-skill">복사</button></div>
       </section>
-      <section class="prompts">
+      <section class="prompts" id="first">
         <h2>설치하고 첫 부탁</h2>
         <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>동네 빵집 소개 페이지를 만들어 줘. 만들기 전에 어떤 색과 글꼴을 쓸지 먼저 정해서 보여 줘.</code></pre><button type="button" class="copy-say" data-copy="동네 빵집 소개 페이지를 만들어 줘. 만들기 전에 어떤 색과 글꼴을 쓸지 먼저 정해서 보여 줘.">복사</button></div>
       </section>
-      <section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>Design System Generator (--design-system)</b></td><td>&quot;뷰티 스파 랜딩페이지&quot;처럼 말하면 화면 구성·스타일·색·글꼴·주의할 점을 한 번에 묶은 디자인 규칙표를 만들어 줘요.</td></tr><tr><td><b>80가지 UI 스타일 (51개 기본 사용)</b></td><td>Glassmorphism, Minimalism, Brutalism, Bento Grid, Dark Mode 같은 화면 스타일을 골라 줘요.</td></tr><tr><td><b>194개 색 조합 · 74개 글꼴 짝</b></td><td>업종(194가지)에 맞춘 색 조합과 Google Fonts 글꼴 짝을 추천해요.</td></tr><tr><td><b>141개 UX 가이드라인</b></td><td>글자 잘림, 키보드 포커스, 색 대비 같은 사용성 규칙과 하지 말아야 할 것(안티패턴)을 알려 줘요.</td></tr><tr><td><b>22개 기술 스택 안내 (--stack)</b></td><td>React, Next.js, Vue, SwiftUI, Flutter, HTML+Tailwind(기본값) 등 만드는 도구에 맞춘 안내를 줘요.</td></tr><tr><td><b>--persist (MASTER.md 저장)</b></td><td>디자인 규칙을 design-system 폴더의 MASTER.md 파일로 저장해서 다음 대화에서도 같은 규칙을 써요.</td></tr><tr><td><b>/ui-ux-pro-max</b></td><td>Kiro, Roo Code, KiloCode에서 쓰는 슬래시 명령어예요. Claude Code에서는 화면 작업을 부탁하면 저절로 켜져요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill 을 입력하고, 이어서 /plugin install ui-ux-pro-max@ui-ux-pro-max-skill 로 설치해요.</li><li>평소처럼 말로 부탁해요. 예: &quot;Build a landing page for my SaaS product&quot; (내 서비스 소개 페이지 만들어 줘)</li><li>스킬이 업종에 맞는 디자인 규칙표(색·글꼴·화면 구성)를 먼저 만들어요.</li><li>그 규칙대로 화면 코드를 만들고, 마지막에 대비·포커스 같은 점검 목록으로 확인해요.</li><li>원하는 기술(예: React, Flutter)이 있으면 부탁할 때 같이 말해요. 말하지 않으면 HTML + Tailwind로 만들어요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>&quot;Serenity Spa&quot;라는 뷰티 스파 예시에서 화면 구성(Hero → 서비스 → 후기 → 예약 → 연락처), 스타일(Soft UI Evolution), 색(연분홍 #E8B4B8, 세이지 그린, 금색 버튼), 글꼴(Cormorant Garamond / Montserrat), 피해야 할 것(네온 색, 거친 애니메이션), 출시 전 점검 목록을 한 표로 보여 줘요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>검색 결과는 디자인 안내일 뿐이에요. 기존 앱을 저절로 고쳐 주지는 않아요.</li><li>Python이 없으면 사람이 직접 설치해야 해요. AI가 내 컴퓨터에 프로그램을 설치하지 않도록 되어 있어요.</li><li>예전 패키지 이름인 uipro-cli는 오래된 것이라 쓰지 말라고 적혀 있어요. 지금 이름은 ui-ux-pro-max-cli예요.</li></ul></section>
+      <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>Design System Generator (--design-system)</b></td><td>&quot;뷰티 스파 랜딩페이지&quot;처럼 말하면 화면 구성·스타일·색·글꼴·주의할 점을 한 번에 묶은 디자인 규칙표를 만들어 줘요.</td></tr><tr><td><b>80가지 UI 스타일 (51개 기본 사용)</b></td><td>Glassmorphism, Minimalism, Brutalism, Bento Grid, Dark Mode 같은 화면 스타일을 골라 줘요.</td></tr><tr><td><b>194개 색 조합 · 74개 글꼴 짝</b></td><td>업종(194가지)에 맞춘 색 조합과 Google Fonts 글꼴 짝을 추천해요.</td></tr><tr><td><b>141개 UX 가이드라인</b></td><td>글자 잘림, 키보드 포커스, 색 대비 같은 사용성 규칙과 하지 말아야 할 것(안티패턴)을 알려 줘요.</td></tr><tr><td><b>22개 기술 스택 안내 (--stack)</b></td><td>React, Next.js, Vue, SwiftUI, Flutter, HTML+Tailwind(기본값) 등 만드는 도구에 맞춘 안내를 줘요.</td></tr><tr><td><b>--persist (MASTER.md 저장)</b></td><td>디자인 규칙을 design-system 폴더의 MASTER.md 파일로 저장해서 다음 대화에서도 같은 규칙을 써요.</td></tr><tr><td><b>/ui-ux-pro-max</b></td><td>Kiro, Roo Code, KiloCode에서 쓰는 슬래시 명령어예요. Claude Code에서는 화면 작업을 부탁하면 저절로 켜져요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill 을 입력하고, 이어서 /plugin install ui-ux-pro-max@ui-ux-pro-max-skill 로 설치해요.</li><li>평소처럼 말로 부탁해요. 예: &quot;Build a landing page for my SaaS product&quot; (내 서비스 소개 페이지 만들어 줘)</li><li>스킬이 업종에 맞는 디자인 규칙표(색·글꼴·화면 구성)를 먼저 만들어요.</li><li>그 규칙대로 화면 코드를 만들고, 마지막에 대비·포커스 같은 점검 목록으로 확인해요.</li><li>원하는 기술(예: React, Flutter)이 있으면 부탁할 때 같이 말해요. 말하지 않으면 HTML + Tailwind로 만들어요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>&quot;Serenity Spa&quot;라는 뷰티 스파 예시에서 화면 구성(Hero → 서비스 → 후기 → 예약 → 연락처), 스타일(Soft UI Evolution), 색(연분홍 #E8B4B8, 세이지 그린, 금색 버튼), 글꼴(Cormorant Garamond / Montserrat), 피해야 할 것(네온 색, 거친 애니메이션), 출시 전 점검 목록을 한 표로 보여 줘요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>검색 결과는 디자인 안내일 뿐이에요. 기존 앱을 저절로 고쳐 주지는 않아요.</li><li>Python이 없으면 사람이 직접 설치해야 해요. AI가 내 컴퓨터에 프로그램을 설치하지 않도록 되어 있어요.</li><li>예전 패키지 이름인 uipro-cli는 오래된 것이라 쓰지 말라고 적혀 있어요. 지금 이름은 ui-ux-pro-max-cli예요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" rel="noopener">github.com/nextlevelbuilder/ui-ux-pro-max-skill</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
       <nav class="term-nav"><a href="/library/skills/pixel-agents/"><small>← 이전</small>Pixel Agents</a><a class="next" href="/library/skills/awesome-design-md/"><small>다음 →</small>awesome-design-md</a></nav>

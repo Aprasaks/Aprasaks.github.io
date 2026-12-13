@@ -15,17 +15,15 @@
   <meta property="og:title" content="ECC (Everything Claude Code) — 하는 일과 설치법">
   <meta property="og:description" content="계획·검토·보안 점검 같은 &#x27;직원&#x27; 에이전트와 스킬을 한꺼번에 넣어 주는 묶음">
   <meta property="og:url" content="https://dechive.app/library/skills/ecc/">
-  <meta property="og:image" content="https://dechive.app/library/files/og-library.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image" content="https://dechive.app/library/files/skills/ecc-result.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/ecc/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "ECC (Everything Claude Code)", "item": "https://dechive.app/library/skills/ecc/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261213j">
+  <link rel="stylesheet" href="/assets/library.css?v=20261213m">
   <link rel="stylesheet" href="/assets/site-header.css">
-  <script src="/assets/library.js?v=20261213j" defer></script>
+  <script src="/assets/library.js?v=20261213m" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">본문으로 바로가기</a>
@@ -46,24 +44,30 @@
     <div class="wrap term skill">
       <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-13</span><span>★ 321,634</span><span>MIT</span></p>
       <p class="what">에이전트와 스킬을 아주 많이 한 번에 넣어 주는 큰 묶음이에요. 개발용으로 만들어졌지만 시장조사·글쓰기 같은 스킬도 들어 있어요. 양이 많으니 안내 설치(--guided)로 필요한 것만 고르는 게 좋아요.</p>
-      <section class="when"><h2>이럴 때 쓰세요</h2><ul><li>직원 여러 명처럼 역할을 나눠 맡기고 싶을 때</li></ul></section>
+      <section class="sk-glance" aria-label="한눈에 보기">
+        <p class="sk-gtop"><span class="grade g-if">조건부</span><b>조건이 맞으면 좋아요</b></p>
+        <p class="sk-gv">개발자가 /ecc:plan으로 계획을 받을 때는 쓸 만해요. 조사·글쓰기만 하려고 통째로 깔기엔 너무 커요.</p>
+        <ul class="sk-facts"><li><b>걸린 시간</b>58초</li><li><b>비용</b>약 $0.63</li><li><b>들어간 양</b>스킬 427 · 에이전트 72 · 명령 99 · 훅 28</li></ul>
+        <nav class="sk-jump" aria-label="이 페이지 순서"><span>이 페이지</span><a href="#when">① 언제 쓰나</a><a href="#tried">② 돌려 본 결과</a><a href="#install">③ 설치</a><a href="#first">④ 첫 부탁</a><a href="#more">⑤ 자세히</a></nav>
+      </section>
+      <section class="when" id="when"><h2>이럴 때 쓰세요</h2><ul><li>직원 여러 명처럼 역할을 나눠 맡기고 싶을 때</li></ul></section>
       <section class="sk-tried" id="tried"><h2>직접 돌려 봤어요 <small>2026-12-13</small></h2>
             <p class="sk-verdict">개발자가 /ecc:plan으로 계획을 받을 때는 쓸 만해요. 조사·글쓰기만 하려고 통째로 깔기엔 너무 커요.</p>
             <ul class="sk-facts"><li><b>걸린 시간</b>58초</li><li><b>비용</b>약 $0.63</li><li><b>들어간 양</b>스킬 427 · 에이전트 72 · 명령 99 · 훅 28</li></ul>
             <p class="sk-asked"><b>시킨 말</b>/ecc:plan &quot;할 일 앱에 마감일 추가&quot;</p>
-            
+            <div class="sk-shots"><figure><img src="/library/files/skills/ecc-result.jpg" width="1280" height="800" alt="/ecc:plan이 써 준 계획서 앞부분" loading="lazy"><figcaption>/ecc:plan이 써 준 계획서 앞부분</figcaption></figure></div>
             <h3>이렇게 됐어요</h3><ul><li>설치하면 대화마다 약 5만 토큰이 기본으로 붙어요. 그만큼 사용량이 빨리 닳아요.</li><li>/ecc:plan은 한국어로 기존 코드 위치(줄 번호까지), 위험 표, 확인 질문이 들어간 계획을 쓰고 코드는 건드리지 않았어요.</li><li>&quot;개발 아닌 일에 쓸 것만 골라 줘&quot;에는 영어로 답했고, 일부는 이름만 보고 짐작했다고 스스로 밝혔어요.</li></ul>
             <h3>막힌 곳</h3><ul><li>기본 설정이면 훅이 모든 도구 사용을 기록하고 ~/.claude/에 파일을 써요. 이번엔 ECC_HOOKS_ENABLED=false로 끄고 시험했어요.</li><li>같이 깔리는 MCP 하나가 실행할 때 npx로 프로그램을 내려받아서, 이번엔 막고 시험했어요.</li></ul></section><section class="sk-box"><h2>필요한 것</h2><ul><li>Node.js 18 이상</li><li>Claude Code 2.1 이상 + Git (Claude 플러그인 설치 시)</li><li>공개 저장소용은 무료(MIT)예요. 비공개 저장소용 ECC Pro(GitHub App)는 한 명당 월 19달러부터예요</li><li>API 키: 따로 필요 없어요. 쓰는 AI 도구 설정을 그대로 써요</li></ul><p class="ww"><b>Claude 말고도</b> Claude Code에서 가장 잘 돼요. Codex와 Qoder는 전용 플러그인이 있고, Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen, Kimi Code 등은 일부 기능만 되는 연결판이에요.</p></section>
-      <section class="prompts">
+      <section class="prompts" id="install">
         <h2>설치</h2>
         <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
         <div class="cmd"><p class="cmd-label">안내 따라 설치 (공식 추천)</p><pre><code>npx ecc-universal@2.2.3 setup</code></pre><button type="button" class="copy-say" data-copy="npx ecc-universal@2.2.3 setup">복사</button></div><div class="cmd"><p class="cmd-label">또는 Claude Code 안에서</p><pre><code>/plugin marketplace add https://github.com/affaan-m/ECC</code></pre><button type="button" class="copy-say" data-copy="/plugin marketplace add https://github.com/affaan-m/ECC">복사</button></div><div class="cmd"><p class="cmd-label">이어서 설치</p><pre><code>/plugin install ecc@ecc</code></pre><button type="button" class="copy-say" data-copy="/plugin install ecc@ecc">복사</button></div>
       </section>
-      <section class="prompts">
+      <section class="prompts" id="first">
         <h2>설치하고 첫 부탁</h2>
         <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>ECC에 들어 있는 것 중에 개발이 아닌 일(조사, 글쓰기, 마케팅)에 쓸 수 있는 것만 골라서 표로 보여 줘.</code></pre><button type="button" class="copy-say" data-copy="ECC에 들어 있는 것 중에 개발이 아닌 일(조사, 글쓰기, 마케팅)에 쓸 수 있는 것만 골라서 표로 보여 줘.">복사</button></div>
       </section>
-      <section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>/ecc:plan</b></td><td>새 기능을 만들기 전에 실행 계획(설계도)을 먼저 세워요.</td></tr><tr><td><b>tdd-workflow</b></td><td>테스트를 먼저 쓰게 하는 스킬이에요. 버그 고칠 때도 실패하는 테스트부터 써요.</td></tr><tr><td><b>/code-review</b></td><td>새 눈(새 대화 맥락)으로 방금 쓴 코드를 검토해요.</td></tr><tr><td><b>/build-fix</b></td><td>빌드(프로그램 만들기)가 깨졌을 때 고쳐요.</td></tr><tr><td><b>/security-scan</b></td><td>보안 약점을 찾아요 (AgentShield 검사 포함).</td></tr><tr><td><b>/save-session, /resume-session</b></td><td>긴 작업을 저장해 두고 나중에 이어서 해요.</td></tr><tr><td><b>/context-budget</b></td><td>대화 기억 공간(컨텍스트)이 얼마나 찼는지 확인해요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>npx ecc-universal@2.2.3 setup 으로 안내형 설치를 해요. (또는 Claude Code 안에서 /plugin marketplace add https://github.com/affaan-m/ECC 후 /plugin install ecc@ecc)</li><li>전체 목록을 다 보지 말고, 지금 할 일에 맞는 명령 하나부터 써요.</li><li>새 기능이면 /ecc:plan &quot;기능 설명&quot; 으로 계획을 세우고 tdd-workflow 스킬로 만들어요.</li><li>다 만들면 /code-review 로 검토해요.</li><li>작업을 마칠 땐 /save-session, 다시 시작할 땐 /resume-session 을 써요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>새 기능을 만들 때: /ecc:plan &quot;Add user authentication with OAuth&quot; → planner가 구현 설계도를 만들고 → tdd-workflow가 테스트 먼저 쓰게 하고 → /code-review가 결과를 점검하는 흐름을 README에서 보여줘요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>설치 방법을 겹쳐 쓰지 마세요. 같은 도구에 두 번 깔면 스킬·명령·훅이 중복돼요.</li><li>공식 경로(GitHub 저장소, npm 패키지 ecc-universal 등)로만 설치하세요. 다른 사람이 올린 복사본은 악성코드가 있을 수 있다고 경고해요.</li><li>도구마다 되는 기능이 달라요. Claude Code 말고 다른 도구에서는 기능이 똑같다고 생각하면 안 돼요.</li></ul></section>
+      <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>/ecc:plan</b></td><td>새 기능을 만들기 전에 실행 계획(설계도)을 먼저 세워요.</td></tr><tr><td><b>tdd-workflow</b></td><td>테스트를 먼저 쓰게 하는 스킬이에요. 버그 고칠 때도 실패하는 테스트부터 써요.</td></tr><tr><td><b>/code-review</b></td><td>새 눈(새 대화 맥락)으로 방금 쓴 코드를 검토해요.</td></tr><tr><td><b>/build-fix</b></td><td>빌드(프로그램 만들기)가 깨졌을 때 고쳐요.</td></tr><tr><td><b>/security-scan</b></td><td>보안 약점을 찾아요 (AgentShield 검사 포함).</td></tr><tr><td><b>/save-session, /resume-session</b></td><td>긴 작업을 저장해 두고 나중에 이어서 해요.</td></tr><tr><td><b>/context-budget</b></td><td>대화 기억 공간(컨텍스트)이 얼마나 찼는지 확인해요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>npx ecc-universal@2.2.3 setup 으로 안내형 설치를 해요. (또는 Claude Code 안에서 /plugin marketplace add https://github.com/affaan-m/ECC 후 /plugin install ecc@ecc)</li><li>전체 목록을 다 보지 말고, 지금 할 일에 맞는 명령 하나부터 써요.</li><li>새 기능이면 /ecc:plan &quot;기능 설명&quot; 으로 계획을 세우고 tdd-workflow 스킬로 만들어요.</li><li>다 만들면 /code-review 로 검토해요.</li><li>작업을 마칠 땐 /save-session, 다시 시작할 땐 /resume-session 을 써요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>새 기능을 만들 때: /ecc:plan &quot;Add user authentication with OAuth&quot; → planner가 구현 설계도를 만들고 → tdd-workflow가 테스트 먼저 쓰게 하고 → /code-review가 결과를 점검하는 흐름을 README에서 보여줘요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>설치 방법을 겹쳐 쓰지 마세요. 같은 도구에 두 번 깔면 스킬·명령·훅이 중복돼요.</li><li>공식 경로(GitHub 저장소, npm 패키지 ecc-universal 등)로만 설치하세요. 다른 사람이 올린 복사본은 악성코드가 있을 수 있다고 경고해요.</li><li>도구마다 되는 기능이 달라요. Claude Code 말고 다른 도구에서는 기능이 똑같다고 생각하면 안 돼요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/affaan-m/ECC" rel="noopener">github.com/affaan-m/ECC</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
       <nav class="term-nav"><a href="/library/skills/superpowers/"><small>← 이전</small>Superpowers</a><a class="next" href="/library/skills/pixel-agents/"><small>다음 →</small>Pixel Agents</a></nav>

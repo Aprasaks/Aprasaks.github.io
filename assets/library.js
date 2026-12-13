@@ -8,27 +8,31 @@
     cards.forEach(card=>{card.hidden=!(f==='all'||card.dataset.kind===f);});
   }));
 
+  // Clipboard with a fallback for in-app browsers that lack navigator.clipboard
+  const copyText=async t=>{
+    try{await navigator.clipboard.writeText(t);return true;}catch{}
+    const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');
+    ta.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(ta);ta.select();
+    let ok=false;try{ok=document.execCommand('copy');}catch{}
+    ta.remove();return ok;
+  };
   // Copy buttons on code blocks
   document.querySelectorAll('.code').forEach(block=>{
     const pre=block.querySelector('pre');
-    if(!pre||!navigator.clipboard)return;
+    if(!pre)return;
     const btn=document.createElement('button');
     btn.type='button';
     btn.className='copy';
     btn.textContent='복사';
     btn.addEventListener('click',async()=>{
-      try{
-        await navigator.clipboard.writeText(pre.innerText.trim());
-        btn.textContent='복사됨';
-      }catch{btn.textContent='복사 실패';}
+      btn.textContent=(await copyText(pre.innerText.trim()))?'복사됨':'길게 눌러 복사하세요';
       setTimeout(()=>{btn.textContent='복사';},1600);
     });
     block.appendChild(btn);
   });
   // One-line formula copy
   document.querySelectorAll('.copy-say').forEach(btn=>btn.addEventListener('click',async()=>{
-    try{await navigator.clipboard.writeText(btn.dataset.copy);btn.textContent='복사됨';}
-    catch{btn.textContent='복사 실패';}
+    btn.textContent=(await copyText(btn.dataset.copy))?'복사됨':'길게 눌러 복사하세요';
     setTimeout(()=>{btn.textContent='복사';},1600);
   }));
 

@@ -372,3 +372,35 @@ button{font:inherit;cursor:pointer}
 .skill .sk-shots figure{margin:0}
 .skill .sk-shots img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid rgba(41,37,31,.12)}
 .skill .sk-shots figcaption{margin-top:6px;font:400 12.5px/1.5 var(--sans);color:var(--muted)}
+
+/* skills hub v2: grade badges, reading guide, task picker */
+.grade{display:inline-block;align-self:flex-start;padding:3px 8px;border-radius:999px;font:600 11.5px/1.2 var(--sans);letter-spacing:.02em}
+.g-yes{background:#dcebd8;color:#2f5d2a}.g-if{background:#f3e5c6;color:#7a5612}.g-low{background:#e6e1d9;color:#5f574b}.g-fun{background:#e3e0f1;color:#4b4386}
+.skhow{background:rgba(255,255,255,.55);border:1px solid rgba(41,37,31,.10);border-radius:12px;padding:18px 20px}
+.skhow h2{margin-top:0}
+.skread{margin:0 0 12px;padding-left:1.3em;font:400 15px/1.7 var(--sans);color:var(--type)}
+.sklegend{list-style:none;padding:0;margin:0 0 10px;display:flex;flex-wrap:wrap;gap:8px 16px;font:400 13px/1.4 var(--sans);color:var(--muted)}
+.sklegend .grade{margin-right:6px}
+.skneed{margin:0;font:400 13.5px/1.5 var(--sans);color:var(--muted)}
+.skask{display:flex;flex-wrap:wrap;gap:8px}
+.skask a{padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.6);border:1px solid rgba(41,37,31,.12);font:500 14px/1.35 var(--sans);color:var(--type);text-decoration:none}
+.skask a:hover{background:#fff;border-color:rgba(41,37,31,.25)}
+.skgrid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.skp .gimg{aspect-ratio:16/10}.skp .gimg img{object-position:top}
+.skp .gbody{gap:5px}
+@media (max-width:560px){
+  .skgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .skp .gname{font-size:15px}.skp .gsub{font-size:12px}.skp .gcount{font-size:11px;line-height:1.3}
+  .skread{font-size:14px}.skask a{font-size:13px;padding:8px 12px}
+}
+.skill .sk-glance{margin:18px 0 26px;padding:18px 20px;border-radius:12px;background:#f3ede2;border:1px solid rgba(41,37,31,.10)}
+.skill .sk-gtop{display:flex;align-items:center;gap:8px;margin:0 0 6px;font:600 15px/1.3 var(--sans)}
+.skill .sk-gv{margin:0 0 12px;font:400 16px/1.65 var(--serif)}
+.skill .sk-glance .sk-facts{margin:0 0 12px}
+.skill .sk-glance .sk-facts li{background:#fff}
+.skill .sk-jump{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:500 13px/1 var(--sans)}
+.skill .sk-jump span{color:var(--muted);margin-right:4px}
+.skill .sk-jump a{padding:7px 10px;border-radius:999px;background:#fff;border:1px solid rgba(41,37,31,.12);color:var(--type);text-decoration:none}
+.skill [id]{scroll-margin-top:16px}
+@media (max-width:560px){.skp .gsub{display:block!important}.skhow+.ggroup .gstep b{font-size:14px;overflow-wrap:anywhere}}
+.skneed a{color:var(--gold-deep)}
