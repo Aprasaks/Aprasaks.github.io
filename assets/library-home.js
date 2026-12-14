@@ -83,3 +83,53 @@
   }), {rootMargin: '-30% 0px -60% 0px'});
   document.querySelectorAll('.shelf').forEach(s => io.observe(s));
 })();
+
+// 선반 넘기기: ‹ › 버튼, 마우스로 끌기
+(() => {
+  document.querySelectorAll('.sh-track').forEach(track => {
+    const row = track.querySelector('.sh-row');
+    const prev = track.querySelector('.sh-prev');
+    const next = track.querySelector('.sh-next');
+    const step = () => Math.max(row.clientWidth * 0.8, 200);
+    const update = () => {
+      const max = row.scrollWidth - row.clientWidth;
+      prev.hidden = next.hidden = max <= 4;
+      prev.disabled = row.scrollLeft <= 4;
+      next.disabled = row.scrollLeft >= max - 4;
+    };
+    prev.addEventListener('click', () => row.scrollBy({left: -step(), behavior: 'smooth'}));
+    next.addEventListener('click', () => row.scrollBy({left: step(), behavior: 'smooth'}));
+    row.addEventListener('scroll', update, {passive: true});
+    window.addEventListener('resize', update);
+    update();
+
+    // 마우스로 끌기 (터치는 원래대로 손가락으로 넘김)
+    let down = false, moved = false, x0 = 0, s0 = 0;
+    row.addEventListener('pointerdown', e => {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      down = true; moved = false; x0 = e.clientX; s0 = row.scrollLeft;
+    });
+    window.addEventListener('pointermove', e => {
+      if (!down) return;
+      const dx = e.clientX - x0;
+      if (!moved && Math.abs(dx) > 6) { moved = true; row.classList.add('dragging'); }
+      if (moved) { row.scrollLeft = s0 - dx; e.preventDefault(); }
+    });
+    const end = () => {
+      if (!down) return;
+      down = false;
+      if (moved) {
+        // 끌기 끝나면 가까운 카드에 맞춰 멈춤
+        const left = row.scrollLeft;
+        row.classList.remove('dragging');
+        row.scrollLeft = left;
+        row.scrollBy({left: 0, behavior: 'smooth'});
+      }
+    };
+    window.addEventListener('pointerup', end);
+    window.addEventListener('pointercancel', end);
+    // 끌고 난 뒤의 클릭은 카드 열기로 치지 않음
+    row.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+    row.addEventListener('dragstart', e => e.preventDefault());
+  });
+})();
