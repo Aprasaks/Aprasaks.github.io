@@ -113,3 +113,9 @@
 .sh-cover{width:64px;height:96px;aspect-ratio:2/3}
 @media (min-width:861px){.sh-cover{width:96px;height:144px}}
 @media (max-width:560px){.sh-cover{width:60px;height:90px}}
+
+/* 12-14: 한 선반 안 카드 높이 모두 같게 (가장 큰 카드에 맞춤) */
+.sh-row{align-items:stretch}
+.sh-page{aspect-ratio:auto;min-height:0}
+.sh-card .sh-l{flex:none}
+.sh-more,.sh-soon{height:auto}
