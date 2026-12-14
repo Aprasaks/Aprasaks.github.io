@@ -609,3 +609,10 @@ button{font:inherit;cursor:pointer}
 .wdp-next{text-align:right;align-items:flex-end}
 .wdp .source{margin-top:40px}
 @media (max-width:560px){.wdp-pn{grid-template-columns:1fr}.wdp-next{text-align:left;align-items:flex-start}}
+.doc .wdp-h{margin:44px 0 10px;font:600 19px/1.5 var(--serif);letter-spacing:-.03em}
+.wdp .cmd{margin-top:6px}
+.wdp-vs{margin:40px 0 0;padding:18px 20px;border:1px solid var(--paper-line);border-radius:10px;background:#fbf7f0}
+.wdp-vs span{color:var(--gold-deep);font:600 12px/1.4 var(--sans);letter-spacing:.12em}
+.doc .wdp-vs p{margin:6px 0 0}
+.doc .wdp-vs p:first-of-type{font-weight:600}
+.wdp-vs i{color:var(--muted);font:500 14px var(--sans);font-style:normal;margin:0 4px}
