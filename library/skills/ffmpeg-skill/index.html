@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="ffmpeg-skill: Claude가 FFmpeg 명령을 매번 새로 짜는 대신, 미리 만들어 둔 41개 도구(자르기·이어 붙이기·무음 제거·화면 비율 맞추기·자막·음량 맞추기·플랫폼별 내보내기 등)를 골라 쓰게 해요. 각 도구가 결과 길이·해상도를 스스로 다시 재서 &#x27;맞게 됐는지&#x27;까지 확인해요. 클라우드나 API 키 없이 내 컴퓨터에서만 돌아가요.">
+  <meta name="robots" content="index,follow">
+  <title>ffmpeg-skill — 내 컴퓨터의 FFmpeg로 영상을 자르고, 세로로 바꾸고, 자막을 넣게 해 주는 영상 편집 스킬 | DECHIVE 스킬 사전</title>
+  <link rel="canonical" href="https://dechive.app/library/skills/ffmpeg-skill/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="ffmpeg-skill — 하는 일과 설치법">
+  <meta property="og:description" content="내 컴퓨터의 FFmpeg로 영상을 자르고, 세로로 바꾸고, 자막을 넣게 해 주는 영상 편집 스킬">
+  <meta property="og:url" content="https://dechive.app/library/skills/ffmpeg-skill/">
+  <meta property="og:image" content="https://dechive.app/library/files/skills/ffmpeg-skill-1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/ffmpeg-skill/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "ffmpeg-skill", "item": "https://dechive.app/library/skills/ffmpeg-skill/"}]}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261214e">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261214e" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
+      <p class="eyebrow">SKILL · 영상</p>
+      <h1>ffmpeg-skill</h1>
+      <p class="lib-lead">내 컴퓨터의 FFmpeg로 영상을 자르고, 세로로 바꾸고, 자막을 넣게 해 주는 영상 편집 스킬</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term skill">
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-15</span><span>★ 16,769</span><span>MIT</span></p>
+      <p class="what">Claude가 FFmpeg 명령을 매번 새로 짜는 대신, 미리 만들어 둔 41개 도구(자르기·이어 붙이기·무음 제거·화면 비율 맞추기·자막·음량 맞추기·플랫폼별 내보내기 등)를 골라 쓰게 해요. 각 도구가 결과 길이·해상도를 스스로 다시 재서 &#x27;맞게 됐는지&#x27;까지 확인해요. 클라우드나 API 키 없이 내 컴퓨터에서만 돌아가요.</p>
+      <section class="sk-glance" aria-label="한눈에 보기">
+        <p class="sk-gtop"><span class="grade g-if">조건부</span><b>조건이 맞으면 좋아요</b></p>
+        <p class="sk-gv">세로 변환과 무음 자르기는 1분 만에 정확히 해냈고 비용도 약 20% 덜 들었어요. 그런데 맥 Homebrew 기본 ffmpeg에선 자막을 화면에 입히지 못하고 &#x27;켜고 끄는 자막 트랙&#x27;으로만 넣은 뒤 ffmpeg-full 설치를 권했어요. 스킬 없는 Claude는 자막을 그림으로 만들어 겹쳐서 화면에 입혀 냈어요.</p>
+        <ul class="sk-facts"><li><b>걸린 시간</b>약 1분 (없을 때 약 1분 54초)</li><li><b>비용</b>약 $0.48 / 없을 때 약 $0.59</li><li><b>결과</b>54초 → 40.8초, 1080x1920, 문장 사이 무음 7곳 제거. 자막은 화면에 안 입혀짐(트랙만)</li></ul>
+        <nav class="sk-jump" aria-label="이 페이지 순서"><span>이 페이지</span><a href="#when">① 언제 쓰나</a><a href="#tried">② 돌려 본 결과</a><a href="#install">③ 설치</a><a href="#first">④ 첫 부탁</a><a href="#more">⑤ 자세히</a></nav>
+      </section>
+      <section class="when" id="when"><h2>이럴 때 쓰세요</h2><ul><li>찍은 영상을 쇼츠·릴스용 세로 영상으로 바꾸고 싶을 때</li><li>말 없는 구간을 잘라 영상을 짧게 만들고 싶을 때</li><li>FFmpeg 명령을 몰라도 자르기·음량 맞추기 같은 편집을 시키고 싶을 때</li></ul></section>
+      <section class="sk-tried" id="tried"><h2>직접 돌려 봤어요 <small>2026-12-15</small></h2>
+            <p class="sk-verdict">세로 변환과 무음 자르기는 1분 만에 정확히 해냈고 비용도 약 20% 덜 들었어요. 그런데 맥 Homebrew 기본 ffmpeg에선 자막을 화면에 입히지 못하고 &#x27;켜고 끄는 자막 트랙&#x27;으로만 넣은 뒤 ffmpeg-full 설치를 권했어요. 스킬 없는 Claude는 자막을 그림으로 만들어 겹쳐서 화면에 입혀 냈어요.</p>
+            <ul class="sk-facts"><li><b>걸린 시간</b>약 1분 (없을 때 약 1분 54초)</li><li><b>비용</b>약 $0.48 / 없을 때 약 $0.59</li><li><b>결과</b>54초 → 40.8초, 1080x1920, 문장 사이 무음 7곳 제거. 자막은 화면에 안 입혀짐(트랙만)</li><li><b>버전</b>ffmpeg-skill 4.40.16, FFmpeg 9.0.1(Homebrew), Whisper base(로컬, 무료)</li></ul>
+            <p class="sk-asked"><b>시킨 말</b>이 폴더의 in.mp4 영상을 9:16 쇼츠로 바꾸고, 말 없는 구간을 자르고, 자막을 입혀 줘</p>
+            <div class="sk-shots"><figure><img src="/library/files/skills/ffmpeg-skill-1.jpg" width="1280" height="758" alt="스킬 결과(3·15·30초 프레임). 세로로 바뀌었지만 화면에 자막이 없어요(자막은 켜고 끄는 트랙으로만 들어감)" loading="lazy"><figcaption>스킬 결과(3·15·30초 프레임). 세로로 바뀌었지만 화면에 자막이 없어요(자막은 켜고 끄는 트랙으로만 들어감)</figcaption></figure><figure><img src="/library/files/skills/ffmpeg-skill-2.jpg" width="1280" height="758" alt="스킬 없는 Claude 결과(같은 시점). 자막이 화면 아래에 입혀져 있어요" loading="lazy"><figcaption>스킬 없는 Claude 결과(같은 시점). 자막이 화면 아래에 입혀져 있어요</figcaption></figure></div>
+            <h3>이렇게 됐어요</h3><ul><li>시험 영상: 1920x1080, 54초. 컬러 테스트 화면에 macOS &#x27;Yuna&#x27; 목소리로 빵집 이야기 6문장, 문장 사이 2초 무음.</li><li>스킬은 2번 모두 silence.py --speech-aware → fit.py 9:16 가운데 자르기 → caption.py --transcribe --language ko 순서로, 약 1분에 끝냈어요. 결과는 2번 다 40.8초, 1080x1920. ffprobe로 다시 재 보니 1초 넘는 무음이 남지 않았어요.</li><li>자막 받아쓰기는 이 맥에 원래 깔려 있던 무료 로컬 Whisper(base 모델)를 스킬이 찾아서 썼어요. 유료·외부 서비스는 안 썼어요.</li><li>자막을 화면에 입히는 단계에서 실패했어요. Homebrew 기본 ffmpeg 9.0.1엔 subtitles·drawtext 필터가 없어서, 스킬은 자막을 &#x27;켜고 끄는 자막 트랙&#x27;으로 넣고 &#x27;brew install ffmpeg-full 하면 입혀 드릴게요&#x27;라고 멈췄어요.</li><li>스킬 없는 Claude도 같은 문제를 만났지만 Swift/Pillow로 자막을 투명 PNG로 그려 영상 위에 겹쳐서 화면에 입힌 쇼츠를 만들었어요(42.7초, 40.2초). 대신 시간이 약 2배, 비용이 약 25% 더 들었어요.</li><li>받아쓰기 오타(빵→방, 진열대→지내대 등): 스킬은 &#x27;자막 글자는 그대로&#x27; 규칙대로 고치지 않고 고칠 목록만 보여 줬어요. 스킬 없는 쪽은 문맥 보고 직접 고쳐서 넣었어요.</li></ul>
+            <h3>막힌 곳</h3><ul><li>가장 중요한 &#x27;자막 입히기&#x27;가 이 맥의 기본 ffmpeg로는 안 됐어요. 결과 영상을 쇼츠에 올리면 자막이 안 보일 수 있어요. ffmpeg-full(Homebrew)은 깔지 않았어요(규칙상 brew 설치는 건너뜀).</li><li>1번째 실행은 한국어 질문에 영어로 답했어요. 2번째는 한국어였어요.</li><li>자막 오타를 스스로 고치지 않아서 사람이 한 번 더 손봐야 해요.</li><li>9:16 가운데 자르기라 원래 화면의 가운데 32%만 남아요(스킬이 직접 알려 줬어요). 사람이 나오는 영상이면 위치 확인이 필요해요.</li><li>질문 1개 × 2번이라 숫자는 참고용이에요. 실제 사람 얼굴·말이 있는 영상으로는 시험하지 않았어요.</li></ul></section><section class="sk-box"><h2>필요한 것</h2><ul><li>Claude Code (Cursor·Codex 등도 지원)</li><li>FFmpeg 6.1 이상, Python 3.10 이상</li><li>자막을 화면에 입히려면 자막 그리기 기능(libass)이 들어 있는 FFmpeg — Homebrew 기본 ffmpeg엔 없어요(ffmpeg-full 필요)</li><li>음성 받아쓰기는 Whisper 같은 로컬 음성 인식이 따로 있어야 해요(무료지만 별도 설치)</li><li>비용: 무료(MIT). 클라우드·API 키 없음</li></ul><p class="ww"><b>Claude 말고도</b> Claude Code, Cursor, Codex, Gemini CLI 등 (MCP 서버도 있음)</p></section>
+      <section class="prompts" id="install">
+        <h2>설치</h2>
+        <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
+        <div class="cmd"><p class="cmd-label">이 폴더에만 (권장)</p><pre><code>npx ffmpeg-skill --project</code></pre><button type="button" class="copy-say" data-copy="npx ffmpeg-skill --project">복사</button></div><div class="cmd"><p class="cmd-label">컴퓨터 전체 (Claude Code)</p><pre><code>npx ffmpeg-skill</code></pre><button type="button" class="copy-say" data-copy="npx ffmpeg-skill">복사</button></div>
+      </section>
+      <section class="prompts" id="first">
+        <h2>설치하고 첫 부탁</h2>
+        <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>이 폴더의 in.mp4 영상을 9:16 쇼츠로 바꾸고, 말 없는 구간을 자르고, 자막을 입혀 줘</code></pre><button type="button" class="copy-say" data-copy="이 폴더의 in.mp4 영상을 9:16 쇼츠로 바꾸고, 말 없는 구간을 자르고, 자막을 입혀 줘">복사</button></div>
+      </section>
+      <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>silence.py</b></td><td>말 없는 구간을 찾아 잘라요. --speech-aware 로 문장 사이 쉼만 자르고 숨 쉬는 짧은 틈은 남겨요.</td></tr><tr><td><b>fit.py</b></td><td>화면 비율·길이를 맞춰요. 9:16 세로로 가운데 자르기, 위아래 여백, 흐린 배경 중에서 골라요.</td></tr><tr><td><b>caption.py</b></td><td>자막을 화면에 입히거나(burn) 켜고 끄는 자막 트랙으로 넣어요. --transcribe 로 음성을 받아써요(내 컴퓨터에 Whisper 같은 음성 인식이 있어야 해요).</td></tr><tr><td><b>cut.py / join.py</b></td><td>구간 자르기, 여러 영상 이어 붙이기.</td></tr><tr><td><b>loudness.py / audio.py</b></td><td>유튜브·쇼츠 기준 음량 맞추기, 잡음 줄이기.</td></tr><tr><td><b>render.py</b></td><td>유튜브 쇼츠·릴스·틱톡 같은 템플릿으로 여러 단계를 한 번에 돌려요.</td></tr><tr><td><b>look.py / check.py / verify.py</b></td><td>결과 화면을 바둑판 사진으로 뽑고, 플랫폼 기준에 맞는지·요청한 숫자대로 됐는지 다시 재요.</td></tr><tr><td><b>MCP 서버</b></td><td>같은 도구를 MCP로도 쓸 수 있어요(이번엔 안 써 봤어요).</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>영상이 있는 폴더에서 npx ffmpeg-skill --project 로 설치해요.</li><li>Claude Code를 그 폴더에서 열어요.</li><li>&quot;이 영상 쇼츠로 바꾸고 무음 잘라 줘&quot;처럼 평소 말로 시켜요.</li><li>결과 파일과 함께 &#x27;몇 초 → 몇 초, 해상도, 확인 결과&#x27;가 요약으로 와요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>같은 요청에 스킬은 1분 만에 40.8초짜리 세로 영상을 만들고 &quot;54초 → 40.8초, 1080x1920, 확인됨&quot;으로 보고했어요. 다만 자막은 화면에 입히지 못하고 자막 트랙으로만 넣었어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>맥 Homebrew로 깐 기본 ffmpeg에는 자막을 화면에 그리는 기능이 빠져 있어요. 이때 스킬은 자막을 화면에 입히지 않고 &#x27;켜고 끄는 자막 트랙&#x27;으로만 넣고 brew install ffmpeg-full 을 권해요. 쇼츠 앱에 올리면 이 자막은 안 보일 수 있어요.</li><li>자동 받아쓰기 오타(빵→방 등)를 스킬은 일부러 고치지 않아요(&#x27;자막 글자는 그대로&#x27; 규칙). 고칠 목록만 알려 줘요.</li><li>기본 설치(npx ffmpeg-skill)는 ~/.claude/skills 에 깔려요. 한 폴더에만 쓰려면 --project 를 붙여요. setup 명령은 ~/.cursor·~/.codex 에도 쓰고 brew 설치를 돌릴 수 있어요.</li><li>한국어로 물었는데 영어로 답한 적이 한 번 있었어요(2번 중 1번).</li></ul></section></div>
+      <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
+      <p class="source">공식 저장소: <a href="https://github.com/kajisho5/ffmpeg-skill" rel="noopener">github.com/kajisho5/ffmpeg-skill</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
+      <nav class="term-nav"><a href="/library/skills/hyperframes/"><small>← 이전</small>HyperFrames</a><a class="next" href="/library/skills/stickman-video-director/"><small>다음 →</small>Stickman Video Director</a></nav>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>

@@ -42,7 +42,7 @@
 
   <main class="paper" id="content">
     <div class="wrap term skill">
-      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-13</span><span>★ 69,862</span><span>MIT</span></p>
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-15</span><span>★ 69,862</span><span>MIT</span></p>
       <p class="what">Together AI가 만든 디자인 스킬이에요. 50가지 테마(종이·글꼴·색·질감 묶음) 중 3개를 뽑아 하나를 고르고, 방문자가 할 일(가게면 &#x27;찾아가기&#x27;)에 맞춰 페이지를 짜요. 다 만들면 &#x27;AI 티 검사기&#x27;로 제목 위 작은 영어 라벨, 한 단어만 색 바꾼 제목 같은 버릇을 잡아요.</p>
       <section class="sk-glance" aria-label="한눈에 보기">
         <p class="sk-gtop"><span class="grade g-yes">추천</span><b>바로 써 볼 만해요</b></p>
@@ -69,7 +69,7 @@
       </section>
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>50가지 테마</b></td><td>Dusk, Cobalt, Atelier, Vellum 같은 &#x27;재료&#x27; 묶음이에요. 색·글꼴·질감·완성 그림이 들어 있고, 배치는 정하지 않아요.</td></tr><tr><td><b>theme.mjs deal / draw</b></td><td>프롬프트에 맞는 테마 3개를 뽑고(deal), 페이지 짜임(첫 화면 모양, 메뉴, 바닥글 등)을 뽑아요(draw). 지난번과 겹치지 않게 기록을 봐요.</td></tr><tr><td><b>sloplint (AI 티 검사기)</b></td><td>제목 위 작은 라벨, 대문자 라벨, 한 단어만 기울인 제목, 보라-파랑 그라데이션 등을 FAIL·REFLEX·WARN으로 알려 줘요. --render를 붙이면 8가지 화면 폭에서 찍어 봐요.</td></tr><tr><td><b>사진 755장 목록</b></td><td>위키미디어 공용의 무료 사진을 주제별로 골라 넣고 바닥글에 출처를 적어요. 스톡 사이트 사진은 안 써요.</td></tr><tr><td><b>/hallmark redesign · /hallmark audit</b></td><td>있는 페이지를 내용·연결은 그대로 두고 다시 디자인하거나(redesign), 점검표만 받아요(audit).</td></tr><tr><td><b>custom</b></td><td>&#x27;custom&#x27;이라고 하면 테마 없이 프롬프트만 보고 디자인해요. 바닥 규칙과 검사는 그대로예요.</td></tr><tr><td><b>바닥 규칙(Floor) 16개</b></td><td>색·글꼴은 변수로만, 키보드 포커스, 움직임 줄이기, 지어낸 숫자·후기 금지 등 절대 안 지우는 규칙이에요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>터미널에서 npx skills add nutlope/hallmark -g 로 설치해요.</li><li>Claude Code에서 &quot;○○ 페이지 만들어 줘&quot;라고 말해요. 저절로 안 켜지면 &quot;hallmark로 만들어 줘&quot;라고 이름을 말해요.</li><li>Claude가 테마를 뽑아 색·글꼴을 보여 주고, 재료(사진·실제 숫자)·누가 보나·원하는 행동·분위기를 한 번 물어요. 모르면 &quot;그대로 진행&quot;이라고 해도 돼요.</li><li>첫 화면부터 만들고 나머지를 채운 뒤, 검사기로 고쳐요.</li><li>끝나면 사진 자리마다 &#x27;어떤 사진을 넣으면 좋은지&#x27; 알려 줘요. 내 사진으로 바꾸면 돼요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>빵집을 부탁하자 &#x27;Vellum&#x27; 테마(누런 종이·갈색 잉크·파랑 강조)를 골라, 구역 제목이 전부 손님 질문인 페이지를 만들었어요. 첫 화면은 &quot;오늘 첫 빵, 몇 시에 나와요?&quot;와 빵 바구니 사진이고, 메뉴는 지금 시각에 맞춰 &#x27;나왔어요/다음 차례&#x27;가 붙는 줄 친 표예요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>이번 시험에선 한국어로 물었는데 대답이 영어로 왔어요.</li><li>puppeteer-core가 없으면 화면 검사는 건너뛰고 글자 검사만 해요.</li><li>사진은 위키미디어 주소에서 바로 불러와요. 인터넷이 없으면 안 보여요.</li><li>예시 정보를 지어 넣을 수 있어요(이번엔 실제 동네 이름). 꼭 바꿔야 해요.</li><li>이미 있는 디자인은 &#x27;/hallmark redesign&#x27;처럼 이름을 말해야만 손대요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
-      <p class="source">공식 저장소: <a href="https://github.com/Nutlope/hallmark" rel="noopener">github.com/Nutlope/hallmark</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
+      <p class="source">공식 저장소: <a href="https://github.com/Nutlope/hallmark" rel="noopener">github.com/Nutlope/hallmark</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
       <nav class="term-nav"><a href="/library/skills/impeccable/"><small>← 이전</small>Impeccable</a><a class="next" href="/library/skills/taste-skill/"><small>다음 →</small>Taste Skill</a></nav>
     </div>
   </main>

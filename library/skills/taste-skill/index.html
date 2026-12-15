@@ -42,7 +42,7 @@
 
   <main class="paper" id="content">
     <div class="wrap term skill">
-      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-13</span><span>★ 128,814</span><span>MIT</span></p>
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-15</span><span>★ 128,814</span><span>MIT</span></p>
       <p class="what">AI가 만든 뻔한 소개 페이지 대신, 한 화면에 한 섹션, 좌우 여백을 맞춘 정돈된 회사·가게 홈페이지를 만들게 하는 스킬이에요. 업종에 맞는 색·글꼴을 뽑고, 무료 사진을 넣고, 다 만들면 실제 크롬으로 여러 화면 폭을 검사해요.</p>
       <section class="sk-glance" aria-label="한눈에 보기">
         <p class="sk-gtop"><span class="grade g-if">조건부</span><b>조건이 맞으면 좋아요</b></p>
@@ -69,7 +69,7 @@
       </section>
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>start.mjs (색·글꼴 뽑기)</b></td><td>업종에 맞는 색 조합과 Google Fonts 글꼴 짝을 뽑아 &lt;head&gt; 줄과 색 변수를 만들어요.</td></tr><tr><td><b>deal.mjs (첫 화면 배치 뽑기)</b></td><td>split, photo, place, editorial 등 11가지 검증된 첫 화면 배치 중 하나를 뽑아요.</td></tr><tr><td><b>photos.mjs (사진)</b></td><td>업종별로 골라 둔 무료 사진(위키미디어 등)을 넣고 바닥글 출처 한 줄을 만들어요.</td></tr><tr><td><b>icons.mjs</b></td><td>실제 브랜드·도구 아이콘을 SVG 파일로 가져와요.</td></tr><tr><td><b>effects.mjs · moments.mjs</b></td><td>셰이더 효과는 소프트웨어·기술·게임 페이지에만, 가게·카페엔 사진과 글자 중심의 &#x27;순간&#x27; 1~2개만 넣어요.</td></tr><tr><td><b>consistency.mjs (검사기)</b></td><td>실제 크롬으로 1440·1024·820·768·390 폭에서 페이지를 열어 빈 칸, 줄 안 맞음, 대비 부족, 지어낸 주소 등을 PASS·WARN·FAIL로 알려 줘요.</td></tr><tr><td><b>gate.mjs (끝 검사)</b></td><td>고칠 수 있는 FAIL이 남으면 끝내지 못하게 막아요(최대 3바퀴). Claude Code에선 작업이 끝날 때 저절로 돌아요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>터미널에서 npx skills add https://github.com/Leonxlnx/taste-skill --skill &quot;design-taste-frontend&quot; 로 설치해요.</li><li>Claude Code에서 &quot;○○ 가게 홈페이지 만들어 줘&quot;라고 말해요.</li><li>스킬이 업종(가게·서비스·소프트웨어 등)을 정하고 색·글꼴·첫 화면 배치를 뽑아요.</li><li>사진·아이콘을 넣어 페이지를 만들고, 실제 크롬으로 여러 화면 폭을 검사해 고쳐요.</li><li>끝 검사에서 남은 문제를 보고받고, 필요하면 &quot;남은 것 고쳐 줘&quot;라고 해요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>빵집을 부탁하자 업종을 &#x27;place&#x27;로 정하고, 돌색 바탕·초콜릿색 글자·짙은 녹색 버튼에 Gowun Batang 제목을 뽑았어요. 첫 화면은 화면 폭을 꽉 채운 오븐 속 호밀빵 사진이고, 메뉴 옆 흑백 사진은 화면에 들어오면 컬러로 바뀌어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>스킬이 끝날 때 검사하는 장치(훅)를 품고 있어서, 헤드리스로 돌릴 땐 스킬 부르기를 따로 허락해야 했어요.</li><li>node 스크립트와 자료 복사(cp)를 여러 번 실행해요. 허락을 안 주면 반쪽으로 돌아요.</li><li>이번 시험에선 끝 검사 9개를 못 넘긴 채 끝났어요(휴대폰 화면).</li><li>사진은 &#x27;대신 넣은 사진&#x27;이에요. 실제 가게 사진으로 바꿔야 해요.</li><li>한 파일만 부탁해도 사진 폴더와 출처 파일이 따로 생길 수 있어요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
-      <p class="source">공식 저장소: <a href="https://github.com/Leonxlnx/taste-skill" rel="noopener">github.com/Leonxlnx/taste-skill</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
+      <p class="source">공식 저장소: <a href="https://github.com/Leonxlnx/taste-skill" rel="noopener">github.com/Leonxlnx/taste-skill</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
       <nav class="term-nav"><a href="/library/skills/hallmark/"><small>← 이전</small>Hallmark</a><a class="next" href="/library/skills/frontend-design/"><small>다음 →</small>Frontend Design (Anthropic 공식)</a></nav>
     </div>
   </main>

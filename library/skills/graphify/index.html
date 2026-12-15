@@ -42,7 +42,7 @@
 
   <main class="paper" id="content">
     <div class="wrap term skill">
-      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-13</span><span>★ 160,134</span><span>Apache-2.0</span></p>
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-15</span><span>★ 160,134</span><span>Apache-2.0</span></p>
       <p class="what">코드, 문서, 설정, PDF가 서로 어떻게 이어져 있는지 지도로 만들어요. 큰 폴더를 처음 볼 때 Claude가 전체를 빨리 파악하게 해 줘요.</p>
       <section class="sk-glance" aria-label="한눈에 보기">
         <p class="sk-gtop"><span class="grade g-if">조건부</span><b>조건이 맞으면 좋아요</b></p>
@@ -69,8 +69,8 @@
       </section>
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>/graphify .</b></td><td>지금 폴더의 코드·문서·PDF·이미지·영상을 지식 그래프(서로 연결된 지도)로 만들어요.</td></tr><tr><td><b>/graphify query &quot;질문&quot;</b></td><td>그래프에 보통 말로 질문하면 관련된 부분만 골라 보여줘요.</td></tr><tr><td><b>/graphify path &quot;A&quot; &quot;B&quot;</b></td><td>두 대상이 어떤 길로 연결되는지 따라가 보여줘요.</td></tr><tr><td><b>/graphify explain &quot;이름&quot;</b></td><td>개념 하나가 어디에 있고 무엇과 연결되는지 설명해요.</td></tr><tr><td><b>/graphify . --update</b></td><td>바뀐 파일만 다시 읽어 그래프를 고쳐요.</td></tr><tr><td><b>/graphify add &lt;주소&gt;</b></td><td>논문 주소나 영상 주소를 넣으면 가져와서 그래프에 더해요.</td></tr><tr><td><b>graphify hook install</b></td><td>커밋할 때나 브랜치를 바꿀 때 그래프를 자동으로 다시 만들어요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>터미널에서 &#x27;uv tool install graphifyy&#x27;로 설치해요. (패키지 이름은 y가 두 개예요.)</li><li>&#x27;graphify install&#x27;을 한 번 실행해요. 기본으로 Claude Code에 연결돼요.</li><li>AI 도구 안에서 &#x27;/graphify .&#x27;를 입력해요.</li><li>graphify-out 폴더에 생긴 graph.html을 브라우저로 열어 눌러 보고, GRAPH_REPORT.md에서 핵심 요약을 읽어요.</li><li>그다음부터는 &#x27;/graphify query &quot;what connects auth to the database?&quot;&#x27;처럼 그래프에 물어봐요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>FastAPI 코드에 &#x27;graphify path &quot;FastAPI&quot; &quot;ModelField&quot;&#x27;를 실행하면 &#x27;3단계 최단 경로&#x27;로 FastAPI → DefaultPlaceholder → get_request_handler() → ModelField가 나와요. 연결마다 EXTRACTED(코드에 직접 적힘) 또는 INFERRED(추론함) 표시가 붙어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>공식 패키지는 graphifyy(y 두 개)예요. 이름이 비슷한 다른 graphify 패키지는 관계없어요.</li><li>노드가 5,000개를 넘으면 graph.html이 묶음 단위 보기로 바뀌어요.</li><li>leiden 추가 기능 없이 쓰면 다른 묶음 방식(Louvain)이 조용히 쓰여요. 나중에 바꾸면 묶음이 전부 다시 섞여요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
-      <p class="source">공식 저장소: <a href="https://github.com/Graphify-Labs/graphify" rel="noopener">github.com/Graphify-Labs/graphify</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
-      <nav class="term-nav"><a href="/library/skills/archify/"><small>← 이전</small>Archify</a><a class="next" href="/library/skills/claude-seo/"><small>다음 →</small>claude-seo</a></nav>
+      <p class="source">공식 저장소: <a href="https://github.com/Graphify-Labs/graphify" rel="noopener">github.com/Graphify-Labs/graphify</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
+      <nav class="term-nav"><a href="/library/skills/archify/"><small>← 이전</small>Archify</a><a class="next" href="/library/skills/document-skills/"><small>다음 →</small>Document Skills (docx·pptx·xlsx·pdf)</a></nav>
     </div>
   </main>
 

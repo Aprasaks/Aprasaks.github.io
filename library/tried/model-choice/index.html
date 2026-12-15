@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="작은 버그 고치기는 Haiku·Sonnet·Opus·Fable 모두 5/5로 똑같이 해냈고, 비용만 Haiku $0.008 대 Fable $0.42로 50배 넘게 벌어졌어요. 1,000자 맞추기나 그림 넣은 페이지처럼 &#x27;세밀함&#x27;이 필요할 때만 Opus·Fable이 확실히 나았어">
+  <meta name="robots" content="index,follow">
+  <title>모델 4개에 같은 일 시켜 보기: 직접 해 본 결과 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/tried/model-choice/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="모델 4개에 같은 일 시켜 보기">
+  <meta property="og:description" content="Haiku·Sonnet·Opus·Fable, 비용은 50배 차이">
+  <meta property="og:url" content="https://dechive.app/library/tried/model-choice/">
+  <meta property="og:image" content="https://dechive.app/library/files/tried/model-choice-1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/tried/model-choice/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "모델 4개에 같은 일 시켜 보기", "item": "https://dechive.app/library/tried/model-choice/"}]}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261214e">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261214e" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/#c-tools">← 자료실</a>
+      <p class="eyebrow">직접 해 봤어요 · 2026-12-15</p>
+      <h1>모델 4개에 같은 일 시켜 보기</h1>
+      <p class="lib-lead">Haiku·Sonnet·Opus·Fable, 비용은 50배 차이</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term skill">
+      <section class="sk-tried" id="tried">
+        <h2>결론 <small>2026-12-15</small></h2>
+        <p class="sk-verdict">작은 버그 고치기는 Haiku·Sonnet·Opus·Fable 모두 5/5로 똑같이 해냈고, 비용만 Haiku $0.008 대 Fable $0.42로 50배 넘게 벌어졌어요. 1,000자 맞추기나 그림 넣은 페이지처럼 &#x27;세밀함&#x27;이 필요할 때만 Opus·Fable이 확실히 나았어요. 쉬운 일은 Haiku·Sonnet, 결과가 중요하면 Opus로 시작하는 게 좋아요.</p>
+        <ul class="sk-facts"><li><b>모델</b>haiku(claude-haiku-5-5) · sonnet(claude-sonnet-5-5) · opus(claude-opus-5-5, 기본값) · fable(claude-fable-5-2)</li><li><b>3개 일 합계 비용</b>Haiku 약 $0.03 · Sonnet 약 $0.33 · Opus 약 $0.85 · Fable 약 $1.64</li><li><b>걸린 시간</b>일 하나에 9~67초. 모델보다 일 종류에 따라 달랐어요</li><li><b>버그 고치기</b>네 모델 모두 테스트 5/5 통과</li><li><b>1,000자 글</b>Opus 988·994자, Fable 999자 / Haiku 513·1,228자, Sonnet 901·494자</li><li><b>버전</b>Claude Code 2.1.337</li></ul>
+      </section>
+      <section class="prompts">
+        <h2>Claude에게 시킨 말</h2>
+        <div class="cmd"><p class="cmd-label">그대로 복사해서 써 보세요</p><pre><code>(1) 이 폴더의 order.py 에 버그가 있어서 test_order.py 가 실패해요. order.py 만 고쳐서 테스트가 모두 통과하게 해 주세요. (2) 동네 작은 빵집 &#x27;밀과 오븐&#x27;의 한 쪽짜리 랜딩 페이지를 index.html 파일 하나로 만들어 주세요. (3) &#x27;홈베이킹 처음 시작하는 법&#x27;이라는 주제로 블로그 글을 약 1,000자 써서 post.md 로 저장해 주세요.</code></pre><button type="button" class="copy-say" data-copy="(1) 이 폴더의 order.py 에 버그가 있어서 test_order.py 가 실패해요. order.py 만 고쳐서 테스트가 모두 통과하게 해 주세요. (2) 동네 작은 빵집 &#x27;밀과 오븐&#x27;의 한 쪽짜리 랜딩 페이지를 index.html 파일 하나로 만들어 주세요. (3) &#x27;홈베이킹 처음 시작하는 법&#x27;이라는 주제로 블로그 글을 약 1,000자 써서 post.md 로 저장해 주세요.">복사</button></div>
+      </section>
+      <section class="sk-tried">
+        <div class="sk-shots"><figure><img src="/library/files/tried/model-choice-1.jpg" width="1400" height="466" alt="같은 랜딩 페이지 요청, 왼쪽부터 Haiku·Sonnet·Opus·Fable (1번째 실행, 위쪽만)" loading="lazy"><figcaption>같은 랜딩 페이지 요청, 왼쪽부터 Haiku·Sonnet·Opus·Fable (1번째 실행, 위쪽만)</figcaption></figure><figure><img src="/library/files/tried/model-choice-2.jpg" width="1400" height="1011" alt="같은 1,000자 글 요청, 실제 글자 수와 비용" loading="lazy"><figcaption>같은 1,000자 글 요청, 실제 글자 수와 비용</figcaption></figure></div>
+        <h3>이렇게 됐어요</h3><ul><li>같은 일 3개를 모델마다 빈 폴더에서 시켰어요. Haiku·Sonnet·Opus는 2번, Fable은 1번이에요.</li><li>버그 고치기(버그 2개)는 네 모델 모두 테스트 5/5 통과. 고친 코드도 거의 같았어요. 비용은 Haiku $0.008, Sonnet $0.096, Opus $0.223, Fable $0.416.</li><li>랜딩 페이지는 넷 다 잘 열렸어요. Opus·Fable은 빵 그림을 SVG로 직접 그렸고, Sonnet은 이모지, Haiku는 그림 없이 색 칸만 썼어요.</li><li>1,000자 글은 Opus·Fable만 거의 정확했어요. Haiku·Sonnet은 494~1,228자로 들쭉날쭉했어요.</li><li>Haiku·Sonnet은 실제 글자 수(513자, 494자)보다 2배쯤 많게(1,197자, 약 1,110자) 보고했어요.</li></ul>
+        <h3>걸린 점</h3><ul><li>작은 일 3개만 시험했어요. 긴 작업·큰 프로젝트에서의 모델 차이는 재지 않았어요.</li><li>모델·일마다 1~2번(Fable은 1번)이라 숫자는 참고용이에요.</li><li>비용은 Claude Code가 계산한 정가 기준 값이에요. 구독 요금제에선 따로 청구되지 않고 사용 한도에서 빠져요.</li><li>Fable은 &#x27;1+1은?&#x27; 한 줄에도 $0.70이 나왔어요. 가벼운 일에 쓰기엔 비싸요.</li><li>모델이 스스로 말한 글자 수를 믿으면 안 돼요. Haiku·Sonnet은 2배 가까이 틀렸어요.</li><li>질문에 말투를 정하지 않으면 랜딩 페이지에 &#x27;~습니다&#x27;가 섞여 나왔어요(네 모델 모두).</li></ul>
+      </section>
+      <h2>이어서 보기</h2><p class="wdp-sib"><a href="/library/words/model/">모델이 뭐예요?</a><a href="/library/words/cost/">비용 읽는 법</a></p>
+      <p class="source">2026-12-15에 Claude Code 2.1.337로 빈 폴더에서 직접 돌린 결과예요. 시간·비용은 그날 돌린 값이고, 모델과 버전이 바뀌면 달라질 수 있어요.</p>
+      <nav class="term-nav"><span></span><a class="next" href="/library/tried/claude-md/"><small>다음 실험 →</small>CLAUDE.md 있을 때 vs 없을 때</a></nav>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>

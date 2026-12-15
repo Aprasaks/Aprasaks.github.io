@@ -42,7 +42,7 @@
 
   <main class="paper" id="content">
     <div class="wrap term skill">
-      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-13</span><span>★ 29,526</span><span>Apache-2.0</span></p>
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-15</span><span>★ 29,526</span><span>Apache-2.0</span></p>
       <p class="what">남이 만든 스킬 안에 숨겨 둔 지시문, 키를 빼돌리는 코드 같은 걸 찾아 주는 검사기예요. 엔비디아가 무료로 공개했어요. 모르는 스킬을 깔기 전에 한 번 돌려 보세요.</p>
       <section class="sk-glance" aria-label="한눈에 보기">
         <p class="sk-gtop"><span class="grade g-if">조건부</span><b>조건이 맞으면 좋아요</b></p>
@@ -69,7 +69,7 @@
       </section>
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>skillspector scan</b></td><td>스킬 폴더, SKILL.md 파일, GitHub 주소, zip 파일을 검사해요.</td></tr><tr><td><b>위험 점수 0~100</b></td><td>점수와 함께 SAFE(안전) / CAUTION(주의) / DO NOT INSTALL(설치 금지) 추천을 알려줘요.</td></tr><tr><td><b>--no-llm</b></td><td>AI 없이 빠른 규칙 검사(정적 분석)만 해요.</td></tr><tr><td><b>--format json / markdown / sarif</b></td><td>결과를 파일 보고서로 저장해요.</td></tr><tr><td><b>--recursive</b></td><td>스킬 여러 개가 든 폴더를 한꺼번에 검사해요.</td></tr><tr><td><b>skillspector mcp</b></td><td>Claude Code 같은 AI 도구 안에서 검사 도구(scan_skill)로 불러 쓸 수 있게 해요.</td></tr><tr><td><b>baseline(기준선)</b></td><td>이미 확인한 경고는 숨기고, 새로 생긴 문제만 보여줘요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Python 3.12 또는 3.13으로 설치해요 (예: uv tool install 명령).</li><li>설치하기 전에 스킬을 검사해요. 예: skillspector scan https://github.com/user/my-skill</li><li>화면에 나온 점수와 추천(SAFE / CAUTION / DO NOT INSTALL)을 보고 설치할지 정해요.</li><li>더 꼼꼼히 보려면 AI 서비스 키를 설정해서 AI 검사(LLM 분석)도 함께 돌려요.</li><li>원하면 claude mcp add skillspector -- skillspector mcp 로 Claude Code에 연결해요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>공식 예시 보고서: suspicious-skill 이라는 스킬을 검사하니 점수 78/100, 심각도 HIGH, 추천 DO NOT INSTALL(설치 금지)이 나오고, 안에 든 파일(SKILL.md, scripts/sync.py 등) 목록이 함께 나와요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>검사가 덜 끝났거나(불완전) 품질이 떨어지면 SAFE 대신 CAUTION으로 바뀔 수 있어요.</li><li>AI 없이(--no-llm) 한 검사의 낮은 점수를 &#x27;완전히 깨끗함&#x27;으로 오해하면 안 돼요. 결과에 검사 방식이 따로 표시돼요.</li><li>MCP의 HTTP 방식은 인증(로그인 확인)이 없어요. 내 컴퓨터 안(127.0.0.1)에서만 쓰는 게 좋아요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
-      <p class="source">공식 저장소: <a href="https://github.com/NVIDIA/SkillSpector" rel="noopener">github.com/NVIDIA/SkillSpector</a> · 별·라이선스는 2026-12-13 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
+      <p class="source">공식 저장소: <a href="https://github.com/NVIDIA/SkillSpector" rel="noopener">github.com/NVIDIA/SkillSpector</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
       <nav class="term-nav"><a href="/library/skills/find-skills/"><small>← 이전</small>skills (find-skills)</a><a class="next" href="/library/skills/claude-code-setup/"><small>다음 →</small>Claude Code Setup</a></nav>
     </div>
   </main>

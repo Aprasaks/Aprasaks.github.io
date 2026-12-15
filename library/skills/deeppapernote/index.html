@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="DeepPaperNote: 논문 PDF나 제목·arXiv 번호를 주면, 본문 전체를 읽고 논문 종류(방법·벤치마크·리뷰 등 10가지)에 맞는 틀로 노트를 써요. 그림과 표는 PDF에서 잘라 해당 설명 바로 옆에 넣고, 숫자는 논문 본문에서 그대로 가져와요. 저장하기 전에 근거 검사, 형식 검사, 따로 도는 품질 검토를 거치고, 통과하지 못하면 고쳐서 다시 검사해요. 노트는 옵시디언 속성(분야·방법·데이터셋 등)을 달아 저장돼서 나중에 Base로 모아 볼 수 있어요.">
+  <meta name="robots" content="index,follow">
+  <title>DeepPaperNote — 논문 한 편을 끝까지 읽고, 그림·표를 잘라 넣은 깊이 있는 옵시디언 노트로 만들어 주는 플러그인 | DECHIVE 스킬 사전</title>
+  <link rel="canonical" href="https://dechive.app/library/skills/deeppapernote/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="DeepPaperNote — 하는 일과 설치법">
+  <meta property="og:description" content="논문 한 편을 끝까지 읽고, 그림·표를 잘라 넣은 깊이 있는 옵시디언 노트로 만들어 주는 플러그인">
+  <meta property="og:url" content="https://dechive.app/library/skills/deeppapernote/">
+  <meta property="og:image" content="https://dechive.app/library/files/skills/deeppapernote-1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/deeppapernote/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "DeepPaperNote", "item": "https://dechive.app/library/skills/deeppapernote/"}]}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261214e">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261214e" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
+      <p class="eyebrow">SKILL · 공부·조사</p>
+      <h1>DeepPaperNote</h1>
+      <p class="lib-lead">논문 한 편을 끝까지 읽고, 그림·표를 잘라 넣은 깊이 있는 옵시디언 노트로 만들어 주는 플러그인</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term skill">
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-15</span><span>★ 1,568</span><span>MIT</span></p>
+      <p class="what">논문 PDF나 제목·arXiv 번호를 주면, 본문 전체를 읽고 논문 종류(방법·벤치마크·리뷰 등 10가지)에 맞는 틀로 노트를 써요. 그림과 표는 PDF에서 잘라 해당 설명 바로 옆에 넣고, 숫자는 논문 본문에서 그대로 가져와요. 저장하기 전에 근거 검사, 형식 검사, 따로 도는 품질 검토를 거치고, 통과하지 못하면 고쳐서 다시 검사해요. 노트는 옵시디언 속성(분야·방법·데이터셋 등)을 달아 저장돼서 나중에 Base로 모아 볼 수 있어요.</p>
+      <section class="sk-glance" aria-label="한눈에 보기">
+        <p class="sk-gtop"><span class="grade g-if">조건부</span><b>조건이 맞으면 좋아요</b></p>
+        <p class="sk-gv">그냥 정리해 달라고 한 답보다 훨씬 깊은 노트가 나왔어요. 논문 그림 7개와 표 1개를 잘라 설명 옆에 넣고, 한계를 6가지로 따로 짚고, 저장 전에 스스로 검토해 고쳤어요. 대신 한 편에 약 $4.6, 8분 반이 들어 그냥 정리보다 11배 비싸고, 노트는 영어·중국어로만 써요. 중요한 논문 몇 편에만 쓸 만해요.</p>
+        <ul class="sk-facts"><li><b>걸린 시간</b>약 8분 30초 (없을 때 약 30초)</li><li><b>비용</b>약 $4.59 (없을 때 약 $0.40)</li><li><b>결과</b>노트 약 2만 6천 자 + 그림·표 8개 / 없음 약 5천 자 요약</li></ul>
+        <nav class="sk-jump" aria-label="이 페이지 순서"><span>이 페이지</span><a href="#when">① 언제 쓰나</a><a href="#tried">② 돌려 본 결과</a><a href="#install">③ 설치</a><a href="#first">④ 첫 부탁</a><a href="#more">⑤ 자세히</a></nav>
+      </section>
+      <section class="when" id="when"><h2>이럴 때 쓰세요</h2><ul><li>꼭 제대로 이해해야 하는 중요한 논문을 오래 남길 노트로 정리하고 싶을 때</li><li>그림·표·수식까지 노트 안에 넣어 두고 PDF를 다시 안 펴고 싶을 때</li><li>읽은 논문을 옵시디언에 쌓아 연구용 위키를 만들고 싶을 때</li></ul></section>
+      <section class="sk-tried" id="tried"><h2>직접 돌려 봤어요 <small>2026-12-15</small></h2>
+            <p class="sk-verdict">그냥 정리해 달라고 한 답보다 훨씬 깊은 노트가 나왔어요. 논문 그림 7개와 표 1개를 잘라 설명 옆에 넣고, 한계를 6가지로 따로 짚고, 저장 전에 스스로 검토해 고쳤어요. 대신 한 편에 약 $4.6, 8분 반이 들어 그냥 정리보다 11배 비싸고, 노트는 영어·중국어로만 써요. 중요한 논문 몇 편에만 쓸 만해요.</p>
+            <ul class="sk-facts"><li><b>걸린 시간</b>약 8분 30초 (없을 때 약 30초)</li><li><b>비용</b>약 $4.59 (없을 때 약 $0.40)</li><li><b>결과</b>노트 약 2만 6천 자 + 그림·표 8개 / 없음 약 5천 자 요약</li><li><b>버전</b>DeepPaperNote 3.0.0, PyMuPDF 1.28.2</li></ul>
+            <p class="sk-asked"><b>시킨 말</b>이 폴더의 paper.pdf로 DeepPaperNote 노트 만들어 줘.  (비교 폴더: 이 폴더의 paper.pdf를 정리해 줘.)</p>
+            <div class="sk-shots"><figure><img src="/library/files/skills/deeppapernote-1.jpg" width="1083" height="1280" alt="DeepPaperNote 노트의 실험 부분. 논문 Figure 2·3을 잘라 넣고 왜 넣었는지와 해석을 붙였어요" loading="lazy"><figcaption>DeepPaperNote 노트의 실험 부분. 논문 Figure 2·3을 잘라 넣고 왜 넣었는지와 해석을 붙였어요</figcaption></figure><figure><img src="/library/files/skills/deeppapernote-2.jpg" width="1083" height="1280" alt="DeepPaperNote 노트 첫 화면(Core Information·Abstract·Contributions) (이 화면은 간단한 HTML 변환이라 수식이 $...$ 그대로 보여요. 옵시디언에선 수식으로 보여요)" loading="lazy"><figcaption>DeepPaperNote 노트 첫 화면(Core Information·Abstract·Contributions) (이 화면은 간단한 HTML 변환이라 수식이 $...$ 그대로 보여요. 옵시디언에선 수식으로 보여요)</figcaption></figure><figure><img src="/library/files/skills/deeppapernote-3.jpg" width="1083" height="1280" alt="비교: 아무것도 없이 &#x27;정리해 줘&#x27;로 받은 한국어 요약" loading="lazy"><figcaption>비교: 아무것도 없이 &#x27;정리해 줘&#x27;로 받은 한국어 요약</figcaption></figure></div>
+            <h3>이렇게 됐어요</h3><ul><li>arXiv 공개 논문 GELU(1606.08415 v5, 10쪽) PDF 하나를 두 폴더에 넣고 2번씩 돌렸어요. 스킬 쪽은 노트 언어 en, 저장 방식 workspace를 환경 변수로 정해 줬어요(질문 없이 돌리려고).</li><li>스킬 쪽은 2번 모두 노트를 끝까지 저장했어요. 노트는 2만 4천 자, 2만 8천 자였고, Core Information부터 Method, Experimental Evidence, Deep Analysis, Limitations, Takeaways, Connections, My Notes까지 정해진 틀을 따랐어요.</li><li>그림: 논문의 Figure 1~7과 Table 1을 PDF에서 잘라 images 폴더에 넣고, 노트의 해당 설명 바로 옆에 붙였어요. 그림마다 &#x27;왜 넣었는지&#x27;를 한 줄씩 적었어요. Table 1은 처음 자른 이미지에 다음 부록 제목이 섞여서 스스로 다시 잘랐어요.</li><li>방법: 확률적 마스크에서 x·Φ(x)가 나오는 과정, 근사식 2가지, SiLU와의 관계를 단계별로 풀었어요. 비교 폴더 답도 핵심 수식과 근사식은 짚었지만 한두 줄이었어요.</li><li>한계: 스킬 쪽은 &#x27;오차 막대 없이 중앙값만 보고됨&#x27;, &#x27;가장 큰 모델이 40층 WRN&#x27;, &#x27;곡률 설명은 실험으로 확인 안 됨&#x27;, &#x27;속도·연산량 보고 없음&#x27; 등 6가지를 따로 적었어요. 비교 폴더는 1번째엔 &#x27;의의와 한계(제 의견)&#x27; 절이 있었고, 2번째엔 한 줄 언급뿐이었어요.</li><li>저장 전에 따로 도는 품질 검토가 1번째엔 3가지, 2번째엔 2가지를 지적했고, 고친 뒤 다시 검사해 통과했어요(근거 없는 일반화 문장 삭제 등).</li><li>비용은 평균 $4.59 대 $0.40(약 11배), 시간은 8분 29초 대 30초였어요. 출력 토큰은 45,726 대 3,350이었어요.</li></ul>
+            <h3>막힌 곳</h3><ul><li>노트 언어는 영어(en)와 중국어(zh-CN)만 지원해요. 한국어는 선택지에 없어서 영어로 받았어요.</li><li>2번째 답의 첫머리가 &#x27;笔记已完成&#x27;(중국어)으로 시작했어요. 나머지는 한국어였어요.</li><li>작업 파일을 홈 폴더 ~/.deeppapernote/runs 에 만들었어요. 실행마다 폴더 안 runs/ 로 옮기고, 끝나고 ~/.deeppapernote 를 지웠어요.</li><li>2번째 실행에서는 그 홈 폴더 작업 파일 읽기가 허락 목록에 없어 막혔어요(막힌 명령 20번). 그러자 스스로 세션 임시 폴더로 작업 폴더를 바꿔 처음부터 다시 진행했어요. 그래서 2번째가 더 오래 걸리고 비쌌어요($4.93).</li><li>처음 쓸 때는 언어와 저장 위치를 물어요. claude -p 에선 물을 수 없어서 DEEPPAPERNOTE_OUTPUT_LANGUAGE=en, DEEPPAPERNOTE_SAVE_MODE=workspace, DEEPPAPERNOTE_CONFIG_PATH(폴더 안)로 정해 줬어요.</li><li>Semantic Scholar 키, Zotero, OCR은 쓰지 않았어요. 일반 디지털 PDF라 없어도 됐어요.</li><li>비교 폴더 답은 한국어, 스킬 노트는 영어라 글자 수를 1:1로 비교하긴 어려워요. 깊이(그림·한계·검토)는 분명히 차이 났어요.</li></ul></section><section class="sk-box"><h2>필요한 것</h2><ul><li>Claude Code (Codex, Antigravity 등 스킬을 지원하는 도구도 가능)</li><li>Python 3.10 이상과 PyMuPDF</li><li>옵시디언(노트를 보려면, 없어도 일반 마크다운으로 읽혀요)</li><li>선택: Zotero, Semantic Scholar API 키, OCR(Tesseract). 이번엔 안 썼어요</li><li>비용: 오픈소스(MIT)예요. 대신 한 편에 Claude 사용량이 꽤 들어요(이번 시험 약 $4.6)</li></ul><p class="ww"><b>Claude 말고도</b> Claude Code, Codex, Antigravity, 스킬을 지원하는 다른 에이전트</p></section>
+      <section class="prompts" id="install">
+        <h2>설치</h2>
+        <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
+        <div class="cmd"><p class="cmd-label">Claude Code 플러그인 (이 폴더에만)</p><pre><code>claude plugin marketplace add 917Dhj/DeepPaperNote --scope project &amp;&amp; claude plugin install deeppapernote@deeppapernote --scope project</code></pre><button type="button" class="copy-say" data-copy="claude plugin marketplace add 917Dhj/DeepPaperNote --scope project &amp;&amp; claude plugin install deeppapernote@deeppapernote --scope project">복사</button></div><div class="cmd"><p class="cmd-label">PDF 읽기 도구 (폴더 가상환경에)</p><pre><code>python3 -m venv .venv &amp;&amp; .venv/bin/pip install PyMuPDF</code></pre><button type="button" class="copy-say" data-copy="python3 -m venv .venv &amp;&amp; .venv/bin/pip install PyMuPDF">복사</button></div><div class="cmd"><p class="cmd-label">Claude Code 안에서</p><pre><code>/plugin marketplace add 917Dhj/DeepPaperNote 다음 /plugin install deeppapernote@deeppapernote</code></pre><button type="button" class="copy-say" data-copy="/plugin marketplace add 917Dhj/DeepPaperNote 다음 /plugin install deeppapernote@deeppapernote">복사</button></div>
+      </section>
+      <section class="prompts" id="first">
+        <h2>설치하고 첫 부탁</h2>
+        <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>이 폴더의 paper.pdf로 DeepPaperNote 노트 만들어 줘.</code></pre><button type="button" class="copy-say" data-copy="이 폴더의 paper.pdf로 DeepPaperNote 노트 만들어 줘.">복사</button></div>
+      </section>
+      <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>deeppapernote</b></td><td>핵심. 논문 한 편을 깊게 읽고 그림이 들어간 노트를 저장해요.</td></tr><tr><td><b>research-memory</b></td><td>내 연구 방향을 기록해 두고, 노트의 &#x27;시사점&#x27;을 거기에 맞춰 쓰게 해요.</td></tr><tr><td><b>organize-wiki</b></td><td>쌓인 논문 노트의 분야 폴더와 태그를 정리해요.</td></tr><tr><td><b>paper-glossary</b></td><td>논문의 핵심 개념을 용어 노트로 만들고 본문에 연결해요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 플러그인을 설치하고 PyMuPDF를 깔아요.</li><li>&quot;이 논문으로 DeepPaperNote 노트 만들어 줘&quot;라고 PDF·제목·arXiv 번호를 줘요.</li><li>처음 한 번은 노트 언어(영어·중국어)와 저장 위치(현재 폴더·옵시디언 보관함)를 물어요.</li><li>몇 분 기다리면 DeepPaperNote_output/&lt;분야&gt;/&lt;논문 제목&gt;/ 아래에 노트와 images 폴더가 생겨요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>GELU 논문(10쪽)으로 시험하니 그냥 정리한 답은 약 5천 자 요약이었고, DeepPaperNote는 2만 4천~2만 8천 자 노트에 논문 그림 7개와 표 1개를 잘라 넣고, 한계를 6가지(오차 막대 없음, 작은 모델만 실험 등)로 따로 짚었어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>노트 언어는 영어와 중국어 두 가지만 돼요. 한국어 노트는 안 돼요.</li><li>논문 한 편에 평균 약 $4.6, 8분 반이 걸렸어요. 그냥 &quot;이 PDF 정리해 줘&quot;(약 $0.40, 30초)의 11배쯤이에요.</li><li>작업 파일을 홈 폴더 ~/.deeppapernote/runs 에 만들어요. 쓰고 나서 지워도 돼요.</li><li>명령을 하나하나 허락받는 설정에서는 중간 단계가 여러 번 막혀서 처음부터 다시 진행하기도 했어요. 스크립트를 많이 돌리는 플러그인이에요.</li><li>한국어로 물었는데 답 첫머리에 중국어(笔记已完成)가 섞여 나온 적이 있어요.</li></ul></section></div>
+      <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
+      <p class="source">공식 저장소: <a href="https://github.com/917Dhj/DeepPaperNote" rel="noopener">github.com/917Dhj/DeepPaperNote</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
+      <nav class="term-nav"><a href="/library/skills/obsidian-skills/"><small>← 이전</small>Obsidian Skills</a><a class="next" href="/library/skills/book-to-skill/"><small>다음 →</small>Book to Skill</a></nav>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Avoid AI Writing: AI 글에서 자주 보이는 단어 116개와 패턴 77가지를 표로 정리해 두고, 글을 그 기준으로 점검(detect)하거나 고쳐 써요(rewrite·edit). 점검 결과를 &#x27;P0·P1·P2&#x27;처럼 심각도로 나누고, &#x27;꼭 고칠 것&#x27;과 &#x27;두어도 되는 것&#x27;을 구분해 줘요. 영어 글용 검출기(detect.js)가 들어 있어서 고치기 전후 점수도 내요. 고칠 때는 원문에 없는 사실을 지어내지 않고, 바뀐 곳을 diff로 하나하나 대조해 보고해요.">
+  <meta name="robots" content="index,follow">
+  <title>Avoid AI Writing — 글에서 &#x27;AI 티&#x27;가 나는 곳을 먼저 점검해 목록으로 보여 주고, 원하면 최소한만 고쳐 주는 스킬 | DECHIVE 스킬 사전</title>
+  <link rel="canonical" href="https://dechive.app/library/skills/avoid-ai-writing/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="Avoid AI Writing — 하는 일과 설치법">
+  <meta property="og:description" content="글에서 &#x27;AI 티&#x27;가 나는 곳을 먼저 점검해 목록으로 보여 주고, 원하면 최소한만 고쳐 주는 스킬">
+  <meta property="og:url" content="https://dechive.app/library/skills/avoid-ai-writing/">
+  <meta property="og:image" content="https://dechive.app/library/files/skills/avoid-ai-writing-1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/avoid-ai-writing/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "Avoid AI Writing", "item": "https://dechive.app/library/skills/avoid-ai-writing/"}]}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261214e">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261214e" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
+      <p class="eyebrow">SKILL · 글쓰기</p>
+      <h1>Avoid AI Writing</h1>
+      <p class="lib-lead">글에서 &#x27;AI 티&#x27;가 나는 곳을 먼저 점검해 목록으로 보여 주고, 원하면 최소한만 고쳐 주는 스킬</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term skill">
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-15</span><span>★ 6,727</span><span>MIT</span></p>
+      <p class="what">AI 글에서 자주 보이는 단어 116개와 패턴 77가지를 표로 정리해 두고, 글을 그 기준으로 점검(detect)하거나 고쳐 써요(rewrite·edit). 점검 결과를 &#x27;P0·P1·P2&#x27;처럼 심각도로 나누고, &#x27;꼭 고칠 것&#x27;과 &#x27;두어도 되는 것&#x27;을 구분해 줘요. 영어 글용 검출기(detect.js)가 들어 있어서 고치기 전후 점수도 내요. 고칠 때는 원문에 없는 사실을 지어내지 않고, 바뀐 곳을 diff로 하나하나 대조해 보고해요.</p>
+      <section class="sk-glance" aria-label="한눈에 보기">
+        <p class="sk-gtop"><span class="grade g-if">조건부</span><b>조건이 맞으면 좋아요</b></p>
+        <p class="sk-gv">원문에 없는 사실을 하나도 지어내지 않고, 바뀐 곳을 하나하나 대조해 보고하는 &#x27;가장 조심스러운 교정자&#x27;였어요. 대신 초안 하나 점검·고치기에 약 $2.2(스킬 없을 때의 약 5배)가 들고, 이모지·&#x27;Ultimately&#x27; 같은 걸 일부러 남겨서 결과가 덜 바뀌어요. 검출기는 영어 전용이라 한국어 글엔 점수가 의미 없어요.</p>
+        <ul class="sk-facts"><li><b>걸린 시간</b>초안 하나에 약 1분 46초 (없을 때 약 38초)</li><li><b>비용</b>초안 하나(점검+고치기)에 약 $2.18 / 없을 때 약 $0.45</li><li><b>결과</b>없던 내용 추가 0개(없음은 4번 모두 사연을 지어냄). 영어 검출기 점수 24 → 0</li></ul>
+        <nav class="sk-jump" aria-label="이 페이지 순서"><span>이 페이지</span><a href="#when">① 언제 쓰나</a><a href="#tried">② 돌려 본 결과</a><a href="#install">③ 설치</a><a href="#first">④ 첫 부탁</a><a href="#more">⑤ 자세히</a></nav>
+      </section>
+      <section class="when" id="when"><h2>이럴 때 쓰세요</h2><ul><li>남의 글이나 이미 낸 글에서 AI 티 나는 곳을 &#x27;고치지 말고 표시만&#x27; 받고 싶을 때</li><li>영어 글을 내용은 그대로 두고 상투어만 최소한으로 걷어 내고 싶을 때</li></ul></section>
+      <section class="sk-tried" id="tried"><h2>직접 돌려 봤어요 <small>2026-12-15</small></h2>
+            <p class="sk-verdict">원문에 없는 사실을 하나도 지어내지 않고, 바뀐 곳을 하나하나 대조해 보고하는 &#x27;가장 조심스러운 교정자&#x27;였어요. 대신 초안 하나 점검·고치기에 약 $2.2(스킬 없을 때의 약 5배)가 들고, 이모지·&#x27;Ultimately&#x27; 같은 걸 일부러 남겨서 결과가 덜 바뀌어요. 검출기는 영어 전용이라 한국어 글엔 점수가 의미 없어요.</p>
+            <ul class="sk-facts"><li><b>걸린 시간</b>초안 하나에 약 1분 46초 (없을 때 약 38초)</li><li><b>비용</b>초안 하나(점검+고치기)에 약 $2.18 / 없을 때 약 $0.45</li><li><b>결과</b>없던 내용 추가 0개(없음은 4번 모두 사연을 지어냄). 영어 검출기 점수 24 → 0</li><li><b>버전</b>avoid-ai-writing 3.42.0 (Claude Code 플러그인)</li></ul>
+            <p class="sk-asked"><b>시킨 말</b>draft-en.md 글에서 AI가 쓴 티가 나는 부분을 점검만 해 줘. 아직 고치지는 마. → (이어서) 좋아, 이제 그 점검 결과대로 draft-en.md 글을 사람이 쓴 것처럼 자연스럽게 고쳐 써 줘.</p>
+            <div class="sk-shots"><figure><img src="/library/files/skills/avoid-ai-writing-1.jpg" width="1280" height="544" alt="영어 초안 · avoid-ai-writing · humanizer · 스킬 없음 결과를 나란히 연 화면 (1회차)" loading="lazy"><figcaption>영어 초안 · avoid-ai-writing · humanizer · 스킬 없음 결과를 나란히 연 화면 (1회차)</figcaption></figure><figure><img src="/library/files/skills/avoid-ai-writing-2.jpg" width="1280" height="544" alt="한국어 초안으로 같은 비교 (1회차)" loading="lazy"><figcaption>한국어 초안으로 같은 비교 (1회차)</figcaption></figure></div>
+            <h3>이렇게 됐어요</h3><ul><li>humanizer 실험과 같은 초안 2개(영어 홈카페, 한국어 공부 습관)로 &#x27;점검만 → 이어서 고쳐 쓰기&#x27; 두 단계를 같은 대화에서 했어요. 스킬을 켠 폴더와 아무것도 없는 폴더에서 초안마다 2번씩 돌렸어요.</li><li>점검 단계: 두 쪽 다 &#x27;틀에 박힌 도입부&#x27;, &#x27;X가 아니라 Y&#x27; 두 번, 셋 묶음, 대시, 과장어를 똑같이 찾았어요. 스킬은 P0·P1·P2 심각도와 &#x27;꼭 고칠 것 / 둬도 되는 것&#x27;을 나누고, 영어 글엔 검출기 점수(24점)를 붙였어요.</li><li>고쳐 쓰기 단계에서 차이가 컸어요. 스킬 없는 쪽은 4번 모두 글을 새로 썼어요. &#x27;아파트 근처 카페가 문을 닫아서 3년 전 시작했다&#x27;, &#x27;사무실 근처 핸드드립이 5달러였다&#x27;처럼 없던 사연을 지어 넣고 길이가 영어 1.6배, 한국어 1.2~1.9배로 늘었어요.</li><li>avoid-ai-writing은 4번 모두 원문 문장 안에서만 고쳤어요. 없던 사실은 0개였고, 오히려 영어 372·389자, 한국어 258·253자로 짧아졌어요(원문 522·391자). 바뀐 곳을 diff 도구로 대조해 &#x27;이유 없이 바뀐 곳 없음&#x27;이라고 보고했어요.</li><li>대신 덜 고쳤어요. 미리 정한 AI 표현 목록으로 세면 스킬 쪽이 1·3·6·2개 남아 가장 많았어요(humanizer 0·1·3·2, 없음 2·1·1·0). 이모지 📚✨, &#x27;Ultimately&#x27;, &#x27;why not start today?&#x27;, &#x27;여정&#x27; 등을 &#x27;규칙 위반은 아님&#x27;이라며 일부러 남겼어요.</li><li>비용: 스킬 평균 초안당 $2.178(점검 ~$0.90 + 고치기 ~$1.28), 없음 $0.449. 약 4.9배예요. 규칙 문서를 읽느라 점검 한 번에 캐시 쓰기 토큰이 7만 5천~9만 3천 개였어요. 같은 초안을 humanizer로 한 번에 고치면 $0.264였어요.</li></ul>
+            <h3>막힌 곳</h3><ul><li>검출기(detect.js)는 영어 단어 목록으로 움직여요. 상투어 25개를 넣은 한국어 초안이 0점·&#x27;HUMAN_ONLY&#x27;로 나왔어요. 스킬도 답에서 &#x27;한국어 점수는 의미 없다&#x27;고 밝혔어요.</li><li>&#x27;cd &lt;스킬 폴더&gt; &amp;&amp; node …&#x27; 같은 명령이 우리가 준 권한(Bash(node:*), Bash(cd:*))으로도 한 번씩 막혀서, 다른 방식으로 다시 돌렸어요. 점검 한 번에 대화 턴이 10~12번이었어요.</li><li>보존 검사 도구 validate.js 를 &#x27;설치된 스킬에서 찾지 못했다&#x27;고 한 번 보고했어요(플러그인 안에선 detector/validate.js 에 있어요).</li><li>원본 백업을 Claude Code 세션 임시 폴더(/private/tmp/…/scratchpad)에 만들었어요. 나중에 찾기 어려워요.</li><li>초안 2개 × 2번이라 숫자는 참고용이에요.</li></ul></section><section class="sk-box"><h2>필요한 것</h2><ul><li>Claude Code(그 밖에 Codex, Cursor, OpenClaw 등)</li><li>Node.js (검출기·대조 도구용. 없으면 모델 판단만으로 해요)</li><li>비용: 오픈소스(MIT)예요. 다만 큰 규칙 문서를 매번 읽어서 Claude 사용량이 많이 나와요</li></ul><p class="ww"><b>Claude 말고도</b> Claude Code, Claude Cowork, Codex, ChatGPT(플러그인 디렉터리), Cursor, Google Antigravity, OpenClaw, Hermes, Windsurf</p></section>
+      <section class="prompts" id="install">
+        <h2>설치</h2>
+        <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
+        <div class="cmd"><p class="cmd-label">Claude Code 안에서</p><pre><code>/plugin marketplace add conorbronsdon/avoid-ai-writing 다음 /plugin install avoid-ai-writing@conorbronsdon-skills</code></pre><button type="button" class="copy-say" data-copy="/plugin marketplace add conorbronsdon/avoid-ai-writing 다음 /plugin install avoid-ai-writing@conorbronsdon-skills">복사</button></div><div class="cmd"><p class="cmd-label">터미널에서 (이 폴더에만)</p><pre><code>claude plugin marketplace add conorbronsdon/avoid-ai-writing --scope project &amp;&amp; claude plugin install avoid-ai-writing@conorbronsdon-skills --scope project</code></pre><button type="button" class="copy-say" data-copy="claude plugin marketplace add conorbronsdon/avoid-ai-writing --scope project &amp;&amp; claude plugin install avoid-ai-writing@conorbronsdon-skills --scope project">복사</button></div><div class="cmd"><p class="cmd-label">스킬 폴더로 직접</p><pre><code>git clone https://github.com/conorbronsdon/avoid-ai-writing ~/.claude/skills/avoid-ai-writing</code></pre><button type="button" class="copy-say" data-copy="git clone https://github.com/conorbronsdon/avoid-ai-writing ~/.claude/skills/avoid-ai-writing">복사</button></div>
+      </section>
+      <section class="prompts" id="first">
+        <h2>설치하고 첫 부탁</h2>
+        <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>draft-ko.md 글에서 AI가 쓴 티가 나는 부분을 점검만 해 줘. 아직 고치지는 마. → (다음 질문) 좋아, 이제 그 점검 결과대로 고쳐 써 줘.</code></pre><button type="button" class="copy-say" data-copy="draft-ko.md 글에서 AI가 쓴 티가 나는 부분을 점검만 해 줘. 아직 고치지는 마. → (다음 질문) 좋아, 이제 그 점검 결과대로 고쳐 써 줘.">복사</button></div>
+      </section>
+      <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>avoid-ai-writing</b></td><td>Claude Code 플러그인에 든 스킬은 이것 하나예요. 네 가지 방식(rewrite 기본, detect 점검만, edit 파일 직접 고치기, structure 글 순서 점검)으로 움직여요.</td></tr><tr><td><b>references/patterns.md</b></td><td>단어 3단계 표와 패턴 77가지 목록(약 17만 자). 점검 전에 매번 통째로 읽어요.</td></tr><tr><td><b>scripts/detect.js</b></td><td>영어 글의 AI 패턴 점수(0~100)를 내는 검출기. Node가 있으면 자동으로 돌려요.</td></tr><tr><td><b>scripts/diff-spans.js 등</b></td><td>고친 글과 원문을 대조해 &#x27;이유 없이 바뀐 곳&#x27;이 없는지 확인하는 도구들</td></tr><tr><td><b>voice profile</b></td><td>casual·professional·technical·warm·blunt 중 말투를 고르거나 내 글 샘플을 줄 수 있어요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 플러그인을 설치하고 새 대화를 열어요.</li><li>&quot;이 글 점검만 해 줘&quot;라고 하면 고치지 않고 목록만 줘요.</li><li>목록을 보고 &quot;이제 고쳐 줘&quot;라고 하면 최대 2번 손봐서 최종본 하나를 줘요.</li><li>/avoid-ai-writing --mode detect --file draft.md 처럼 옵션으로도 부를 수 있어요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>같은 영어 초안을 &#x27;점검 → 고쳐 쓰기&#x27;로 다듬으면, 스킬 없이는 &quot;I started making coffee at home because the café near my apartment closed&quot;처럼 없던 사연을 지어 넣어 글이 1.6배 길어졌어요. avoid-ai-writing은 &quot;A good grinder makes a big difference&quot;처럼 원문 문장 안에서만 고치고, 검출기 점수 24 → 0과 바뀐 곳 목록을 함께 보여 줬어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>비싸요. 점검 한 번에 약 $0.9, 고치기까지 하면 초안 하나에 약 $2.2가 들었어요. 스킬 없이 같은 두 단계를 하면 약 $0.45예요(약 5배). 규칙 문서(약 17만 자)를 매번 통째로 읽기 때문이에요.</li><li>한 번에 1분 반~2분 정도 걸려요(스킬 없을 때 약 40초).</li><li>아주 조심스럽게 고쳐요. 이모지, &#x27;Ultimately&#x27;, &#x27;why not start today?&#x27;, &#x27;여정&#x27; 같은 표현을 &#x27;규칙 위반은 아니라서&#x27; 남기기도 했어요. 확 바뀐 글을 원하면 기대와 다를 수 있어요.</li><li>검출기와 규칙은 영어 기준이에요. 상투어가 25개나 든 한국어 초안도 검출기 점수는 0점(&#x27;사람 글&#x27;)이었어요. 스킬도 이 점을 스스로 밝히고 한국어는 눈으로 판단했어요.</li><li>검출기를 &#x27;cd … &amp;&amp; node …&#x27; 같은 명령으로 돌리려다 권한에 한 번씩 막혔어요(그다음엔 다른 방법으로 돌렸어요). 권한을 좁게 준 환경에선 이런 시행착오가 비용을 늘려요.</li><li>점검 결과 자체는 스킬 없이 &#x27;점검만 해 줘&#x27;라고 해도 거의 같은 문제를 찾았어요. 스킬은 심각도(P0~P2)와 &#x27;꼭 고칠 것/둬도 되는 것&#x27; 구분을 더해 줘요.</li></ul></section></div>
+      <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
+      <p class="source">공식 저장소: <a href="https://github.com/conorbronsdon/avoid-ai-writing" rel="noopener">github.com/conorbronsdon/avoid-ai-writing</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
+      <nav class="term-nav"><a href="/library/skills/humanizer/"><small>← 이전</small>Humanizer</a><a class="next" href="/library/skills/translate-book/"><small>다음 →</small>Translate Book</a></nav>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Translate Book: 긴 책을 한 대화에서 통째로 번역하면 중간에 잘리거나 앞뒤가 흔들려요. 이 스킬은 책을 조각(chunk)으로 나누고, 조각마다 새 보조 AI를 띄워 동시에 번역한 다음, 빠진 조각이 없는지 확인하고 합쳐요. 등장인물·지명은 용어집(glossary)으로 묶어서 조각끼리 같은 말을 쓰게 하고, 앞뒤 조각을 조금씩 보여 줘서 문맥을 이어요. 끝나면 목차 달린 HTML을 만들고, Calibre가 있으면 DOCX·EPUB·PDF도 만들어요.">
+  <meta name="robots" content="index,follow">
+  <title>Translate Book — 책 한 권(PDF·EPUB·DOCX·마크다운)을 여러 조각으로 나눠 보조 AI들이 동시에 번역하고, 다시 합쳐 HTML·전자책으로 만들어 주는 스킬 | DECHIVE 스킬 사전</title>
+  <link rel="canonical" href="https://dechive.app/library/skills/translate-book/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="Translate Book — 하는 일과 설치법">
+  <meta property="og:description" content="책 한 권(PDF·EPUB·DOCX·마크다운)을 여러 조각으로 나눠 보조 AI들이 동시에 번역하고, 다시 합쳐 HTML·전자책으로 만들어 주는 스킬">
+  <meta property="og:url" content="https://dechive.app/library/skills/translate-book/">
+  <meta property="og:image" content="https://dechive.app/library/files/skills/translate-book-1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/translate-book/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "Translate Book", "item": "https://dechive.app/library/skills/translate-book/"}]}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261214e">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261214e" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
+      <p class="eyebrow">SKILL · 글쓰기</p>
+      <h1>Translate Book</h1>
+      <p class="lib-lead">책 한 권(PDF·EPUB·DOCX·마크다운)을 여러 조각으로 나눠 보조 AI들이 동시에 번역하고, 다시 합쳐 HTML·전자책으로 만들어 주는 스킬</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term skill">
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-15</span><span>★ 2,581</span><span>MIT</span></p>
+      <p class="what">긴 책을 한 대화에서 통째로 번역하면 중간에 잘리거나 앞뒤가 흔들려요. 이 스킬은 책을 조각(chunk)으로 나누고, 조각마다 새 보조 AI를 띄워 동시에 번역한 다음, 빠진 조각이 없는지 확인하고 합쳐요. 등장인물·지명은 용어집(glossary)으로 묶어서 조각끼리 같은 말을 쓰게 하고, 앞뒤 조각을 조금씩 보여 줘서 문맥을 이어요. 끝나면 목차 달린 HTML을 만들고, Calibre가 있으면 DOCX·EPUB·PDF도 만들어요.</p>
+      <section class="sk-glance" aria-label="한눈에 보기">
+        <p class="sk-gtop"><span class="grade g-low">효과 작음</span><b>기대보다 차이가 작았어요</b></p>
+        <p class="sk-gv">약 10쪽(5,800단어) 동화 두 편에서는 스킬 없이 &quot;번역해 줘&quot;가 더 나았어요. 둘 다 빠짐없이(153문단) 번역했지만, 스킬은 비용이 약 5배($4.22 vs $0.78)였고 조각을 따로 번역한 탓에 8번째 조각만 말투가 &#x27;~어요&#x27;로 바뀌었어요(두 번 다). 수백 쪽짜리 책처럼 한 번에 못 하는 분량에서나 의미가 있을 거예요. 그 크기는 이번에 시험하지 않았어요.</p>
+        <ul class="sk-facts"><li><b>걸린 시간</b>약 5분 22초 (없을 때 약 2분 40초)</li><li><b>비용</b>약 $4.22 / 없을 때 약 $0.78</li><li><b>결과</b>둘 다 153/153문단 완역. 스킬은 조각 1개 말투가 달라짐, 스킬 없는 쪽은 말투·용어 일정</li></ul>
+        <nav class="sk-jump" aria-label="이 페이지 순서"><span>이 페이지</span><a href="#when">① 언제 쓰나</a><a href="#tried">② 돌려 본 결과</a><a href="#install">③ 설치</a><a href="#first">④ 첫 부탁</a><a href="#more">⑤ 자세히</a></nav>
+      </section>
+      <section class="when" id="when"><h2>이럴 때 쓰세요</h2><ul><li>수백 쪽짜리 책이나 긴 문서를 한 번에 번역하고 싶을 때</li><li>번역이 중간에 끊겼다가 이어서 해야 할 때(조각 단위로 이어 하기)</li></ul></section>
+      <section class="sk-tried" id="tried"><h2>직접 돌려 봤어요 <small>2026-12-15</small></h2>
+            <p class="sk-verdict">약 10쪽(5,800단어) 동화 두 편에서는 스킬 없이 &quot;번역해 줘&quot;가 더 나았어요. 둘 다 빠짐없이(153문단) 번역했지만, 스킬은 비용이 약 5배($4.22 vs $0.78)였고 조각을 따로 번역한 탓에 8번째 조각만 말투가 &#x27;~어요&#x27;로 바뀌었어요(두 번 다). 수백 쪽짜리 책처럼 한 번에 못 하는 분량에서나 의미가 있을 거예요. 그 크기는 이번에 시험하지 않았어요.</p>
+            <ul class="sk-facts"><li><b>걸린 시간</b>약 5분 22초 (없을 때 약 2분 40초)</li><li><b>비용</b>약 $4.22 / 없을 때 약 $0.78</li><li><b>결과</b>둘 다 153/153문단 완역. 스킬은 조각 1개 말투가 달라짐, 스킬 없는 쪽은 말투·용어 일정</li><li><b>버전</b>translate-book 커밋 26c87c5 (Claude Code 플러그인)</li></ul>
+            <p class="sk-asked"><b>시킨 말</b>happy-prince.md 글을 한국어로 번역해 줘.</p>
+            <div class="sk-shots"><figure><img src="/library/files/skills/translate-book-1.jpg" width="1280" height="900" alt="스킬이 만든 book.html을 브라우저로 연 첫 화면 (제목·목차·본문 첫 부분)" loading="lazy"><figcaption>스킬이 만든 book.html을 브라우저로 연 첫 화면 (제목·목차·본문 첫 부분)</figcaption></figure><figure><img src="/library/files/skills/translate-book-2.jpg" width="1280" height="512" alt="조각이 바뀌는 자리: 원문 · 스킬 결과(&#x27;~습니다&#x27; → &#x27;~어요&#x27;) · 스킬 없는 결과(&#x27;~다&#x27; 그대로) 나란히" loading="lazy"><figcaption>조각이 바뀌는 자리: 원문 · 스킬 결과(&#x27;~습니다&#x27; → &#x27;~어요&#x27;) · 스킬 없는 결과(&#x27;~다&#x27; 그대로) 나란히</figcaption></figure></div>
+            <h3>이렇게 됐어요</h3><ul><li>구텐베르크의 오스카 와일드 『The Happy Prince and Other Tales』(1888, 퍼블릭 도메인)에서 앞의 두 편만 마크다운 한 파일로 만들었어요. 제목·출처·목차(링크 2개)·장 제목 2개·153문단, 약 5,800단어(책 10~12쪽)예요.</li><li>스킬 1회차: 자동으로 켜져서 9조각으로 나누고, 용어집 18개(Happy Prince→행복한 왕자, Swallow→제비, Town Councillors→시의원들 등)를 만든 뒤 보조 AI 9개로 번역하고 합쳐 output.md·book.html·book_doc.html을 만들었어요. 153문단 모두 번역됐고 제목·장 구조도 남았어요. 5분 22초, $4.22(출력 토큰 7만 3천 개).</li><li>용어는 대체로 맞았어요. 다만 같은 &#x27;oak-tree&#x27;가 1회차에서 한 번은 &#x27;참나무&#x27;, 나머지는 &#x27;떡갈나무&#x27;로 나왔어요.</li><li>말투가 흔들렸어요. 지문이 3~7·9번째 조각은 &#x27;~했습니다&#x27;체인데 8번째 조각만 &#x27;~했어요&#x27;체였어요. 7번째 조각은 따옴표를 곧은 따옴표(&quot;)로, 나머지는 굽은 따옴표(“ ”)로 썼어요. 답에서는 &#x27;~했습니다체를 썼다&#x27;고만 하고 이 차이는 말하지 않았어요.</li><li>스킬 3회차(/translate-book:translate-book 으로 직접 호출): 같은 일이 또 일어났어요. 8번째 조각만 &#x27;~어요&#x27;체, 이번엔 5번째 조각만 곧은 따옴표였어요. 이 회차는 9조각 번역까지 약 3분 만에 마쳤는데, 마지막 합치기 단계에서 우리 쪽 세션이 중단돼 HTML과 비용 기록이 없어요.</li><li>스킬 2회차: 똑같이 &quot;번역해 줘&quot;라고 했는데 스킬이 켜지지 않고 Claude가 혼자 한 번에 번역했어요(2분 42초, $0.78). 스킬 설명이 &#x27;PDF/DOCX/EPUB 책&#x27;이라 마크다운 &#x27;글&#x27;에선 안 켜질 때가 있어요.</li><li>스킬 없는 쪽(2번): 둘 다 2분 40초 안팎, $0.76~0.79. 153문단 모두 번역했고 중간에 잘리지 않았어요. 지문은 처음부터 끝까지 &#x27;~했다&#x27;체, 용어도 일정했어요(제비·갈대·떡갈나무). 목차 링크도 한국어 제목(#행복한-왕자)에 맞게 스스로 고쳤어요.</li><li>스킬이 만든 book.html은 보기 좋은 웹 페이지로 열렸고 옆 목차(☰)도 작동해요. 하지만 본문 안 원래 목차 링크(#the-happy-prince)는 맞는 제목이 없어 눌러도 이동하지 않아요.</li></ul>
+            <h3>막힌 곳</h3><ul><li>이 Mac에는 pandoc과 Calibre가 없어요. 규칙대로 brew로 깔지 않고 &#x27;필요함&#x27;으로 두었어요. 마크다운 입력이라 Calibre 없이 나누기는 됐고, HTML은 pandoc 대신 단순 변환으로 만들어졌어요. DOCX·EPUB·PDF는 만들지 못했어요.</li><li>조각을 따로 번역하는 구조라 말투가 조각마다 달라질 수 있어요. 두 번 다 8번째 조각에서 &#x27;~어요&#x27;체가 나왔어요.</li><li>자동으로 안 켜질 때가 있어요(2번 중 1번). 마크다운 글이면 /translate-book:translate-book 으로 직접 부르는 게 확실해요.</li><li>비용이 약 5배였어요. 조각마다 보조 AI가 SKILL.md 규칙·용어표·앞뒤 조각 일부를 함께 읽어서 캐시 읽기 토큰이 약 319만 개였어요(없을 때 약 19만 개).</li><li>저자 정보가 &#x27;Unknown Author&#x27;로 들어갔고, 원문 목차 링크가 깨졌어요. 스킬이 답에서 둘 다 알려 줬어요.</li><li>스킬 명령 일부(cd … &amp;&amp; S=… 처럼 변수 넣은 명령)가 우리가 준 권한으로 2번 막혔다가 다른 방식으로 다시 돌렸어요.</li><li>약 10쪽 글 하나로만 시험했어요. 이 스킬이 노리는 수백 쪽짜리 책(한 번에 번역하면 잘리는 분량)은 시험하지 않았어요.</li></ul></section><section class="sk-box"><h2>필요한 것</h2><ul><li>Claude Code (보조 AI를 띄울 수 있는 도구여야 해요. Codex·Cursor·OpenClaw 등도 지원)</li><li>Python 3.9 이상</li><li>Calibre (PDF·EPUB·DOCX 입력과 DOCX·EPUB·PDF 출력에 필요. brew/공식 사이트 설치)</li><li>pandoc (HTML 변환용. 없으면 단순 변환으로 대신해요)</li><li>macOS 또는 Linux (Windows는 WSL에서)</li><li>비용: 오픈소스(MIT)예요. 다만 조각마다 보조 AI를 띄워서 Claude 사용량이 많이 나와요</li></ul><p class="ww"><b>Claude 말고도</b> Claude Code, Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot CLI, OpenClaw, Antigravity</p></section>
+      <section class="prompts" id="install">
+        <h2>설치</h2>
+        <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
+        <div class="cmd"><p class="cmd-label">Claude Code 안에서</p><pre><code>/plugin marketplace add deusyu/translate-book 다음 /plugin install translate-book@translate-book</code></pre><button type="button" class="copy-say" data-copy="/plugin marketplace add deusyu/translate-book 다음 /plugin install translate-book@translate-book">복사</button></div><div class="cmd"><p class="cmd-label">터미널에서 (이 폴더에만)</p><pre><code>claude plugin marketplace add deusyu/translate-book --scope project &amp;&amp; claude plugin install translate-book@translate-book --scope project</code></pre><button type="button" class="copy-say" data-copy="claude plugin marketplace add deusyu/translate-book --scope project &amp;&amp; claude plugin install translate-book@translate-book --scope project">복사</button></div><div class="cmd"><p class="cmd-label">다른 AI 도구에도</p><pre><code>npx skills add deusyu/translate-book</code></pre><button type="button" class="copy-say" data-copy="npx skills add deusyu/translate-book">복사</button></div>
+      </section>
+      <section class="prompts" id="first">
+        <h2>설치하고 첫 부탁</h2>
+        <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>happy-prince.md 글을 한국어로 번역해 줘.</code></pre><button type="button" class="copy-say" data-copy="happy-prince.md 글을 한국어로 번역해 줘.">복사</button></div>
+      </section>
+      <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>translate-book</b></td><td>스킬 하나예요. 변환 → 조각 나누기 → 용어집 만들기 → 보조 AI 동시 번역(기본 8개) → 확인 → 합치기 → HTML/전자책 만들기 순서로 움직여요.</td></tr><tr><td><b>scripts/convert.py</b></td><td>PDF·EPUB·DOCX를 Calibre로 마크다운으로 바꾸고 조각으로 나눠요. 마크다운 파일은 Calibre 없이 바로 나눠요.</td></tr><tr><td><b>scripts/glossary.py</b></td><td>인물·지명 같은 용어를 모아 조각마다 같은 번역을 쓰게 해요.</td></tr><tr><td><b>scripts/merge_and_build.py</b></td><td>번역 조각을 합치고 목차 달린 HTML을 만들어요. pandoc·Calibre가 있으면 DOCX·EPUB·PDF도 만들어요.</td></tr><tr><td><b>manifest.json / run_state.json</b></td><td>조각마다 지문(해시)을 남겨, 빠지거나 오래된 조각을 막고 중간부터 다시 할 수 있게 해요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 플러그인을 설치해요.</li><li>번역할 파일을 폴더에 두고 &quot;&lt;파일&gt;을 한국어로 번역해 줘&quot;라고 해요. /translate-book:translate-book 으로 직접 불러도 돼요.</li><li>&lt;파일이름&gt;_temp 폴더에 조각·용어집·결과(output.md, book.html)가 생겨요.</li><li>마음에 안 드는 부분은 그 조각만 다시 번역해 달라고 하면 돼요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>오스카 와일드 「행복한 왕자」·「나이팅게일과 장미」(약 5,800단어)를 번역하면 9조각으로 나눠 보조 AI 9개가 번역하고, Swallow→제비, Reed→갈대처럼 용어집 18개를 만들어 맞춰요. 그런데 8번째 조각만 &quot;나이팅게일이 외쳤어요&quot;처럼 말투가 바뀌었어요. 스킬 없이 한 번에 번역한 쪽은 처음부터 끝까지 &quot;외쳤다&quot;체로 같았어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>10쪽짜리 글에선 손해였어요. 스킬로 번역하니 약 $4.22·5분 22초, 스킬 없이 &quot;번역해 줘&quot;만 하니 약 $0.78·2분 40초였고 결과도 스킬 없는 쪽이 더 고르게 나왔어요.</li><li>조각을 따로 번역해서 문체가 흔들려요. 두 번 돌렸는데 두 번 다 8번째 조각만 &#x27;~했어요&#x27;체, 나머지는 &#x27;~했습니다&#x27;체였어요. 따옴표 모양(&quot; vs “ ”)이 한 조각만 다른 일도 두 번 다 있었어요.</li><li>마크다운 파일을 주고 그냥 &quot;번역해 줘&quot;라고 하면 스킬이 안 켜질 수 있어요(2번 중 1번은 Claude가 혼자 번역했어요). /translate-book:translate-book 으로 직접 부르는 게 확실해요.</li><li>Calibre가 없으면 DOCX·EPUB·PDF는 못 만들고 HTML만 나와요. pandoc이 없어도 HTML은 단순 변환으로 만들어졌어요.</li><li>원문 목차 링크(#the-happy-prince)가 번역 뒤 제목과 안 맞아 눌러도 이동하지 않아요(스킬이 스스로 알려 줬어요). 저자 칸은 &#x27;Unknown Author&#x27;로 들어갔어요.</li><li>결과는 파일 이름_temp 폴더 안(output.md, book.html)에 생겨요. 조각·용어집·작업 파일 수십 개가 같이 남아요.</li></ul></section></div>
+      <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
+      <p class="source">공식 저장소: <a href="https://github.com/deusyu/translate-book" rel="noopener">github.com/deusyu/translate-book</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
+      <nav class="term-nav"><a href="/library/skills/avoid-ai-writing/"><small>← 이전</small>Avoid AI Writing</a><a class="next" href="/library/skills/obsidian-skills/"><small>다음 →</small>Obsidian Skills</a></nav>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>

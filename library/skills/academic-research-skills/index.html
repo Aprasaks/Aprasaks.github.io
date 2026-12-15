@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Academic Research Skills (ARS): 대학원생·연구자를 위한 큰 묶음이에요. 스킬 5개와 /ars-로 시작하는 명령 16개가 들어 있어요. 문헌 검토, 논문 개요, 초록, 인용 형식 바꾸기, 심사위원 5명 역할의 가상 심사, 심사 답변 점검까지 해요. 지어낸 인용을 막는 데 공을 들여서, 참고문헌을 Crossref·OpenAlex 같은 학술 데이터베이스로 조회해 확인해요.">
+  <meta name="robots" content="index,follow">
+  <title>Academic Research Skills (ARS) — 문헌 조사부터 논문 쓰기, 가상 심사, 고쳐 쓰기까지 학술 글 작업을 단계별로 이끌고, 참고문헌을 DOI로 확인해 주는 플러그인 | DECHIVE 스킬 사전</title>
+  <link rel="canonical" href="https://dechive.app/library/skills/academic-research-skills/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="Academic Research Skills (ARS) — 하는 일과 설치법">
+  <meta property="og:description" content="문헌 조사부터 논문 쓰기, 가상 심사, 고쳐 쓰기까지 학술 글 작업을 단계별로 이끌고, 참고문헌을 DOI로 확인해 주는 플러그인">
+  <meta property="og:url" content="https://dechive.app/library/skills/academic-research-skills/">
+  <meta property="og:image" content="https://dechive.app/library/files/skills/academic-research-skills-1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/academic-research-skills/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "Academic Research Skills (ARS)", "item": "https://dechive.app/library/skills/academic-research-skills/"}]}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261214e">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <script src="/assets/library.js?v=20261214e" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero term-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
+      <p class="eyebrow">SKILL · 공부·조사</p>
+      <h1>Academic Research Skills (ARS)</h1>
+      <p class="lib-lead">문헌 조사부터 논문 쓰기, 가상 심사, 고쳐 쓰기까지 학술 글 작업을 단계별로 이끌고, 참고문헌을 DOI로 확인해 주는 플러그인</p>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap term skill">
+      <p class="meta"><span class="badge tried">써 봄</span><span>확인 2026-12-15</span><span>★ 60,810</span><span>CC-BY-NC-4.0 (비상업)</span></p>
+      <p class="what">대학원생·연구자를 위한 큰 묶음이에요. 스킬 5개와 /ars-로 시작하는 명령 16개가 들어 있어요. 문헌 검토, 논문 개요, 초록, 인용 형식 바꾸기, 심사위원 5명 역할의 가상 심사, 심사 답변 점검까지 해요. 지어낸 인용을 막는 데 공을 들여서, 참고문헌을 Crossref·OpenAlex 같은 학술 데이터베이스로 조회해 확인해요.</p>
+      <section class="sk-glance" aria-label="한눈에 보기">
+        <p class="sk-gtop"><span class="grade g-if">조건부</span><b>조건이 맞으면 좋아요</b></p>
+        <p class="sk-gv">일반 Claude Code 로그인만으로 돌아갔고(API 키 필요 없음), 참고문헌에 DOI를 붙여 Crossref로 직접 조회한 것이 가장 큰 차이였어요. 인용한 논문은 스킬 쪽 34편, 스킬 없는 쪽 42편 모두 실제로 있었어요. 대신 글을 받기까지 확인 질문 2번에 답해야 했고, 비용은 약 13배였어요.</p>
+        <ul class="sk-facts"><li><b>걸린 시간</b>약 3분 (확인 질문 2번 포함, 없을 때 약 54초)</li><li><b>비용</b>약 $2.69 (3번 주고받기 합) / 없을 때 약 $0.21</li><li><b>결과</b>인용 34편 중 34편 실존(DOI 32편) / 없음 42편 중 42편 실존(DOI 0편)</li></ul>
+        <nav class="sk-jump" aria-label="이 페이지 순서"><span>이 페이지</span><a href="#when">① 언제 쓰나</a><a href="#tried">② 돌려 본 결과</a><a href="#install">③ 설치</a><a href="#first">④ 첫 부탁</a><a href="#more">⑤ 자세히</a></nav>
+      </section>
+      <section class="when" id="when"><h2>이럴 때 쓰세요</h2><ul><li>논문이나 보고서의 문헌 검토를 쓰는데 참고문헌이 진짜인지 확인까지 받고 싶을 때</li><li>쓴 원고를 여러 관점의 가상 심사위원에게 미리 검토받고 싶을 때</li></ul></section>
+      <section class="sk-tried" id="tried"><h2>직접 돌려 봤어요 <small>2026-12-15</small></h2>
+            <p class="sk-verdict">일반 Claude Code 로그인만으로 돌아갔고(API 키 필요 없음), 참고문헌에 DOI를 붙여 Crossref로 직접 조회한 것이 가장 큰 차이였어요. 인용한 논문은 스킬 쪽 34편, 스킬 없는 쪽 42편 모두 실제로 있었어요. 대신 글을 받기까지 확인 질문 2번에 답해야 했고, 비용은 약 13배였어요.</p>
+            <ul class="sk-facts"><li><b>걸린 시간</b>약 3분 (확인 질문 2번 포함, 없을 때 약 54초)</li><li><b>비용</b>약 $2.69 (3번 주고받기 합) / 없을 때 약 $0.21</li><li><b>결과</b>인용 34편 중 34편 실존(DOI 32편) / 없음 42편 중 42편 실존(DOI 0편)</li><li><b>버전</b>academic-research-skills 3.24.6 (Claude Code 플러그인)</li></ul>
+            <p class="sk-asked"><b>시킨 말</b>간격 반복 학습(spaced repetition)에 대한 800단어 문헌 검토를 써 줘</p>
+            <div class="sk-shots"><figure><img src="/library/files/skills/academic-research-skills-1.jpg" width="1170" height="1280" alt="스킬 켜고 받은 문헌 검토 파일 (2번째 실행)" loading="lazy"><figcaption>스킬 켜고 받은 문헌 검토 파일 (2번째 실행)</figcaption></figure><figure><img src="/library/files/skills/academic-research-skills-2.jpg" width="1170" height="1280" alt="같은 질문, 스킬 없이 받은 문헌 검토 (1번째 실행)" loading="lazy"><figcaption>같은 질문, 스킬 없이 받은 문헌 검토 (1번째 실행)</figcaption></figure></div>
+            <h3>이렇게 됐어요</h3><ul><li>같은 질문을 스킬을 켠 폴더와 빈 폴더에서 두 번씩 물었어요. ANTHROPIC_API_KEY 없이 평소 Claude Code 로그인만으로 돌아갔어요.</li><li>스킬은 바로 쓰지 않고 먼저 &#x27;어떤 형식의 문헌 검토인지&#x27;(영어 안내문 그대로) 물었어요. &#x27;skip&#x27;이라고 답하니 주제·분량·인용 형식 등 설정표를 보여 주며 &#x27;확인&#x27;을 다시 받았어요. 두 번째 실행에서도 똑같이 두 번 물었어요.</li><li>그 뒤 약 750~770어절의 한국어 검토와 APA 7판 참고문헌을 썼어요. 참고문헌마다 DOI를 붙였고, curl로 Crossref에 직접 조회해 서지 정보를 맞췄어요.</li><li>인용 논문 실존 여부(Crossref·Open Library·웹 검색으로 한 편씩 확인): 스킬 16/16, 18/18 → 34/34(100%). 스킬 없음 21/21, 21/21 → 42/42(100%). 둘 다 지어낸 논문은 없었어요.</li><li>차이는 DOI였어요. 스킬 쪽은 34편 중 32편에 DOI가 붙었고 모두 맞는 논문으로 연결됐어요. 스킬 없는 쪽은 DOI가 하나도 없었고 &#x27;기억에 의존해 썼으니 확인하라&#x27;고 적었어요.</li><li>내용 오류는 스킬 쪽에서 하나 찾았어요. 1번째 검토가 Bahrick 외(1993)를 &#x27;13일, 26일, 56일 간격&#x27;이라고 썼는데, 실제는 13번 또는 26번 복습을 14·28·56일 간격으로 한 연구예요. 본문 문장을 전부 원문과 대조하지는 않았어요.</li><li>비용은 스킬 평균 $2.69(3번 주고받기 합), 없음 $0.21로 약 13배였어요. 시간은 약 3분 대 54초였어요.</li></ul>
+            <h3>막힌 곳</h3><ul><li>글을 받기까지 확인 질문 두 번(형식 고르기 → 설정표 확인)에 답해야 해요. 첫 질문은 &#x27;이 프로젝트에선 다시 안 나온다&#x27;고 했지만 같은 폴더에서 2번째로 물었을 때 또 나왔어요.</li><li>첫 안내문은 &#x27;규칙상 영어 원문 그대로&#x27; 보여 줘서 한국어 사용자에겐 낯설어요.</li><li>1번째 실행에선 완성 파일을 임시 폴더(/private/tmp/…/scratchpad)에 저장해서, 직접 옮기지 않으면 사라지는 위치였어요. 2번째엔 작업 폴더에 저장했어요.</li><li>질문 하나에 약 $2.7이 들었어요. 스킬 없이는 $0.21이었어요. 스킬 안내 글과 규칙이 많아서 처음 읽어 들이는 양이 커요.</li><li>라이선스가 CC BY-NC 4.0(비상업)이에요. 개인 공부·연구엔 되지만 상업적으로 쓰면 안 돼요. GitHub API는 라이선스를 &#x27;NOASSERTION&#x27;으로 표시하고, LICENSE 파일에 CC BY-NC 4.0이라고 적혀 있어요.</li><li>홈 폴더 ~/.cache/ars/update-check (업데이트 확인 기록)를 만들었어요. 테스트 뒤 지웠어요.</li><li>Codex·Gemini로 교차 검증하는 기능(ARS_CROSS_MODEL)은 다른 회사 계정·키가 필요해서 켜지 않았어요. PDF·DOCX 출력(Pandoc, tectonic)도 시험하지 않았어요.</li></ul></section><section class="sk-box"><h2>필요한 것</h2><ul><li>Claude Code (README는 ANTHROPIC_API_KEY를 적어 두었지만 평소 로그인만으로 돌아갔어요)</li><li>선택: Pandoc·tectonic(DOCX·PDF 출력), Python(일부 명령과 쓰기 범위 보호)</li><li>비용: CC BY-NC 4.0 비상업 라이선스예요. 다른 회사 모델로 교차 확인하는 기능은 따로 계정이 필요해요</li></ul><p class="ww"><b>Claude 말고도</b> Claude Code (플러그인), claude.ai·Claude Desktop(업로드), 그 밖에 스킬 폴더로 복사해 쓰는 방식</p></section>
+      <section class="prompts" id="install">
+        <h2>설치</h2>
+        <p class="cap">터미널이나 Claude Code에 그대로 붙여넣으세요. 모르면 Claude Code에 "이거 설치해 줘"라고 붙여도 돼요.</p>
+        <div class="cmd"><p class="cmd-label">Claude Code 안에서</p><pre><code>/plugin marketplace add Imbad0202/academic-research-skills 다음 /plugin install academic-research-skills</code></pre><button type="button" class="copy-say" data-copy="/plugin marketplace add Imbad0202/academic-research-skills 다음 /plugin install academic-research-skills">복사</button></div><div class="cmd"><p class="cmd-label">터미널에서 (이 폴더에만)</p><pre><code>claude plugin marketplace add Imbad0202/academic-research-skills --scope project &amp;&amp; claude plugin install academic-research-skills@academic-research-skills --scope project</code></pre><button type="button" class="copy-say" data-copy="claude plugin marketplace add Imbad0202/academic-research-skills --scope project &amp;&amp; claude plugin install academic-research-skills@academic-research-skills --scope project">복사</button></div>
+      </section>
+      <section class="prompts" id="first">
+        <h2>설치하고 첫 부탁</h2>
+        <div class="cmd"><p class="cmd-label">Claude에게 이렇게 말해 보세요</p><pre><code>간격 반복 학습(spaced repetition)에 대한 800단어 문헌 검토를 써 줘</code></pre><button type="button" class="copy-say" data-copy="간격 반복 학습(spaced repetition)에 대한 800단어 문헌 검토를 써 줘">복사</button></div>
+      </section>
+      <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>academic-paper</b></td><td>논문 쓰기. 문헌 검토·개요·초록·인용 확인·형식 바꾸기 등 11가지 모드가 있어요.</td></tr><tr><td><b>deep-research</b></td><td>주제 조사. 빠른 요약, 사실 확인, 체계적 문헌 고찰(메타분석 포함) 등 8가지 모드가 있어요.</td></tr><tr><td><b>academic-paper-reviewer</b></td><td>학술지 적합성·방법론·반론 담당 등 5개 역할로 원고를 가상 심사해요.</td></tr><tr><td><b>academic-pipeline</b></td><td>조사 → 쓰기 → 검증 → 심사 → 고치기 → 마무리를 10단계로 이어요.</td></tr><tr><td><b>sr-screener</b></td><td>체계적 문헌 고찰용. 정해 둔 기준으로 논문 제목·초록을 AI 두 명이 따로 걸러요.</td></tr><tr><td><b>/ars-lit-review 등 명령 16개</b></td><td>원하는 모드를 바로 부르는 단축 명령이에요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 플러그인을 설치해요.</li><li>&quot;○○에 대한 문헌 검토를 써 줘&quot;처럼 평소대로 부탁하거나 /ars-lit-review 를 써요.</li><li>먼저 어떤 형식의 검토인지(영어 안내문), 다음엔 설정표를 보여 주며 확인을 받아요. &#x27;skip&#x27;, &#x27;확인&#x27;처럼 답해요.</li><li>몇 분 뒤 본문과 DOI가 붙은 참고문헌, 확인이 더 필요한 부분 목록이 와요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>같은 질문에 보통 Claude도 실제 논문 21편으로 검토를 썼지만 DOI 없이 &#x27;기억에 의존했으니 확인하라&#x27;고 했어요. ARS를 켜면 두 번 확인을 받은 뒤, 참고문헌마다 DOI를 붙이고 Crossref에 직접 조회해 &#x27;17편은 서지 정보가 맞는 것을 확인했다&#x27;고 적어 줬어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>글을 받기 전에 확인 질문을 두 번 해요. 첫 안내문은 영어 그대로 나와요.</li><li>&#x27;다시 안 나온다&#x27;던 첫 안내문이 같은 폴더의 다음 대화에서 또 나왔어요.</li><li>질문 하나에 약 $2.7이 들었어요. 스킬 없이 같은 걸 물으면 약 $0.21이었어요(약 13배).</li><li>참고문헌이 실재하는지만 확인해요. 1번째 결과에서 논문 내용 설명이 틀린 곳(Bahrick 1993의 간격)이 하나 있었어요. 본문 내용은 원문과 직접 대조해야 해요.</li><li>1번째 실행에선 완성 파일을 임시 폴더에 저장했어요. 파일 위치를 꼭 확인하세요.</li><li>CC BY-NC 4.0 비상업 라이선스라 상업적으로 쓰면 안 돼요.</li></ul></section></div>
+      <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
+      <p class="source">공식 저장소: <a href="https://github.com/Imbad0202/academic-research-skills" rel="noopener">github.com/Imbad0202/academic-research-skills</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
+      <nav class="term-nav"><a href="/library/skills/last30days/"><small>← 이전</small>last30days</a><a class="next" href="/library/skills/claude-seo/"><small>다음 →</small>claude-seo</a></nav>
+    </div>
+  </main>
+
+  <footer class="lib-footer">
+    <div class="wrap">
+      <span>© DECHIVE</span>
+      <a href="/library/">← 자료실</a>
+    </div>
+  </footer>
+<script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
