@@ -130,3 +130,6 @@
 .sh-row.dragging a{pointer-events:none}
 @media (hover:hover) and (pointer:fine){.sh-row{cursor:grab}}
 @media (max-width:860px){.sh-prev{left:-6px}.sh-next{right:-6px}.sh-nav{width:40px;height:40px;margin-top:-20px;font-size:26px}}
+/* 12-15: 카드 그림·링크를 브라우저가 끌어 옮기면 선반 끌기가 끊김 → 막기 */
+.sh-row a,.sh-row img,.sh-row video{-webkit-user-drag:none;user-drag:none}
+.sh-row img{pointer-events:none}

@@ -108,6 +108,7 @@
     row.addEventListener('pointerdown', e => {
       if (e.pointerType !== 'mouse' || e.button !== 0) return;
       down = true; moved = false; x0 = e.clientX; s0 = row.scrollLeft;
+      e.preventDefault();
     });
     window.addEventListener('pointermove', e => {
       if (!down) return;
@@ -131,5 +132,6 @@
     // 끌고 난 뒤의 클릭은 카드 열기로 치지 않음
     row.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
     row.addEventListener('dragstart', e => e.preventDefault());
+    row.querySelectorAll('a, img').forEach(el => el.setAttribute('draggable', 'false'));
   });
 })();
