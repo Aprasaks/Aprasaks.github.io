@@ -616,3 +616,41 @@ button{font:inherit;cursor:pointer}
 .doc .wdp-vs p{margin:6px 0 0}
 .doc .wdp-vs p:first-of-type{font-weight:600}
 .wdp-vs i{color:var(--muted);font:500 14px var(--sans);font-style:normal;margin:0 4px}
+/* 따라 만드는 모션 예제 (/library/make/) */
+.ex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.ex-card{display:flex;flex-direction:column;overflow:hidden;text-decoration:none;color:inherit;border-radius:12px;background:rgba(255,255,255,.55);border:1px solid rgba(41,37,31,.10);transition:transform .2s,background .2s}
+.ex-card:hover,.ex-card:focus-visible{background:rgba(255,255,255,.85);transform:translateY(-2px)}
+.ex-v{display:block;aspect-ratio:9/16;background:#1a1712;overflow:hidden}
+.ex-v video{width:100%;height:100%;object-fit:cover;display:block}
+.ex-b{display:flex;flex-direction:column;gap:4px;padding:11px 13px 13px}
+.ex-b small{color:var(--gold-deep);font:600 11px/1.4 var(--sans);letter-spacing:.1em}
+.ex-b b{font:600 16px/1.4 var(--serif);letter-spacing:-.03em}
+.ex-b span{color:var(--muted);font:500 12.5px/1.4 var(--sans)}
+.ex-mission ol{margin:0;padding:0;list-style:none;counter-reset:m}
+.ex-mission li{counter-increment:m;display:grid;grid-template-columns:28px 96px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid rgba(41,37,31,.12);font:400 15px/1.7 var(--serif)}
+.ex-mission li::before{content:counter(m);color:var(--gold-deep);font:600 14px/1.7 var(--sans)}
+.ex-mission li b{font:600 14px/1.7 var(--sans)}
+.ex-mission a{border-bottom:1px solid currentColor}
+.ex-dl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:18px 0 0}
+.ex-dl .btn{display:inline-block;padding:11px 16px;border-radius:6px;background:var(--ink);color:var(--ivory);font:600 14px/1 var(--sans);text-decoration:none}
+.ex-dl .btn:hover{background:var(--gold-deep)}
+.ex-dl span{color:var(--muted);font:400 13px/1.5 var(--sans)}
+.ex-files{margin:0 0 40px}
+.ex-file{margin:0 0 10px;border:1px solid var(--paper-line);border-radius:8px;overflow:hidden}
+.ex-file summary{cursor:pointer;padding:13px 16px;font:400 14px/1.5 var(--sans)}
+.ex-file summary b{font-family:ui-monospace,Menlo,monospace;margin-right:6px}
+.ex-file summary span{color:var(--muted)}
+.ex-file .cmd{margin:0;border-radius:0}
+.ex-file pre{max-height:420px;overflow:auto;white-space:pre-wrap}
+.ex-file .copy-say{top:14px;transform:none}
+.ex-swap{margin:0 0 40px}
+.ex-two{display:grid;grid-template-columns:repeat(2,minmax(0,220px));gap:14px}
+.ex-two figure{margin:0}
+.ex-two video{display:block;width:100%;border-radius:8px;background:#111}
+.ex-two figcaption{margin:6px 0 0;color:var(--muted);font:500 12.5px/1.5 var(--sans)}
+.ex-checks{padding:0;list-style:none}
+.ex-checks li{padding:10px 0;border-bottom:1px solid var(--paper-line);font:400 15px/1.7 var(--serif)}
+.ex-checks b{display:inline-block;min-width:44px;font:600 12px/1.7 var(--sans)}
+.ex-checks .ok b{color:#2f6f62}.ex-checks .no b{color:#c2462f}
+.ex-how ol{padding-left:20px;font:400 15.5px/1.85 var(--serif)}
+@media (max-width:560px){.ex-grid{grid-template-columns:repeat(2,1fr);gap:8px}.ex-mission li{display:block}.ex-mission li::before{margin-right:8px}.ex-mission li b{margin-right:6px}.ex-two{grid-template-columns:1fr 1fr}}
