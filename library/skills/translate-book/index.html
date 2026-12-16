@@ -21,9 +21,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261215b">
+  <link rel="stylesheet" href="/assets/library.css?v=20261216a">
   <link rel="stylesheet" href="/assets/site-header.css">
-  <script src="/assets/library.js?v=20261215b" defer></script>
+  <script src="/assets/library.js?v=20261216a" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">본문으로 바로가기</a>
@@ -70,7 +70,7 @@
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>translate-book</b></td><td>스킬 하나예요. 변환 → 조각 나누기 → 용어집 만들기 → 보조 AI 동시 번역(기본 8개) → 확인 → 합치기 → HTML/전자책 만들기 순서로 움직여요.</td></tr><tr><td><b>scripts/convert.py</b></td><td>PDF·EPUB·DOCX를 Calibre로 마크다운으로 바꾸고 조각으로 나눠요. 마크다운 파일은 Calibre 없이 바로 나눠요.</td></tr><tr><td><b>scripts/glossary.py</b></td><td>인물·지명 같은 용어를 모아 조각마다 같은 번역을 쓰게 해요.</td></tr><tr><td><b>scripts/merge_and_build.py</b></td><td>번역 조각을 합치고 목차 달린 HTML을 만들어요. pandoc·Calibre가 있으면 DOCX·EPUB·PDF도 만들어요.</td></tr><tr><td><b>manifest.json / run_state.json</b></td><td>조각마다 지문(해시)을 남겨, 빠지거나 오래된 조각을 막고 중간부터 다시 할 수 있게 해요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 플러그인을 설치해요.</li><li>번역할 파일을 폴더에 두고 &quot;&lt;파일&gt;을 한국어로 번역해 줘&quot;라고 해요. /translate-book:translate-book 으로 직접 불러도 돼요.</li><li>&lt;파일이름&gt;_temp 폴더에 조각·용어집·결과(output.md, book.html)가 생겨요.</li><li>마음에 안 드는 부분은 그 조각만 다시 번역해 달라고 하면 돼요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>오스카 와일드 「행복한 왕자」·「나이팅게일과 장미」(약 5,800단어)를 번역하면 9조각으로 나눠 보조 AI 9개가 번역하고, Swallow→제비, Reed→갈대처럼 용어집 18개를 만들어 맞춰요. 그런데 8번째 조각만 &quot;나이팅게일이 외쳤어요&quot;처럼 말투가 바뀌었어요. 스킬 없이 한 번에 번역한 쪽은 처음부터 끝까지 &quot;외쳤다&quot;체로 같았어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>10쪽짜리 글에선 손해였어요. 스킬로 번역하니 약 $4.22·5분 22초, 스킬 없이 &quot;번역해 줘&quot;만 하니 약 $0.78·2분 40초였고 결과도 스킬 없는 쪽이 더 고르게 나왔어요.</li><li>조각을 따로 번역해서 문체가 흔들려요. 두 번 돌렸는데 두 번 다 8번째 조각만 &#x27;~했어요&#x27;체, 나머지는 &#x27;~했습니다&#x27;체였어요. 따옴표 모양(&quot; vs “ ”)이 한 조각만 다른 일도 두 번 다 있었어요.</li><li>마크다운 파일을 주고 그냥 &quot;번역해 줘&quot;라고 하면 스킬이 안 켜질 수 있어요(2번 중 1번은 Claude가 혼자 번역했어요). /translate-book:translate-book 으로 직접 부르는 게 확실해요.</li><li>Calibre가 없으면 DOCX·EPUB·PDF는 못 만들고 HTML만 나와요. pandoc이 없어도 HTML은 단순 변환으로 만들어졌어요.</li><li>원문 목차 링크(#the-happy-prince)가 번역 뒤 제목과 안 맞아 눌러도 이동하지 않아요(스킬이 스스로 알려 줬어요). 저자 칸은 &#x27;Unknown Author&#x27;로 들어갔어요.</li><li>결과는 파일 이름_temp 폴더 안(output.md, book.html)에 생겨요. 조각·용어집·작업 파일 수십 개가 같이 남아요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/deusyu/translate-book" rel="noopener">github.com/deusyu/translate-book</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
-      <nav class="term-nav"><a href="/library/skills/avoid-ai-writing/"><small>← 이전</small>Avoid AI Writing</a><a class="next" href="/library/skills/obsidian-skills/"><small>다음 →</small>Obsidian Skills</a></nav>
+      <nav class="term-nav"><a href="/library/skills/avoid-ai-writing/"><small>← 이전</small>Avoid AI Writing</a><a class="next" href="/library/skills/grill-me/"><small>다음 →</small>grill-me</a></nav>
     </div>
   </main>
 
