@@ -68,6 +68,9 @@
     .more li{background:var(--ink);padding:22px}
     .more li b{display:block;font-weight:500;font-size:17px;margin-bottom:4px}
     .more li span{color:var(--muted);font-size:14.5px}
+    .more li .links{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+    .more li .links a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13.5px;color:inherit;text-decoration:none;transition:border-color .2s}
+    .more li .links a:hover{border-color:currentColor}
     .cta{padding:88px 0 96px;text-align:center}
     .cta h2{font-weight:500;font-size:clamp(26px,3.4vw,38px);margin:0 0 14px}
     .cta p{color:var(--muted);margin:0 0 32px}
@@ -217,10 +220,14 @@
         <p class="eyebrow">More</p>
         <h2>그 밖에 만든 것</h2>
         <ul>
-          <li><b>『만들기 전에 검증하라』</b><span>앱·SaaS를 만들기 전에 꼭 따져 봐야 할 것을 정리한 전자책 (e퍼플·리디·예스24)</span></li>
-          <li><b>DECHIVE LETTER</b><span>사람이 검증하고 편집한 AI 소식 뉴스레터</span></li>
-          <li><b>유튜브 @dechive</b><span>매일 아침 AI 라디오 — 제목 실험까지 자동으로 비교·판정</span></li>
-          <li><b>노션 템플릿</b><span>업무용 디지털 상품 제작·판매</span></li>
+          <li><b>『만들기 전에 검증하라』</b><span>앱·SaaS를 만들기 전에 꼭 따져 봐야 할 것을 정리한 전자책</span>
+            <p class="links"><a href="https://www.yes24.com/product/goods/196268816" target="_blank" rel="noopener">예스24 ↗</a><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=401737372" target="_blank" rel="noopener">알라딘 ↗</a><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013551259" target="_blank" rel="noopener">교보문고 ↗</a></p></li>
+          <li><b>DECHIVE LETTER</b><span>사람이 검증하고 편집한 AI 소식 뉴스레터</span>
+            <p class="links"><a href="https://letter.dechive.app/" target="_blank" rel="noopener">레터 보기 ↗</a><a href="https://letter.dechive.app/subscribe/" target="_blank" rel="noopener">무료 구독 ↗</a></p></li>
+          <li><b>유튜브 @dechive</b><span>매일 아침 AI 라디오 — 제목 실험까지 자동으로 비교·판정</span>
+            <p class="links"><a href="https://www.youtube.com/@dechive" target="_blank" rel="noopener">채널 열기 ↗</a></p></li>
+          <li><b>노션 템플릿</b><span>업무용 디지털 상품 제작·판매</span>
+            <p class="links"><a href="https://www.notion.com/ko/@dechive" target="_blank" rel="noopener">노션 마켓플레이스 ↗</a></p></li>
         </ul>
       </div>
     </section>
