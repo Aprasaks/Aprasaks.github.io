@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171714">
+  <title>윤강혁 · 데카이브 AI센터 | DECHIVE</title>
+  <meta name="description" content="홈페이지, 업무 자동화, AI 수업, 1:1 레슨. 직접 만들고 지금도 운영하는 것으로 보여 드립니다.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://dechive.app/card/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="윤강혁 · 데카이브 AI센터">
+  <meta property="og:description" content="AI를 사람답게, 구조적으로 쓰게 도와드립니다.">
+  <meta property="og:url" content="https://dechive.app/card/">
+  <meta property="og:image" content="https://dechive.app/assets/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#171714;--ink2:#1f1d19;--ivory:#f7f0e4;--gold:#e6c9a0;--gold-deep:#98784f;--line:rgba(245,232,209,.16);--muted:rgba(247,240,228,.62);
+      --serif:'Noto Serif KR',Georgia,serif;--sans:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif}
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{margin:0;background:var(--ink);color:var(--ivory)}
+    body{font-family:var(--serif);-webkit-font-smoothing:antialiased;word-break:keep-all;line-height:1.6;
+      min-height:100svh;display:flex;justify-content:center;
+      background:radial-gradient(120% 60% at 50% 0%,#2a251d 0%,var(--ink) 60%)}
+    a{color:inherit;text-decoration:none}
+    :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    .card{width:min(440px,100%);padding:calc(28px + env(safe-area-inset-top)) 22px calc(24px + env(safe-area-inset-bottom));
+      display:flex;flex-direction:column;gap:20px}
+
+    /* 1. 누구 */
+    .who{display:flex;align-items:center;gap:14px}
+    .mark{flex:none;width:52px;height:52px;border-radius:14px;border:1px solid var(--gold-deep);
+      display:grid;place-items:center;font:600 22px/1 var(--sans);color:var(--gold);background:var(--ink2)}
+    .who small{display:block;font:500 11px/1 var(--sans);letter-spacing:.22em;color:var(--gold);margin-bottom:7px}
+    .who b{display:block;font-weight:500;font-size:22px;line-height:1.2}
+    .who span{font-size:13px;color:var(--muted)}
+    h1{margin:0;font-weight:500;font-size:clamp(24px,7vw,30px);line-height:1.38;letter-spacing:-.01em}
+    h1 em{font-style:normal;color:var(--gold)}
+
+    /* 2. 해 드리는 것 */
+    .do{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .do li{border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:rgba(255,255,255,.02)}
+    .do b{display:block;font-weight:500;font-size:15px}
+    .do span{display:block;font-size:12px;color:var(--muted);line-height:1.45;margin-top:2px}
+
+    /* 3. 증거 */
+    .proof{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .proof div{padding:12px 4px;text-align:center}
+    .proof div+div{border-left:1px solid var(--line)}
+    .proof b{display:block;font:600 17px/1.15 var(--sans);white-space:nowrap;color:var(--gold)}
+    .proof .book{grid-column:1/-1;margin:0;padding:11px 4px;border-top:1px solid var(--line);text-align:center;font-size:13px;color:var(--muted)}
+    .proof .book b{display:inline;font:500 14px/1.4 var(--serif);color:var(--ivory)}
+    .proof span{display:block;font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.35}
+
+    /* 4. 버튼 */
+    .act{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:14px;
+      font:500 15px/1 var(--sans);border:1px solid var(--gold-deep);color:var(--gold)}
+    .btn svg{width:18px;height:18px;flex:none}
+    .btn.solid{grid-column:1/-1;background:var(--gold);color:var(--ink);border-color:var(--gold);font-weight:600}
+    .btn:active{transform:scale(.98)}
+
+    /* 5. 더 보기 */
+    .more{display:flex;justify-content:space-between;gap:10px;font:500 13px/1.4 var(--sans);color:var(--muted)}
+    .more a{color:var(--gold);border-bottom:1px solid var(--gold-deep);padding-bottom:2px}
+    footer{font:400 11px/1.5 var(--sans);color:rgba(247,240,228,.4);text-align:center}
+
+    @media(max-height:700px){.card{gap:16px}.do span{display:none}}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <section class="who" aria-label="소개">
+      <div class="mark" aria-hidden="true">D</div>
+      <div>
+        <small>DECHIVE AI CENTER</small>
+        <b>윤강혁</b>
+        <span>데카이브 AI센터 대표</span>
+      </div>
+    </section>
+
+    <h1>AI를 <em>사람답게, 구조적으로</em><br>쓰게 도와드립니다.</h1>
+
+    <ul class="do" aria-label="해 드리는 일">
+      <li><b>홈페이지</b><span>가게·단체 사이트 기획부터 운영까지</span></li>
+      <li><b>업무 자동화</b><span>반복 서류·글쓰기를 AI 직원에게</span></li>
+      <li><b>AI 수업</b><span>학교·기관 단체 강의</span></li>
+      <li><b>1:1 레슨</b><span>처음 쓰는 분도 내 일에 바로</span></li>
+    </ul>
+
+    <section class="proof" aria-label="직접 운영 중인 결과">
+      <div><b>4곳</b><span>직접 만들고<br>운영 중인 사이트</span></div>
+      <div><b>2시간→30분</b><span>AI 직원으로<br>줄인 하루 업무</span></div>
+      <p class="book">책을 썼어요 · <b>『만들기 전에 검증하라』</b></p>
+    </section>
+
+    <nav class="act" aria-label="연락하기">
+      <a class="btn solid" href="https://docs.google.com/forms/d/e/1FAIpQLSdKnGWKXG0t5CmHsU1lTAHrxwjmYV69IshLvb-CDPAtdagPlw/viewform" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 4h8l3 3v13H5V4h3z"/><path d="M8 11h8M8 15h5"/></svg>상담 신청하기</a>
+      <a class="btn" href="tel:01042844356">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>전화</a>
+      <a class="btn" style="color:var(--ivory);border-color:var(--line)" href="/card/dechive.vcf" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>연락처 저장</a>
+    </nav>
+
+    <div class="more">
+      <span>만든 것과 만든 이유가 궁금하다면</span>
+      <a href="/work/">작업 보기 →</a>
+    </div>
+
+    <footer>데카이브 AI센터 · 사업자등록번호 170-09-03667</footer>
+  </main>
+  <script src="https://dechive.dev/t.js" defer></script>
+</body>
+</html>
