@@ -669,3 +669,9 @@ button{font:inherit;cursor:pointer}
 .lib-follow .lf-links b{font:600 15px/1.4 var(--sans);color:#e6c27a}
 .lib-follow .lf-links span{font:400 13px/1.5 var(--sans);color:#bfb4a2}
 @media (max-width:700px){.lib-follow .lf-links{grid-template-columns:1fr}}
+.lib-follow .lf-book{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid rgba(216,185,122,.28);border-radius:12px}
+.lib-follow .lf-book b{font:600 15px/1.4 var(--sans);color:#e6c27a}
+.lib-follow .lf-book>span{font:400 13px/1.5 var(--sans);color:#bfb4a2}
+.lib-follow .lf-stores{margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.lib-follow .lf-stores a{padding:5px 11px;border:1px solid rgba(216,185,122,.35);border-radius:999px;font:500 12.5px/1.2 var(--sans);color:#efe6d6;text-decoration:none}
+.lib-follow .lf-stores a:hover{border-color:#d8b97a;background:rgba(216,185,122,.1)}
