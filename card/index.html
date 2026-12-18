@@ -71,6 +71,8 @@
     footer{font:400 11px/1.5 var(--sans);color:rgba(247,240,228,.4);text-align:center}
 
     @media(max-height:700px){.card{gap:16px}.do span{display:none}}
+    /* footer always at the bottom */
+    .card{min-height:100svh}.card>footer{margin-top:auto}
   </style>
 </head>
 <body>

@@ -658,3 +658,6 @@ button{font:inherit;cursor:pointer}
 .term p.wdp-sib{display:flex;flex-wrap:wrap;gap:8px}
 .term p.wdp-sib a{padding:8px 13px;border:1px solid var(--paper-line);border-radius:999px;font:500 14px/1.2 var(--sans);background:#fbf7f0;text-decoration:none}
 .term p.wdp-sib a:hover{border-color:var(--gold-deep)}
+/* Footer always sits at the bottom, even on short pages. */
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+body>footer,body>.site-footer,body>.lib-footer{margin-top:auto}
