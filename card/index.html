@@ -68,12 +68,12 @@
     /* 5. 더 보기 */
     .more{display:flex;justify-content:space-between;gap:10px;font:500 13px/1.4 var(--sans);color:var(--muted)}
     .more a{color:var(--gold);border-bottom:1px solid var(--gold-deep);padding-bottom:2px}
-    footer{font:400 11px/1.5 var(--sans);color:rgba(247,240,228,.4);text-align:center}
 
     @media(max-height:700px){.card{gap:16px}.do span{display:none}}
     /* footer always at the bottom */
     .card{min-height:100svh}.card>footer{margin-top:auto}
   </style>
+  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219">
 </head>
 <body>
   <main class="card">
@@ -115,7 +115,24 @@
       <a href="/work/">작업 보기 →</a>
     </div>
 
-    <footer>Dechive AI Center · 사업자등록번호 170-09-03667</footer>
+    <footer class="dx-footer dx-footer--compact">
+    <div class="dx-footer__in">
+      <div class="dx-footer__top">
+        <div>
+          <a class="dx-footer__mark" href="/">DECHIVE</a>
+          <p class="dx-footer__line">AI시대에 익숙한 판단을 멈추고, 다르게 보는 힘을 만듭니다.</p>
+        </div>
+        <nav class="dx-footer__nav" aria-label="하단 메뉴">
+          <a href="/library/">자료실</a>
+          <a href="/work/">작업</a>
+          <a href="https://letter.dechive.app/">레터</a>
+          <a href="/card/">명함</a>
+          <a class="dx-footer__privacy" href="/privacy/">개인정보처리방침</a>
+        </nav>
+      </div>
+      <p class="dx-footer__biz">© 2026 Dechive AI Center · 사업자등록번호 170-09-03667</p>
+    </div>
+  </footer>
   </main>
   <script src="https://dechive.dev/t.js" defer></script>
 </body>
