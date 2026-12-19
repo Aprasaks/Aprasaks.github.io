@@ -17,12 +17,6 @@ body:has(>.dx-footer)>main{flex:1 0 auto}
 /* Home: sits over the full-screen landing, pinned to the bottom edge. */
 .dx-footer--over{position:absolute;left:0;right:0;bottom:0;z-index:3;background:linear-gradient(to top,rgba(10,11,9,.7),rgba(10,11,9,0));border-top:0}
 
-/* Card: small and centred inside the business card. */
-.dx-footer--compact{background:transparent;border-top:0;text-align:center}
-.dx-footer--compact .dx-footer__in{padding:6px 0 0}
-.dx-footer--compact .dx-footer__top{justify-content:center}
-.dx-footer--compact .dx-footer__mark{display:none}
-.dx-footer--compact .dx-footer__nav{justify-content:center}
 
 
 @media(max-width:640px){
