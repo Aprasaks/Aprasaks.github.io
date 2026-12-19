@@ -2,45 +2,40 @@
 body:has(>.dx-footer){min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
 body:has(>.dx-footer)>main{flex:1 0 auto}
 
-.dx-footer{flex-shrink:0;margin-top:auto;padding:0;background:#10110f;color:rgba(247,240,228,.6);
-  border-top:1px solid rgba(247,240,228,.12);text-align:left;
-  font:400 13px/1.7 'DM Sans',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;letter-spacing:.01em;word-break:keep-all}
+.dx-footer{flex-shrink:0;margin-top:auto;padding:0;background:#10110f;color:rgba(247,240,228,.55);
+  border-top:1px solid rgba(247,240,228,.1);text-align:left;
+  font:400 12px/1.6 'DM Sans',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;letter-spacing:.01em;word-break:keep-all}
 .dx-footer a{color:inherit;text-decoration:none;transition:color .2s}
-.dx-footer__in{max-width:1180px;margin:0 auto;padding:38px clamp(22px,5vw,64px) 30px}
-.dx-footer__top{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:18px 40px;padding-bottom:26px}
-.dx-footer__mark{display:inline-block;font:600 14px/1 'DM Sans',sans-serif;letter-spacing:.3em;color:#f7f0e4}
-.dx-footer__line{margin:12px 0 0;font:400 13px/1.7 'Noto Serif KR',Georgia,serif;color:rgba(247,240,228,.5);letter-spacing:-.01em}
-.dx-footer__nav{display:flex;flex-wrap:wrap;gap:10px 26px;padding-top:2px}
+.dx-footer__in{max-width:1180px;margin:0 auto;padding:16px clamp(20px,5vw,64px) 14px}
+.dx-footer__top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px}
+.dx-footer__mark{font:600 11px/1 'DM Sans',sans-serif;letter-spacing:.28em;color:rgba(247,240,228,.85)}
+.dx-footer__nav{display:flex;flex-wrap:wrap;gap:4px 16px}
 .dx-footer__nav a:hover,.dx-footer__mark:hover{color:#e6c9a0}
 .dx-footer__nav .dx-footer__privacy{color:#f7f0e4;font-weight:500}
-.dx-footer__biz{margin:0;padding-top:18px;border-top:1px solid rgba(247,240,228,.09);
-  font-size:12px;line-height:1.6;color:rgba(247,240,228,.45)}
+.dx-footer__biz{margin:6px 0 0;font-size:11px;line-height:1.5;color:rgba(247,240,228,.4)}
 
 /* Home: sits over the full-screen landing, pinned to the bottom edge. */
 .dx-footer--over{position:absolute;left:0;right:0;bottom:0;z-index:3;background:linear-gradient(to top,rgba(10,11,9,.55),rgba(10,11,9,0));border-top:0}
-.dx-footer--over .dx-footer__in{padding-top:18px;padding-bottom:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 22px}
+.dx-footer--over .dx-footer__in{padding-top:14px;padding-bottom:10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 22px}
 .dx-footer--over .dx-footer__top{padding:0;gap:6px 20px}
-.dx-footer--over .dx-footer__mark,.dx-footer--over .dx-footer__line{display:none}
-.dx-footer--over .dx-footer__nav{font-size:12px;gap:6px 18px;padding:0}
-.dx-footer--over .dx-footer__biz{padding:0;border:0;font-size:11px}
+.dx-footer--over .dx-footer__mark{display:none}
+.dx-footer--over .dx-footer__nav{gap:4px 16px}
+.dx-footer--over .dx-footer__biz{margin:0}
 
 /* Card: small and centred inside the business card. */
 .dx-footer--compact{background:transparent;border-top:0;text-align:center}
 .dx-footer--compact .dx-footer__in{padding:6px 0 0}
-.dx-footer--compact .dx-footer__top{justify-content:center;padding-bottom:4px}
-.dx-footer--compact .dx-footer__mark,.dx-footer--compact .dx-footer__line{display:none}
-.dx-footer--compact .dx-footer__nav{justify-content:center;font-size:12px;gap:6px 16px}
-.dx-footer--compact .dx-footer__biz{border-top:0;padding-top:0;font-size:11px}
+.dx-footer--compact .dx-footer__top{justify-content:center}
+.dx-footer--compact .dx-footer__mark{display:none}
+.dx-footer--compact .dx-footer__nav{justify-content:center}
+
 
 @media(max-width:640px){
-  .dx-footer__in{padding-top:30px;padding-bottom:26px}
-  .dx-footer__top{flex-direction:column;gap:18px}
-  .dx-footer__nav{gap:8px 20px}
+  .dx-footer__in{padding-top:14px;padding-bottom:12px}
   .dx-footer--over .dx-footer__in{justify-content:center;text-align:center}
-  .dx-footer--over .dx-footer__top{flex-direction:row;justify-content:center}
-  .dx-footer--over .dx-footer__nav{justify-content:center}
+  .dx-footer--over .dx-footer__top,.dx-footer--over .dx-footer__nav{justify-content:center}
 }
 
 /* Home: keep the landing buttons clear of the footer. */
-.landing:has(.dx-footer--over) .landing-actions{bottom:max(clamp(35px,8vh,105px),72px)}
-@media(max-width:760px){.landing:has(.dx-footer--over) .landing-actions{bottom:calc(clamp(22px,5vh,55px) + 66px)}}
+.landing:has(.dx-footer--over) .landing-actions{bottom:max(clamp(35px,8vh,105px),56px)}
+@media(max-width:760px){.landing:has(.dx-footer--over) .landing-actions{bottom:calc(clamp(22px,5vh,55px) + 50px)}}
