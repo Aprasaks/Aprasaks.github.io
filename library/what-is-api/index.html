@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="API가 뭔지, 생긴 모양, API 키, 요금, Claude 구독과의 차이, 많이 쓰는 API, 오류 숫자 읽는 법, MCP·커넥터와 뭐가 다른지.">
+  <meta name="robots" content="index,follow">
+  <title>API가 뭐예요? 프로그램끼리 주고받는 주문 창구 | DECHIVE 자료실</title>
+  <link rel="canonical" href="https://dechive.app/library/what-is-api/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="DECHIVE">
+  <meta property="og:title" content="API가 뭐예요? 프로그램끼리 주고받는 주문 창구">
+  <meta property="og:description" content="API가 뭔지, 생긴 모양, API 키, 요금, Claude 구독과의 차이, 많이 쓰는 API, 오류 숫자 읽는 법, MCP·커넥터와 뭐가 다른지.">
+  <meta property="og:url" content="https://dechive.app/library/what-is-api/">
+  <meta property="og:image" content="https://dechive.app/library/files/og-library.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
+  <link rel="stylesheet" href="/assets/site-header.css">
+  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <script src="/assets/library.js?v=20261218c" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+
+  <section class="lib-hero">
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+    </header>
+    <div class="wrap">
+      <a class="crumb" href="/library/#c-tools">← 자료실 · 더 편하게 쓰기</a>
+      <p class="eyebrow">처음이라면 · 다른 앱과 연결</p>
+      <h1>API가 뭐예요?<br><em>프로그램끼리 주고받는 주문 창구</em></h1>
+      <p class="lib-lead">"API로 연결해요", "API 키를 넣으세요". 자주 듣지만 막상 뭔지 모르죠. 프로그램이 다른 회사 프로그램에 주문을 넣는 창구예요.</p>
+      <ul class="facts">
+        <li><b>읽는 시간</b>약 7분</li>
+        <li><b>확인</b>2026-12-20 · 공식 문서 기준</li>
+        <li><b>직접 해 봄</b>03 환율 API 열어 보기</li>
+      </ul>
+    </div>
+  </section>
+
+  <main class="paper" id="content">
+    <div class="wrap doc">
+
+      <div class="tldr"><p class="t">바쁘면 이것만</p><ul><li>API = <b>프로그램이 다른 회사 프로그램에 주문을 넣고 답을 받는 창구</b>예요. 사람은 화면을 누르고, 프로그램은 API를 써요.</li><li>대부분 <b>API 키</b>(출입증)가 있어야 해요. 키로 쓴 만큼 내 계정에 청구되니 남에게 보이면 안 돼요.</li><li><b>Claude 구독과 Claude API는 따로 계산</b>돼요. 채팅만 쓴다면 API는 몰라도 돼요.</li></ul></div>
+
+      <h2 id="s1"><span class="step">01</span>API가 뭐예요?</h2>
+      <p><strong>Application Programming Interface</strong>의 줄임말이에요. 어렵게 들리지만 식당을 떠올리면 쉬워요.</p>
+      <p>손님은 주방에 들어갈 수 없어요. 대신 <strong>주문 창구</strong>에서 메뉴판에 있는 대로 주문하면 음식이 나와요. API도 같아요. 내 프로그램(손님)은 다른 회사 서버(주방)에 들어갈 수 없지만, 정해진 창구(API)로 정해진 형식대로 주문하면 데이터(음식)가 돌아와요.</p>
+      <table class="compare">
+        <thead><tr><th>식당</th><th>API</th></tr></thead>
+        <tbody>
+          <tr><td><b>주문 창구</b></td><td>API 주소</td></tr>
+          <tr><td><b>메뉴판</b></td><td>API 문서. 무엇을 어떻게 주문하는지 적혀 있어요</td></tr>
+          <tr><td><b>회원 카드</b></td><td>API 키. 누가 주문했는지 알아보는 출입증이에요</td></tr>
+          <tr><td><b>나온 음식</b></td><td>응답. 보통 JSON이라는 글자 형식으로 와요</td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="s2"><span class="step">02</span>이미 매일 쓰고 있어요</h2>
+      <p>화면 뒤에서 API가 쉬지 않고 오가요.</p>
+      <ul>
+        <li>쇼핑몰의 <strong>"카카오로 로그인"</strong> 버튼: 쇼핑몰이 카카오에 "이 사람 맞아요?"를 물어요.</li>
+        <li>배달·부동산 앱 속 <strong>지도</strong>: 앱이 지도 회사에 지도 그림과 주소 위치를 받아 와요.</li>
+        <li>홈페이지 <strong>결제창</strong>: 가게 홈페이지가 결제 회사에 "이 카드로 얼마 결제"를 주문해요.</li>
+        <li>날씨 앱: 기상 정보를 가진 곳에 "내일 이 지역 날씨"를 물어요.</li>
+      </ul>
+      <p>그래서 API는 <b>개발자가 앱을 만들 때</b> 쓰는 도구예요. 우리가 직접 만질 일은 적지만, 뜻을 알면 "API 연동", "API 요금" 같은 말이 무섭지 않아요.</p>
+
+      <h2 id="s3"><span class="step">03</span>생긴 걸 보면: 주소 하나, 답 하나</h2>
+      <p>키 없이 열리는 환율 API로 직접 해 봤어요. 아래 주소를 <b>브라우저 주소창에 그대로 붙여 넣으면</b> 답이 보여요.</p>
+<div class="cmd"><p class="cmd-label">주소창에 붙여 넣기 (1달러는 몇 원?)</p><pre><code>https://api.frankfurter.dev/v1/latest?base=USD&amp;symbols=KRW</code></pre><button type="button" class="copy-say" data-copy="https://api.frankfurter.dev/v1/latest?base=USD&amp;symbols=KRW">복사</button></div><div class="cmd"><p class="cmd-label">돌아온 답 (2026-12-20에 열어 봄)</p><pre><code>{&quot;amount&quot;:1.0,&quot;base&quot;:&quot;USD&quot;,&quot;date&quot;:&quot;2026-12-18&quot;,&quot;rates&quot;:{&quot;KRW&quot;:1345.05}}</code></pre><button type="button" class="copy-say" data-copy="{&quot;amount&quot;:1.0,&quot;base&quot;:&quot;USD&quot;,&quot;date&quot;:&quot;2026-12-18&quot;,&quot;rates&quot;:{&quot;KRW&quot;:1345.05}}">복사</button></div>
+      <table class="compare">
+        <thead><tr><th>부분</th><th>뜻</th></tr></thead>
+        <tbody>
+          <tr><td><code>api.frankfurter.dev</code></td><td>창구가 있는 가게 주소</td></tr>
+          <tr><td><code>/v1/latest</code></td><td>메뉴: "가장 최근 환율"</td></tr>
+          <tr><td><code>?base=USD&amp;symbols=KRW</code></td><td>주문 내용: "달러 기준으로, 원화만"</td></tr>
+          <tr><td><code>"KRW":1345.05</code></td><td>답: 1달러 = 1,345.05원 (12월 18일 발표분)</td></tr>
+        </tbody>
+      </table>
+      <p>이렇게 <b>사람이 읽기엔 딱딱하지만 프로그램이 읽기 좋은 모양</b>으로 와요. 앱은 이 숫자를 꺼내 예쁜 화면에 보여 주는 거예요.</p>
+      <p class="st-small">유럽중앙은행이 발표하는 기준환율이라 은행 창구 환율과는 달라요. 주말에는 마지막 발표일 값이 나와요.</p>
+
+      <h2 id="s4"><span class="step">04</span>API 키: 창구 출입증</h2>
+      <p>위 환율 API처럼 키 없이 열리는 건 드물어요. 대부분은 <strong>API 키</strong>를 같이 보내야 답해 줘요. 키는 각 서비스의 개발자용 사이트에서 받아요.</p>
+      <table class="compare">
+        <thead><tr><th>어디</th><th>받는 법</th></tr></thead>
+        <tbody>
+          <tr><td><b>Claude API</b></td><td>Claude Console(platform.claude.com) 로그인 → API keys → Create key. <b>전체 키는 딱 한 번만</b> 보여 줘요. 잃어버리면 새로 만들어요</td></tr>
+          <tr><td><b>공공데이터포털</b></td><td>data.go.kr 회원가입 → 원하는 API에서 활용신청 → 마이페이지에서 인증키 확인. 국세청 사업자 상태조회처럼 <b>무료</b>인 것이 많아요(이 API는 하루 100만 건까지)</td></tr>
+        </tbody>
+      </table>
+      <div class="tip"><strong>주의</strong>API 키는 <b>카드 비밀번호급</b>이에요. 채팅창, 깃허브, 블로그, 스크린샷에 올리지 마세요. 키로 쓴 양은 내 계정에 청구돼요. 실수로 보였다면 그 키를 지우고 새로 만드세요.</div>
+
+      <h2 id="s5"><span class="step">05</span>돈은 어떻게 내요?</h2>
+      <table class="compare">
+        <thead><tr><th>방식</th><th>예</th></tr></thead>
+        <tbody>
+          <tr><td><b>무료</b></td><td>공공데이터포털의 많은 API(날씨, 사업자 상태조회 등). 출처를 밝히라는 조건이 붙기도 해요</td></tr>
+          <tr><td><b>무료 한도 + 넘으면 유료</b></td><td>지도 API처럼 한 달·하루에 공짜로 부를 수 있는 횟수가 정해진 것</td></tr>
+          <tr><td><b>쓴 만큼</b></td><td>Claude 같은 AI API. 미리 크레딧을 사 두면 쓴 양만큼 빠져요. 실패한 요청은 청구되지 않아요</td></tr>
+          <tr><td><b>건당</b></td><td>카카오 알림톡·문자처럼 보낸 건수만큼 (중계 회사마다 요금이 달라요)</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Claude 구독이 있으면 API도 공짜예요?</h3>
+      <p><b>아니에요.</b> Claude 공식 도움말 기준으로, 구독(Pro·Max 등)은 claude.ai와 앱에서 쓰는 Claude이고, API는 개발자용 Claude Console에서 <b>따로</b> 계산돼요.</p>
+      <ul>
+        <li><b>Pro</b>: API 사용이 들어 있지 않아요.</li>
+        <li><b>Max · Ultra · Team</b>: 매달 API 크레딧이 조금 들어 있어요. Claude Console 조직을 구독에 연결해야 받고, 남은 크레딧은 그달이 끝나면 사라져요.</li>
+        <li>자료실 글의 <b>"$0.51"</b> 같은 숫자는 그 작업을 API 가격으로 계산해 본 값이에요. 구독으로 쓰면 따로 청구되지 않아요. (<a href="/library/words/cost/">비용($) 뜻</a>)</li>
+      </ul>
+
+      <h2 id="s6"><span class="step">06</span>사람들이 많이 쓰는 API</h2>
+      <p class="st-small">아래는 공개된 자료를 모은 거예요. 우리가 직접 붙여 보지는 않았어요.</p>
+      <h3>한국 공공 API (공공데이터포털 활용신청 수)</h3>
+      <table class="compare">
+        <thead><tr><th>API</th><th>신청 수</th><th>이런 데 써요</th></tr></thead>
+        <tbody>
+          <tr><td><b>국토교통부 연속지적도</b></td><td>약 8.7만</td><td>땅 경계 지도</td></tr>
+          <tr><td><b>기상청 단기예보</b></td><td>약 7.4만</td><td>3일 치 동네 날씨</td></tr>
+          <tr><td><b>한국수출입은행 환율</b></td><td>약 7.1만</td><td>오늘 환율</td></tr>
+          <tr><td><b>국세청 사업자 상태조회</b></td><td>약 3.5만</td><td>거래처가 폐업했는지 확인</td></tr>
+        </tbody>
+      </table>
+      <p class="st-small">2026년 11월 초 기준, 포털의 '활용순' 목록을 정리한 공개 자료의 숫자예요. 매주 바뀌어요.</p>
+
+      <h3>AI API</h3>
+      <ul>
+        <li><b>Claude(Anthropic), OpenAI(ChatGPT), Gemini(Google)</b>: 글 쓰기, 요약, 상담 챗봇. 쓴 만큼 내요.</li>
+        <li><b>ElevenLabs</b>: 글을 목소리로. <a href="/library/voice/">AI 목소리 총정리</a>에서 다뤘어요.</li>
+      </ul>
+
+      <h3>가게 일에 붙는 API (한국)</h3>
+      <ul>
+        <li><b>네이버 커머스 API</b>: 스마트스토어 주문 정보를 가져와요.</li>
+        <li><b>카카오 알림톡</b>: "주문 접수됐어요" 같은 알림을 카카오톡으로. 보통 문자 중계 회사를 거쳐 붙여요.</li>
+        <li><b>토스페이먼츠 같은 결제 API</b>: 홈페이지에 카드·간편결제를 붙여요.</li>
+        <li><b>카카오·네이버 지도, 카카오 로그인</b>: 매장 위치 지도, 간편 로그인. 카카오맵은 2026년 7월 21일부터 무료 한도 방식이 바뀌었어요.</li>
+      </ul>
+
+      <h3>세계에서 개발자가 많이 들여다본 API</h3>
+      <p>API 시험 도구 회사 Postman의 2023년 보고서에서, 개발자들이 가장 많이 가져다 쓴 API는 <b>Salesforce, WhatsApp, X(트위터), Notion, PayPal, Slack</b> 순이었어요. 3년 전 자료라 지금과는 다를 수 있어요.</p>
+
+      <h2 id="s7"><span class="step">07</span>숫자가 뜨면: 응답 코드 읽기</h2>
+      <p>API는 답과 함께 세 자리 숫자를 줘요. 프로그램이 멈췄을 때 이 숫자만 알아도 어디가 문제인지 보여요. (Claude API 문서 기준, 다른 API도 대부분 같아요)</p>
+      <table class="compare">
+        <thead><tr><th>숫자</th><th>뜻</th></tr></thead>
+        <tbody>
+          <tr><td><b>200</b></td><td>성공</td></tr>
+          <tr><td><b>400</b></td><td>주문서가 잘못됐어요 (빠진 칸, 틀린 형식)</td></tr>
+          <tr><td><b>401</b></td><td>키가 틀렸거나 만료됐어요</td></tr>
+          <tr><td><b>402</b></td><td>결제 정보에 문제가 있어요</td></tr>
+          <tr><td><b>403</b></td><td>이 키로는 쓸 수 없는 기능이에요</td></tr>
+          <tr><td><b>404</b></td><td>그런 주소(메뉴)가 없어요</td></tr>
+          <tr><td><b>429</b></td><td>너무 자주 불렀거나 한도에 닿았어요. 잠시 뒤에 다시</td></tr>
+          <tr><td><b>500 · 529</b></td><td>상대 서버 쪽 문제예요. 내 잘못이 아니에요</td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="s8"><span class="step">08</span>API, MCP, 커넥터는 뭐가 달라요?</h2>
+      <table class="compare">
+        <thead><tr><th>이름</th><th>한 줄로</th><th>누가 써요</th></tr></thead>
+        <tbody>
+          <tr><td><b>API</b></td><td>프로그램끼리 주문을 주고받는 창구</td><td>앱을 만드는 개발자</td></tr>
+          <tr><td><b><a href="/library/what-is-mcp/">MCP</a></b></td><td>AI가 다른 앱을 쓰게 하는 공통 규격. 안에서 그 앱의 API를 불러 쓰는 경우가 많아요</td><td>Claude 같은 AI</td></tr>
+          <tr><td><b>커넥터</b></td><td>claude.ai에서 MCP를 붙이는 메뉴 이름</td><td>우리 (버튼으로 연결)</td></tr>
+        </tbody>
+      </table>
+      <p>그래서 Claude를 지메일·노션에 붙이고 싶다면 API를 직접 다룰 필요 없이 <b>커넥터</b>부터 찾아보면 돼요. API는 "내 홈페이지에 Claude 챗봇을 넣고 싶다"처럼 <b>직접 무언가를 만들 때</b> 필요해져요.</p>
+
+      <h2 id="s9"><span class="step">09</span>어떤 API인지 궁금하면 Claude에게</h2>
+      <p>어디선가 "이 API를 쓰세요"라는 말을 보면, 그 API 문서 주소를 Claude에게 주고 물어보세요.</p>
+<div class="cmd"><p class="cmd-label">Claude에게 이렇게 물어보세요</p><pre><code>이 API 문서를 읽고, 이 API로 무엇을 할 수 있는지, 키는 어디서 받는지, 무료로 어디까지 쓸 수 있는지, 조심할 점을 쉽게 정리해 줘: &lt;API 문서 주소&gt;</code></pre><button type="button" class="copy-say" data-copy="이 API 문서를 읽고, 이 API로 무엇을 할 수 있는지, 키는 어디서 받는지, 무료로 어디까지 쓸 수 있는지, 조심할 점을 쉽게 정리해 줘: &lt;API 문서 주소&gt;">복사</button></div>
+
+      <h2 id="s10"><span class="step">10</span>쓰기 전에 꼭</h2>
+      <div class="tip"><strong>주의</strong>① 키는 비밀번호처럼 보관하세요. ② 쓴 만큼 내는 API는 <b>사용 한도</b>를 먼저 정해 두세요. Claude Console에서도 한도를 정할 수 있어요. ③ 받은 데이터를 다시 쓸 때는 조건을 보세요. 기상청 단기예보는 출처를 밝혀야 해요. ④ 고객 이름·전화번호 같은 개인정보를 남의 API로 보낼 때는 그 회사가 어떻게 다루는지 먼저 확인하세요.</div>
+
+      <nav class="stepnav"><a href="/library/words/api/">← API 뜻 (기본 용어)</a><a href="/library/what-is-mcp/">MCP가 뭐예요? →</a></nav>
+      <p class="source">출처: <a href="https://platform.claude.com/docs/en/get-api-key" target="_blank" rel="noopener noreferrer">Claude 문서: API 키 받기</a> · <a href="https://platform.claude.com/docs/en/api/errors" target="_blank" rel="noopener noreferrer">Claude 문서: 오류 코드</a> · <a href="https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan" target="_blank" rel="noopener noreferrer">Claude 도움말: 구독과 API는 따로</a> · <a href="https://support.claude.com/en/articles/8977456-how-do-i-pay-for-my-claude-api-usage" target="_blank" rel="noopener noreferrer">Claude 도움말: API 요금 내는 법</a> · <a href="https://www.data.go.kr/data/15081808/openapi.do" target="_blank" rel="noopener noreferrer">공공데이터포털: 국세청 사업자 상태조회</a> · <a href="https://www.data.go.kr/data/15084084/openapi.do" target="_blank" rel="noopener noreferrer">공공데이터포털: 기상청 단기예보</a> · <a href="https://github.com/yybmion/public-apis-4Kr" target="_blank" rel="noopener noreferrer">공공 API 활용순 정리(11-03)</a> · <a href="https://wikidocs.net/475756" target="_blank" rel="noopener noreferrer">공공 API 목록(11-07)</a> · <a href="https://developers.kakao.com/docs/latest/ko/kakaomap/common" target="_blank" rel="noopener noreferrer">카카오맵 API 문서</a> · <a href="https://www.postman.com/state-of-api/2023/api-global-growth" target="_blank" rel="noopener noreferrer">Postman 2023 보고서</a> · <a href="https://frankfurter.dev/" target="_blank" rel="noopener noreferrer">Frankfurter 환율 API</a> · 환율 예시는 직접 열어 본 결과. 2026-12-20 기준이며, 바뀔 수 있어요.</p>
+    </div>
+  </main>
+
+  <footer class="dx-footer">
+    <div class="dx-footer__in">
+      <div class="dx-footer__top">
+        <a class="dx-footer__mark" href="/">DECHIVE</a>
+        <nav class="dx-footer__nav" aria-label="하단 메뉴">
+          <a href="/library/">자료실</a>
+          <a href="/work/">작업</a>
+          <a href="https://letter.dechive.app/">레터</a>
+          <a href="/card/">명함</a>
+          <a class="dx-footer__privacy" href="/privacy/">개인정보처리방침</a>
+        </nav>
+      </div>
+      <p class="dx-footer__biz">© 2026 Dechive AI Center · 사업자등록번호 170-09-03667</p>
+    </div>
+  </footer>
+<script src="/assets/ga.js" defer></script>
+</body>
+</html>
