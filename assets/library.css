@@ -71,7 +71,7 @@ button{font:inherit;cursor:pointer}
 .code pre code{padding:0;background:none;font:inherit}
 .code .copy{position:absolute;top:10px;right:10px;padding:6px 12px;border:1px solid rgba(239,230,214,.3);background:rgba(23,21,20,.85);color:#efe6d6;font:500 12px/1 var(--sans);border-radius:3px}
 .code .copy:hover{border-color:var(--gold)}
-.tip{margin:22px 0;padding:18px 22px;background:#efe7d8;border-left:3px solid var(--gold-deep);font:400 15px/1.9 var(--serif)}
+.tip{margin:22px 0;padding:18px 22px;background:#efe7d8;font:400 15px/1.9 var(--serif)}
 .tip strong{font-family:var(--sans);font-size:13px;letter-spacing:.06em;margin-right:6px}
 .voices{width:100%;border-collapse:collapse;margin:18px 0;font:400 15px/1.6 var(--serif)}
 .voices th,.voices td{padding:11px 10px;border-bottom:1px solid var(--paper-line);text-align:left;vertical-align:top}
@@ -354,7 +354,7 @@ button{font:inherit;cursor:pointer}
 .skill .sk-inside .compare td:first-child{white-space:nowrap;font-family:var(--sans);font-size:13.5px}
 .skill .sk-how ol{margin:0;padding-left:22px;font:400 16px/1.9 var(--serif)}
 .skill .sk-how li{margin-bottom:4px}
-.skill .sk-ex p{margin:0;padding:16px 18px;border-left:3px solid var(--gold-deep);background:#efe7d8;font:400 15px/1.85 var(--serif)}
+.skill .sk-ex p{margin:0;padding:16px 18px;background:#efe7d8;font:400 15px/1.85 var(--serif)}
 @media (max-width:560px){.skill .sk-inside .compare td:first-child{white-space:normal;min-width:7em}}
 /* 써 봄 결과 */
 .skill .sk-tried{margin-top:40px;padding:22px 20px;border-radius:14px;background:rgba(255,255,255,.6);border:1px solid rgba(152,120,79,.35)}
@@ -592,7 +592,7 @@ button{font:inherit;cursor:pointer}
 .wdp{padding-block:clamp(36px,6vw,64px)}
 .doc .wdp-k{margin:0 0 8px;color:var(--gold-deep);font:600 12px/1.4 var(--sans);letter-spacing:.14em}
 .doc .wdp-line{margin:0;font:500 clamp(19px,2.2vw,23px)/1.8 var(--serif);letter-spacing:-.03em;color:var(--type)}
-.wdp-ex{margin:26px 0 0;padding:18px 20px;border-left:3px solid var(--gold-deep);background:#efe7d9;border-radius:0 8px 8px 0}
+.wdp-ex{margin:26px 0 0;padding:18px 20px;background:#efe7d9;border-radius:8px}
 .wdp-ex span{display:inline-block;padding:3px 9px;border-radius:999px;background:var(--type);color:var(--gold);font:600 11px/1.3 var(--sans);letter-spacing:.06em}
 .doc .wdp-ex p{margin:8px 0 0;font-size:17px}
 .doc .wdp-go{display:inline-block;margin-top:26px;padding:12px 18px;border:0;border-radius:999px;background:var(--type);color:var(--gold);font:600 14px/1 var(--sans)}
