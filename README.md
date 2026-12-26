@@ -20,7 +20,7 @@ GitHub Pages로 배포한다(`main` 브랜치, `CNAME` = dechive.app).
 
 ## 자료실 페이지는 생성기가 만든다
 - 생성기는 비공개 저장소 `library-tools`(바탕화면 `Dechive-app/library-tools/tools/build_*.py`)에 있다.
-- 원본(용어 · 스킬 데이터 · 실험 결과 · 샘플)은 옵시디언 `플랫폼/dechive.app/자료실/`에만 둔다. 이 저장소에는 만든 결과만 들어온다.
+- 원본(용어 · 스킬 데이터 · 실험 결과 · 샘플)은 옵시디언 `플랫폼/dechive-app/자료실/`에만 둔다. 이 저장소에는 만든 결과만 들어온다.
 - `library/` 아래 HTML은 손으로 고치지 말고 생성기를 고쳐 다시 만든다.
 
 ## 모든 페이지에 공통
