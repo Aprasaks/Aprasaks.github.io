@@ -7,20 +7,6 @@
     if(event.target===consultDialog)consultDialog.close();
   });
 
-  const typed=document.getElementById('typed-word');
-  if(typed && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    const letters=Array.from('재설계');
-    let i=0;
-    typed.textContent='';
-    const type=()=>{
-      if(i<letters.length){
-        typed.textContent+=letters[i++];
-        window.setTimeout(type,i===letters.length?200:270);
-      }
-    };
-    window.setTimeout(type,630);
-  }
-
   const newsletterDialog=document.getElementById('newsletter-dialog');
   const newsletterFrame=document.getElementById('newsletter-frame');
   const NEWSLETTER_URL='https://letter.dechive.app/subscribe/?source=dechive.app';
