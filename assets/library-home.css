@@ -17,7 +17,7 @@
 .v2-pop button:hover{border-color:var(--gold);color:var(--gold)}
 
 /* 카테고리 칩 (위에 붙음) */
-.v2-chips{position:sticky;top:0;z-index:30;background:rgba(20,19,16,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(230,201,160,.14)}
+.v2-chips{position:sticky;top:var(--bar,0px);z-index:30;background:rgba(20,19,16,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(230,201,160,.14)}
 .v2-chips .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:none;justify-content:center}
 .v2-chips .wrap::-webkit-scrollbar{display:none}
 .v2-chips a{flex:none;padding:8px 14px;border-radius:999px;color:#d9cbb7;font:500 14px/1.2 var(--sans);white-space:nowrap}
