@@ -184,13 +184,7 @@
 /* 제목: 고운바탕, 위로 흩날리는 밑줄 */
 .tdoor h1,.d-lib .know h2{font-family:'Gowun Batang','Nanum Myeongjo',serif!important;font-weight:700!important;letter-spacing:-.05em!important}
 .tdoor h1{font-size:clamp(28px,3.1vw,44px)!important;line-height:1.4!important}
-.fly{position:relative;display:inline-block;z-index:0}
-.fly svg{position:absolute;z-index:-1;left:-1%;bottom:-.34em;width:104%;overflow:visible;fill:#ffc928}
-@keyframes fly{from{opacity:0;transform:translate(-26px,16px) scale(.86)}to{opacity:1;transform:none}}
-.fly path{transform-origin:0 100%;animation:fly .7s cubic-bezier(.2,.8,.2,1) backwards}
-.fly path:nth-child(2){animation-delay:.1s}.fly path:nth-child(3){animation-delay:.2s}.fly path:nth-child(4){animation-delay:.3s}.fly path:nth-child(n+5){animation-delay:.48s}
 @media(max-width:760px){.tdoor h1{font-size:min(7vw,30px)!important}.tdoor.wrap{padding-top:14px!important;gap:18px}}
-@media(prefers-reduced-motion:reduce){.fly path{animation:none}}
 /* 태그 창 */
 .tdoor{grid-template-columns:minmax(0,1fr) auto!important;align-items:end!important}
 .pickbar{display:flex;gap:8px;margin:0 0 6px}
@@ -217,3 +211,4 @@
 .sheet{width:100%;max-width:none;max-height:88dvh;margin:auto 0 0;border-radius:24px 24px 0 0}.sh-in{padding:22px 20px calc(24px + env(safe-area-inset-bottom))}.sheet h2{font-size:24px}.sheet h3{margin:16px 0 8px}.sheet .tags{gap:6px}.sheet .tags button{padding:0 13px}.sheet .nof{margin-top:20px;padding-top:18px}.sheet .nof input{width:92px}}
 @media(prefers-reduced-motion:reduce){.sheet[open]{animation:none}}
 .grid{padding:0}
+.d-item .take h1{font-family:'Gowun Batang','Nanum Myeongjo',serif!important;font-size:clamp(30px,3.6vw,48px)!important;line-height:1.3!important;letter-spacing:-.05em!important;color:#14264a}
