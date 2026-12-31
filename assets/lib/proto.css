@@ -1,8 +1,4 @@
 /* 자료실 시안: 고르기 → 따라 하기 */
-.site-header .wordmark{font-size:24px}
-.p-nav{display:flex;gap:min(34px,3vw)}
-.p-nav a{padding:8px 0 3px;border-bottom:2px solid transparent;color:#22262c;font:700 17px/1.4 var(--sans);letter-spacing:-.02em;white-space:nowrap}
-.p-nav a:hover,.p-nav a[aria-current]{border-color:#ffc928}
 .p-lib h1,.p-art h1{margin:0;font:900 clamp(34px,4.6vw,60px)/1.25 var(--sans)!important}
 .p-lead{margin:14px 0 0;color:#3a404a;font:500 clamp(17px,1.5vw,20px)/1.65 var(--sans);letter-spacing:-.02em;word-break:keep-all}
 .p-top{padding-top:clamp(40px,6vw,76px)}
@@ -73,7 +69,7 @@
 .log[open]{padding-bottom:22px}
 @media(max-width:900px){.jobs ul{grid-template-columns:repeat(3,1fr)}.path{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){
-.site-header{padding:0 20px;gap:12px}.site-header .wordmark{font-size:20px}.p-nav{gap:13px}.p-nav a{font-size:15px}
+
 .p-top{padding-top:28px}.p-lead{margin-top:8px}
 .p-pick{grid-template-columns:1fr;gap:22px;margin:34px 0 30px;padding-right:12px}.bk{min-height:78px;padding:14px 18px;gap:2px}.bk::before{height:12px}.bk::after{width:12px}
 .path{grid-template-columns:1fr;gap:10px}.path a{display:grid;grid-template-columns:36px 1fr;gap:2px 16px;padding:16px}.path a::before{grid-row:1/3;margin:0}
