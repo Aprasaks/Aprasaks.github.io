@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="평면도 그림 한 장과 가구 크기를 적은 메모를 주고 시켰더니, 브라우저로 열어 걸어 다니는 3D 집이 8분쯤 만에 나왔어요. 치수가 적힌 평면도로 만든 집은 재 본 벽 사이 거리가 모두 도면과 똑같았어요. 가구를 사기 전에 들어가는지 먼저 볼 때 쓸 만해요. 꾸민 사진 같은 집">
   <meta name="robots" content="index,follow">
   <title>평면도로 걸어 다니는 3D 집 만들기: 직접 해 본 결과 | DECHIVE 자료실</title>
@@ -20,26 +20,36 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/tried/floor-plan-3d/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "평면도로 걸어 다니는 3D 집 만들기", "item": "https://dechive.app/library/tried/floor-plan-3d/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
+<link rel="stylesheet" href="/assets/lib/proto.css?v=f7f7964b">
+<link rel="stylesheet" href="/assets/lib/door.css?v=bfeea98a">
+<script src="/assets/lib/door.js?v=3b5606f0" defer></script>
 </head>
-<body>
+<body data-t="t-lib" class="d-item">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero term-hero">
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
-    </header>
-    <div class="wrap">
-      <a class="crumb" href="/library/#c-life">← 자료실</a>
-      <p class="eyebrow">직접 해 봤어요 · 2026-12-27</p>
-      <h1>평면도로 걸어 다니는 3D 집 만들기</h1>
-      <p class="lib-lead">가구가 들어가는지 사기 전에 먼저 보기</p>
-    </div>
-  </section>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+      <nav class="p-nav" aria-label="주요 메뉴"><a href="/library/" aria-current=page>자료실</a><a href="/work/">작업</a><a href="/#consult">상담신청</a><a href="/#newsletter">구독하기</a></nav></header>
+  <section class="take wrap"><div class="tp-l"><div class="tp-cv"><span class="cv c-navy k-do"><span class="cv-top"><b>67</b><i>해 본 일</i></span><strong>평면도로 3D 집 만들기</strong><em>가구가 들어가는지 사기 전에 먼저 보기</em><span class="cv-pic"><img src="/library/files/tried/floor-plan-3d-1.jpg" alt="" decoding=sync draggable="false"></span></span></div></div><div class="tp-r">
+    <a class="p-back" href="/library/">← 자료실</a><p class="tp-no"><b>67</b><span>해 본 일 · 12.27에 써 봄</span></p>
+    <h1>평면도로 3D 집 만들기</h1><p class="p-lead">가구가 들어가는지 사기 전에 먼저 보기</p><div class="tp-say"><p>가져갈 문장</p><pre>&#x27;평면도.png&#x27;를 읽고, 브라우저로 열면 집 안을 걸어 다닐 수 있는 3D 집을 &#x27;집.html&#x27; 파일 하나로 만들어 줘.
+1. 먼저 방 크기, 벽 두께, 천장 높이, 문, 창문을 읽어서 &#x27;치수.md&#x27;에 표로 적어 줘. 도면에 적힌 숫자와 네가 어림잡은 숫자를 나눠 적고, 방마다 벽 안쪽 크기도 적어 줘.
+2. 3D 집은 그 표의 숫자대로 실제 비율로 그려 줘.
+3. &#x27;가구.txt&#x27;의 가구를 적힌 크기 그대로 넣어 줘. 문과 창문을 막지 않게 놓아 줘. 가구마다 가로와 깊이는 벽 안쪽 크기와, 높이는 천장과 비교해서 표로 적어 줘. 안 들어가는 가구는 줄이지 말고 빼고, 왜 안 들어가는지 알려 줘.
+4. 위에서 내려다보기와 걸어 다니기를 버튼으로 바꿀 수 있게 해 줘. 걸어 다니기는 거실이 보이는 자리에서 시작해 줘. 컴퓨터는 키보드로, 폰은 화면 버튼으로 걷고, 벽은 통과하지 못하게 해 줘.
+5. 바닥은 나무색, 벽은 밝은 회색으로 하고, 하얗게 날아가지 않게 빛을 약하게 해 줘. 가구는 종류마다 색을 다르게 해 줘.
+다 만들면 표와 3D 집의 크기가 같은지 확인하고, 어림잡은 숫자와 안 들어가는 가구를 알려 줘.</pre></div><p class="tp-b"><button type="button" class="tk" data-copy="&#x27;평면도.png&#x27;를 읽고, 브라우저로 열면 집 안을 걸어 다닐 수 있는 3D 집을 &#x27;집.html&#x27; 파일 하나로 만들어 줘.
+1. 먼저 방 크기, 벽 두께, 천장 높이, 문, 창문을 읽어서 &#x27;치수.md&#x27;에 표로 적어 줘. 도면에 적힌 숫자와 네가 어림잡은 숫자를 나눠 적고, 방마다 벽 안쪽 크기도 적어 줘.
+2. 3D 집은 그 표의 숫자대로 실제 비율로 그려 줘.
+3. &#x27;가구.txt&#x27;의 가구를 적힌 크기 그대로 넣어 줘. 문과 창문을 막지 않게 놓아 줘. 가구마다 가로와 깊이는 벽 안쪽 크기와, 높이는 천장과 비교해서 표로 적어 줘. 안 들어가는 가구는 줄이지 말고 빼고, 왜 안 들어가는지 알려 줘.
+4. 위에서 내려다보기와 걸어 다니기를 버튼으로 바꿀 수 있게 해 줘. 걸어 다니기는 거실이 보이는 자리에서 시작해 줘. 컴퓨터는 키보드로, 폰은 화면 버튼으로 걷고, 벽은 통과하지 못하게 해 줘.
+5. 바닥은 나무색, 벽은 밝은 회색으로 하고, 하얗게 날아가지 않게 빛을 약하게 해 줘. 가구는 종류마다 색을 다르게 해 줘.
+다 만들면 표와 3D 집의 크기가 같은지 확인하고, 어림잡은 숫자와 안 들어가는 가구를 알려 줘.">문장 복사</button><a class="tk sub" href="/library/files/tried/floor-plan-3d-sample.zip" download>연습 파일</a></p></div></section>
 
   <main class="paper" id="content">
     <div class="wrap term skill">
@@ -95,10 +105,12 @@
       <section class="sk-tried"><h2>같은 자료로 직접 해 보기</h2><p>실험에 쓴 평면도와 가구 메모예요. 압축을 풀고 &quot;평면도&quot; 폴더에서 Claude Code를 열어 ② 문장을 붙여 넣으면 돼요. 정답표로 방 크기와 안 들어가는 가구를 맞춰 볼 수 있어요.</p><p class="wdp-sib"><a href="/library/files/tried/floor-plan-3d-sample.zip" download>실험 자료 + 정답표 내려받기 (zip, 61KB)</a></p></section>
       <h2>이어서 보기</h2><p class="wdp-sib"><a href="/library/tried/blender-mcp/">말로 3D 간판 만들기</a><a href="/library/words/index-html/">index.html</a></p>
       <p class="source">2026-12-27에 Claude Code 2.1.337로 빈 폴더에서 직접 돌린 결과예요. 시간·비용은 그날 돌린 값이고, 모델과 버전이 바뀌면 달라질 수 있어요.</p>
-      <nav class="term-nav"><a href="/library/tried/submit-pdf/"><small>← 이전 실험</small>제출 서류 PDF 하나로 합치기</a><a class="next" href="/library/tried/ant-film/"><small>다음 실험 →</small>코드로만 만든 개미 시점 영상</a></nav>
+      
     </div>
+  <nav class="wrap tp-nav" aria-label="앞뒤 자료"><a href="/library/tried/ant-film/" class="pv"><small>← 더 새것</small><b>68</b> 개미 눈으로 본 영상 만들기</a><a href="/library/tried/submit-pdf/" class="nx"><small>그 전 것 →</small><b>66</b> 제출 서류 PDF 하나로 합치기</a></nav>
   </main>
 
+  <p class="toast" role="status" hidden></p>
   <footer class="dx-footer">
     <div class="dx-footer__in">
       <div class="dx-footer__top">

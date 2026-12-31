@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Caveman: &quot;적은 말로 될 걸 왜 많이 말해?&quot;가 구호인 도구예요. 켜 두면 인사·되풀이·&quot;제가 해 볼게요&quot; 같은 말을 빼고, 결론부터 짧은 문장으로 답해요. 코드·명령어·오류 문구는 글자 그대로 남겨요. 지금은 짧게 말하기 말고도 읽는 글 줄이기, 모델 자동 고르기 같은 기능을 묶은 큰 도구가 됐어요.">
   <meta name="robots" content="index,follow">
   <title>Caveman — Claude의 답을 군더더기 없이 짧게 말하게 만들어서 출력 토큰을 줄이는 플러그인 | DECHIVE 스킬 사전</title>
@@ -20,26 +20,24 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/caveman/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "Caveman", "item": "https://dechive.app/library/skills/caveman/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
+<link rel="stylesheet" href="/assets/lib/proto.css?v=f7f7964b">
+<link rel="stylesheet" href="/assets/lib/door.css?v=bfeea98a">
+<script src="/assets/lib/door.js?v=3b5606f0" defer></script>
 </head>
-<body>
+<body data-t="t-lib" class="d-item">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero term-hero">
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
-    </header>
-    <div class="wrap">
-      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
-      <p class="eyebrow">SKILL · 만들기</p>
-      <h1>Caveman</h1>
-      <p class="lib-lead">Claude의 답을 군더더기 없이 짧게 말하게 만들어서 출력 토큰을 줄이는 플러그인</p>
-    </div>
-  </section>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+      <nav class="p-nav" aria-label="주요 메뉴"><a href="/library/" aria-current=page>자료실</a><a href="/work/">작업</a><a href="/#consult">상담신청</a><a href="/#newsletter">구독하기</a></nav></header>
+  <section class="take wrap"><div class="tp-l"><div class="tp-cv"><span class="cv c-navy k-sk"><span class="cv-top"><b>7</b><i>스킬 · 효과 작음</i></span><strong>답을 짧게 받기</strong><em>Caveman</em><span class="cv-pic"><img src="/library/files/skills/caveman-answer.jpg" alt="" decoding=sync draggable="false"></span></span></div></div><div class="tp-r">
+    <a class="p-back" href="/library/">← 자료실</a><p class="tp-no"><b>7</b><span>스킬 · 효과 작음 · 12.13에 써 봄</span></p>
+    <h1>답을 짧게 받기</h1><p class="p-lead">Claude의 답을 군더더기 없이 짧게 말하게 만들어서 출력 토큰을 줄이는 플러그인</p><p class="tp-b"><a class="tk" href="#install">설치 방법</a></p></div></section>
 
   <main class="paper" id="content">
     <div class="wrap term skill">
@@ -71,10 +69,12 @@
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>caveman</b></td><td>기본 모드. 결론부터, 한 문장에 한 가지, 군더더기 없이 답해요.</td></tr><tr><td><b>ultracave</b></td><td>더 세게 줄여요. 한 단어면 될 땐 한 단어로 답해요.</td></tr><tr><td><b>megacave</b></td><td>한문(文言文) 말투로 글자 수를 극단적으로 줄여요.</td></tr><tr><td><b>caveman-commit</b></td><td>커밋 메시지를 짧게, 의도만 남겨 써요.</td></tr><tr><td><b>caveman-review</b></td><td>코드 리뷰를 문제 하나에 한 줄(위치·문제·고칠 방법)로 써요.</td></tr><tr><td><b>caveman-compress</b></td><td>CLAUDE.md 같은 메모 파일을 짧게 줄여 읽는 토큰을 아껴요. 원본은 따로 보관해요.</td></tr><tr><td><b>caveman-stats</b></td><td>이번 대화에서 토큰을 얼마나 썼는지 보여 줘요.</td></tr><tr><td><b>cavecrew</b></td><td>코드 찾기·작은 수정·리뷰를 짧게 말하는 보조 AI에게 맡기게 해요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 플러그인을 설치해요.</li><li>새 대화를 열면 자동으로 켜져요. 안 켜지면 /caveman 을 입력해요.</li><li>평소처럼 물어봐요. 답이 짧은 메모체로 와요.</li><li>더 줄이려면 /ultracave, 원래대로 돌아가려면 &quot;stop caveman&quot;이라고 말해요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>같은 질문에 보통 Claude는 &quot;파일을 닫지 않고, 오류를 전부 덮어 버립니다&quot;처럼 풀어서 쓰는데, caveman을 켜면 &quot;맨 except:가 오류를 전부 삼킴&quot;처럼 짧게 끊어서 답해요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>규칙 글(약 4천 토큰)이 대화 시작마다 들어가요. 질문 하나짜리 대화에선 답이 짧아져도 비용이 오히려 늘 수 있어요.</li><li>README도 &quot;간단히 답해 줘&quot; 한 줄과 비교하면 차이가 3% 정도라고 적어 두었어요.</li><li>켜면 상태 표시줄 배지를 ~/.claude/settings.json에 넣자고 먼저 권해요. 원하지 않으면 거절하면 돼요.</li><li>대표 설치법(npx @caveman-ai/cli)은 컴퓨터의 모든 AI 도구와 로컬 프록시까지 바꿔요. 짧게 말하기만 원하면 플러그인만 까는 게 안전해요.</li><li>claude -p 같은 스크립트 실행에서는 기본으로 꺼져 있어요. CAVEMAN_DEFAULT_MODE=caveman 으로 켜요.</li><li>한국어에선 말투가 중간에 &quot;~습니다&quot;로 돌아오기도 했어요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/JuliusBrussee/caveman" rel="noopener">github.com/JuliusBrussee/caveman</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
-      <nav class="term-nav"><a href="/library/skills/agency-agents/"><small>← 이전</small>The Agency (agency-agents)</a><a class="next" href="/library/skills/claude-security/"><small>다음 →</small>Claude Security</a></nav>
+      
     </div>
+  <nav class="wrap tp-nav" aria-label="앞뒤 자료"><a href="/library/skills/frontend-design/" class="pv"><small>← 더 새것</small><b>8</b> 뻔하지 않은 화면 만들기</a><a href="/library/skills/taste-skill/" class="nx"><small>그 전 것 →</small><b>6</b> 가게 홈페이지 만들기</a></nav>
   </main>
 
+  <p class="toast" role="status" hidden></p>
   <footer class="dx-footer">
     <div class="dx-footer__in">
       <div class="dx-footer__top">

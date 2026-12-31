@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="날짜와 이름이 제멋대로 적힌 매출표를 주고 &quot;보기 좋은 대시보드&quot;를 만들게 했어요. 2~3분 만에 더블클릭하면 열리는 화면이 나왔고, 4번 모두 총매출이 1원까지 맞았어요. 그냥 시켜도 잘해요. 추천 문장을 쓰면 무엇을 고치고 뺐는지 주문번호까지 적어 줘서 내가 확인하기 쉬워요">
   <meta name="robots" content="index,follow">
   <title>엑셀 매출표를 한눈에 보는 화면으로: 직접 해 본 결과 | DECHIVE 자료실</title>
@@ -20,26 +20,34 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/tried/sales-dashboard/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "엑셀 매출표를 한눈에 보는 화면으로", "item": "https://dechive.app/library/tried/sales-dashboard/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
+<link rel="stylesheet" href="/assets/lib/proto.css?v=f7f7964b">
+<link rel="stylesheet" href="/assets/lib/door.css?v=bfeea98a">
+<script src="/assets/lib/door.js?v=3b5606f0" defer></script>
 </head>
-<body>
+<body data-t="t-lib" class="d-item">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero term-hero">
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
-    </header>
-    <div class="wrap">
-      <a class="crumb" href="/library/#c-write">← 자료실</a>
-      <p class="eyebrow">직접 해 봤어요 · 2026-12-23</p>
-      <h1>엑셀 매출표를 한눈에 보는 화면으로</h1>
-      <p class="lib-lead">총매출 4번 모두 1원까지 정확</p>
-    </div>
-  </section>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+      <nav class="p-nav" aria-label="주요 메뉴"><a href="/library/" aria-current=page>자료실</a><a href="/work/">작업</a><a href="/#consult">상담신청</a><a href="/#newsletter">구독하기</a></nav></header>
+  <section class="take wrap"><div class="tp-l"><div class="tp-cv"><span class="cv c-navy k-do"><span class="cv-top"><b>61</b><i>해 본 일</i></span><strong>엑셀 매출표를 그래프로 바꾸기</strong><em>총매출 4번 모두 1원까지 정확</em><span class="cv-pic"><img src="/library/files/tried/sales-dashboard-1.jpg" alt="" decoding=sync draggable="false"></span></span></div></div><div class="tp-r">
+    <a class="p-back" href="/library/">← 자료실</a><p class="tp-no"><b>61</b><span>해 본 일 · 12.23에 써 봄</span></p>
+    <h1>엑셀 매출표를 그래프로 바꾸기</h1><p class="p-lead">총매출 4번 모두 1원까지 정확</p><div class="tp-say"><p>가져갈 문장</p><pre>매출.xlsx로 한눈에 보는 매출 화면을 만들어 줘. 인터넷 없이도 더블클릭하면 열리는 dashboard.html로 저장해 줘.
+1. 먼저 모든 시트를 읽고, 날짜와 판매처 이름을 하나로 맞추고, 중복 주문과 환불을 골라내 줘. 원본은 고치지 마.
+2. 맨 위에는 큰 숫자 3개만: 총매출, 주문 수, 가장 많이 팔린 달.
+3. 그래프는 2개만: 달마다 매출, 판매처별 매출. 가장 큰 막대 하나만 진한 색으로.
+4. 맨 아래에 내가 확인할 수 있게 무엇을 몇 건 고치고 뺐는지 주문번호와 함께 적어 줘.
+합계는 두 가지 방법으로 계산해서 같은지 확인해 줘.</pre></div><p class="tp-b"><button type="button" class="tk" data-copy="매출.xlsx로 한눈에 보는 매출 화면을 만들어 줘. 인터넷 없이도 더블클릭하면 열리는 dashboard.html로 저장해 줘.
+1. 먼저 모든 시트를 읽고, 날짜와 판매처 이름을 하나로 맞추고, 중복 주문과 환불을 골라내 줘. 원본은 고치지 마.
+2. 맨 위에는 큰 숫자 3개만: 총매출, 주문 수, 가장 많이 팔린 달.
+3. 그래프는 2개만: 달마다 매출, 판매처별 매출. 가장 큰 막대 하나만 진한 색으로.
+4. 맨 아래에 내가 확인할 수 있게 무엇을 몇 건 고치고 뺐는지 주문번호와 함께 적어 줘.
+합계는 두 가지 방법으로 계산해서 같은지 확인해 줘.">문장 복사</button><a class="tk sub" href="/library/files/tried/sales-dashboard-sample.zip" download>연습 파일</a></p></div></section>
 
   <main class="paper" id="content">
     <div class="wrap term skill">
@@ -70,10 +78,12 @@
       <section class="sk-tried"><h2>같은 자료로 직접 해 보기</h2><p>가짜 매출표, 시킨 말, 정답표, Claude가 만든 화면을 묶었어요. dashboard.html만 열어 봐도 돼요. 정답표는 Claude가 못 보게 폴더 밖에 두세요.</p><p class="wdp-sib"><a href="/library/files/tried/sales-dashboard-sample.zip" download>실험 자료 + 정답표 내려받기 (zip, 18KB)</a></p></section>
       <h2>이어서 보기</h2><p class="wdp-sib"><a href="/library/tried/receipts/">영수증 정리</a><a href="/library/words/file-types/">파일 종류</a></p>
       <p class="source">2026-12-23에 Claude Code 2.1.337로 빈 폴더에서 직접 돌린 결과예요. 시간·비용은 그날 돌린 값이고, 모델과 버전이 바뀌면 달라질 수 있어요.</p>
-      <nav class="term-nav"><a href="/library/tried/resume/"><small>← 이전 실험</small>이력서와 자기소개서 쓰기</a><a class="next" href="/library/tried/trip-plan/"><small>다음 실험 →</small>예약 문자로 여행 일정표 만들기</a></nav>
+      
     </div>
+  <nav class="wrap tp-nav" aria-label="앞뒤 자료"><a href="/library/tried/resume/" class="pv"><small>← 더 새것</small><b>62</b> 이력서와 자기소개서 쓰기</a><a href="/library/tried/exam-quiz/" class="nx"><small>그 전 것 →</small><b>60</b> 강의 자료로 시험 문제 만들기</a></nav>
   </main>
 
+  <p class="toast" role="status" hidden></p>
   <footer class="dx-footer">
     <div class="dx-footer__in">
       <div class="dx-footer__top">

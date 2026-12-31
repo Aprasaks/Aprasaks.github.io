@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="AI 음성(TTS) 총정리: 타입캐스트·클로바더빙·ElevenLabs·Gemini·Supertonic 등 한국어 되는지, 무료 범위, 상업 이용, 윈도우·맥·아이폰·안드로이드에서 쓰는 법. 무료 도구는 직접 만들어 들어 볼 수 있어요.">
   <meta name="robots" content="index,follow">
   <title>AI로 목소리 만들기: 윈도우·맥·폰, 무료부터 API까지 | DECHIVE 자료실</title>
@@ -22,27 +22,28 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/voice/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "AI로 목소리 만들기", "item": "https://dechive.app/library/voice/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
 <style>
 .vb{display:inline-block;margin-right:6px;padding:2px 8px;border-radius:20px;font:600 11px/1.6 var(--sans);letter-spacing:.04em;vertical-align:middle}
-.vb.tried{background:#2f5d3a;color:#f3efe6}.vb.docs{background:#e6dccb;color:#5b4f40}
+.vb.tried{background:#2f5d3a;color:#f1f2f4}.vb.docs{background:#d9dce1;color:#5c636d}
 .vt{overflow-x:auto;margin:18px 0}.vt .compare{margin:0;min-width:560px}
 .samples{display:grid;gap:12px;margin:18px 0}
-.sample{padding:14px 16px;background:#fbf8f2;border:1px solid var(--paper-line);border-radius:8px}
+.sample{padding:14px 16px;background:#f7f8f9;border:1px solid var(--paper-line);border-radius:8px}
 .sample p{margin:0 0 8px;font:400 15px/1.6 var(--serif)}.sample small{color:var(--muted);font:400 13px/1.6 var(--sans)}
 .sample audio{width:100%;height:38px}
 .ab{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ab p{margin:0 0 4px;font:600 12px/1.4 var(--sans);color:var(--muted)}
 @media (max-width:520px){.ab{grid-template-columns:1fr}}
 .dev{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:18px 0}
-.dev div{padding:16px 18px;background:#fbf8f2;border:1px solid var(--paper-line);border-radius:8px;font:400 14px/1.8 var(--serif)}
+.dev div{padding:16px 18px;background:#f7f8f9;border:1px solid var(--paper-line);border-radius:8px;font:400 14px/1.8 var(--serif)}
 .dev b{display:block;margin-bottom:6px;font:600 15px/1.4 var(--sans)}
 </style>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
 </head>
-<body>
+<body data-t="t-lib">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
   <section class="lib-hero">

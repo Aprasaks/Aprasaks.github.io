@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Archify: 복잡한 설명이나 계획을 클릭되는 도표나 한 장짜리 페이지로 바꿔 줘요. 글로 길게 설명하기 어려운 구조를 보여 줄 때 좋아요. 설치는 README 안내대로 대상에 claude-code만 고르면 돼요.">
   <meta name="robots" content="index,follow">
   <title>Archify — 아이디어·계획·코드를 눌러 볼 수 있는 도표 한 장으로 만들어 주는 스킬 | DECHIVE 스킬 사전</title>
@@ -20,26 +20,24 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/archify/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "Archify", "item": "https://dechive.app/library/skills/archify/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
+<link rel="stylesheet" href="/assets/lib/proto.css?v=f7f7964b">
+<link rel="stylesheet" href="/assets/lib/door.css?v=bfeea98a">
+<script src="/assets/lib/door.js?v=3b5606f0" defer></script>
 </head>
-<body>
+<body data-t="t-lib" class="d-item">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero term-hero">
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
-    </header>
-    <div class="wrap">
-      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
-      <p class="eyebrow">SKILL · 자료·문서</p>
-      <h1>Archify</h1>
-      <p class="lib-lead">아이디어·계획·코드를 눌러 볼 수 있는 도표 한 장으로 만들어 주는 스킬</p>
-    </div>
-  </section>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+      <nav class="p-nav" aria-label="주요 메뉴"><a href="/library/" aria-current=page>자료실</a><a href="/work/">작업</a><a href="/#consult">상담신청</a><a href="/#newsletter">구독하기</a></nav></header>
+  <section class="take wrap"><div class="tp-l"><div class="tp-cv"><span class="cv c-light k-sk"><span class="cv-top"><b>20</b><i>스킬 · 추천</i></span><strong>생각을 도표 한 장으로 그리기</strong><em>Archify</em><span class="cv-pic"><img src="/library/files/skills/archify-diagram.jpg" alt="" decoding=sync draggable="false"></span></span></div></div><div class="tp-r">
+    <a class="p-back" href="/library/">← 자료실</a><p class="tp-no"><b>20</b><span>스킬 · 추천 · 12.13에 써 봄</span></p>
+    <h1>생각을 도표 한 장으로 그리기</h1><p class="p-lead">아이디어·계획·코드를 눌러 볼 수 있는 도표 한 장으로 만들어 주는 스킬</p><p class="tp-b"><a class="tk" href="#install">설치 방법</a></p></div></section>
 
   <main class="paper" id="content">
     <div class="wrap term skill">
@@ -71,10 +69,12 @@
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>/archify</b></td><td>말로 설명하거나 코드를 읽혀서, 눌러 볼 수 있는 그림(다이어그램)을 HTML 파일 하나로 만들어 줘요. 그림 종류는 10가지예요(구조도, 작업 흐름, 순서도, 데이터 흐름, ERD 등).</td></tr><tr><td><b>Explainer (한 장 답변)</b></td><td>질문에 대한 답을 한 페이지로 만들어 줘요. 결론이 먼저 나오고, 질문마다 칸이 하나씩 붙어요. 스타일은 4가지예요.</td></tr><tr><td><b>Architecture Diagnosis (Code Analysis)</b></td><td>저장소(코드 모음)를 읽고 서로 꼬인 의존 관계, 너무 붙어 있는 모듈, 복잡한 곳을 찾아 보여줘요. 결과는 인터넷 없이 열리는 HTML 파일 하나예요.</td></tr><tr><td><b>Story 모드 / Story video</b></td><td>그림에 순서대로 설명하는 이야기를 붙이고, 1080p 60fps 영상(WebM·MP4)으로 내보낼 수 있어요.</td></tr><tr><td><b>archify-pr</b></td><td>PR(코드 변경 요청)을 준비할 때 바뀐 부분을 그림 위에 표시해 줘요. 기본 설치에 함께 들어 있고, 작은 변경에는 조용히 있어요.</td></tr><tr><td><b>Export (PNG·Share Card)</b></td><td>그림을 PNG로 복사하거나, 특정 경로만 1200×630 공유 카드 이미지로 저장할 수 있어요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>AI 에이전트에게 &#x27;Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt&#x27;라고 붙여 넣어 설치해요. (또는 npx skills 명령으로 설치해요.)</li><li>&#x27;Use Archify to draw: Browser -&gt; API -&gt; Redis cache -&gt; PostgreSQL fallback.&#x27;처럼 그리고 싶은 것을 말로 설명해요. 저장소가 없어도 돼요.</li><li>만들어진 HTML 파일을 브라우저로 열어 노드(그림 속 상자)를 눌러 보고 경로를 따라가 봐요.</li><li>&#x27;add Redis&#x27;, &#x27;highlight the rollback path&#x27;처럼 채팅으로 이어서 고쳐 달라고 해요.</li><li>필요하면 Export 메뉴로 PNG나 영상으로 내보내거나, HTML 파일을 그대로 다른 사람에게 보내요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>&#x27;브라우저가 API를 부르고, API가 Redis를 확인하고, 없으면 PostgreSQL을 조회한다&#x27;고 설명하면, 그 흐름이 그려진 HTML 파일이 나와요. 노드를 누르면 자세한 설명이 열리고, 웹앱에서 DB까지의 경로를 강조해 볼 수 있어요. 다크·라이트 테마도 한 번에 바꿔요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>Mermaid 자동 변환, 온라인 공유 호스팅, 보면서 바로 고치는 편집기(WYSIWYG)는 일부러 지원하지 않아요.</li><li>제3자 온라인 서비스나 유료 요금제는 각 회사가 운영하는 것이고 Archify가 아니에요.</li><li>업데이트 알림을 위해 고정된 주소를 가끔 조회해요(자동 설치는 안 함). ARCHIFY_UPDATE_CHECK_DISABLED=1로 끌 수 있어요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/tt-a1i/archify" rel="noopener">github.com/tt-a1i/archify</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
-      <nav class="term-nav"><a href="/library/skills/markitdown/"><small>← 이전</small>MarkItDown</a><a class="next" href="/library/skills/graphify/"><small>다음 →</small>Graphify</a></nav>
+      
     </div>
+  <nav class="wrap tp-nav" aria-label="앞뒤 자료"><a href="/library/skills/graphify/" class="pv"><small>← 더 새것</small><b>21</b> 폴더를 연결 지도로 그리기</a><a href="/library/skills/ui-ux-pro-max/" class="nx"><small>그 전 것 →</small><b>19</b> 화면에 디자인 감각 넣기</a></nav>
   </main>
 
+  <p class="toast" role="status" hidden></p>
   <footer class="dx-footer">
     <div class="dx-footer__in">
       <div class="dx-footer__top">

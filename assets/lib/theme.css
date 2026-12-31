@@ -1,0 +1,98 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
+/* dechive.kr 색: 흰 바탕, 먹색 글씨, 회색 면, 노란 한 점 */
+:root{color-scheme:light;--ink:#22262c;--ivory:#fff;--gold:#ffc928;--gold-deep:#14264a;--paper:#fff;--paper-line:#d9dce1;--type:#22262c;--muted:#5c636d;--code:#22262c;
+  --soft:#f1f2f4;--mark:linear-gradient(#ffc928,#ffc928) 0 92%/100% .16em no-repeat;
+  --serif:'Pretendard Variable',Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;--sans:'Pretendard Variable',Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+html,body{background:#fff;color:var(--ink)}
+:focus-visible{outline-color:#e9b44c}
+h1,.v2-top h1,.lib-hero h1{font-weight:900!important;letter-spacing:-.045em!important;color:var(--ink)}
+h2,h3,.sh-t,.gname,.sname{font-weight:700}
+/* 머리와 푸터 */
+.site-header{background:#fff;color:var(--ink);border-bottom:1px solid var(--paper-line)}
+.wordmark{color:var(--ink);font-family:'Do Hyeon',var(--sans);font-weight:400;letter-spacing:.06em}
+.dx-footer,.dx-footer--over{background:var(--soft);border-top:0;color:var(--muted)}
+.dx-footer__mark{color:var(--ink);font-family:'Do Hyeon',var(--sans);font-size:15px;font-weight:400;letter-spacing:.06em}
+.dx-footer__nav .dx-footer__privacy{color:var(--ink);font-weight:700}
+.dx-footer__biz{color:var(--muted)}
+.dx-footer__nav a:hover,.dx-footer__mark:hover,.dx-footer__biz a:hover{color:var(--ink);text-decoration:underline;text-decoration-color:#ffc928;text-decoration-thickness:2px;text-underline-offset:4px}
+/* 첫 화면 */
+.landing{background:#fff}
+.backdrop-shade{display:none}
+.hero-message{text-shadow:none}
+.title-prefix{color:#14264a;font-weight:900}
+.title-typed{color:#14264a;font-weight:900}
+#typed-word{background:var(--mark)}
+.type-caret{background:#ffc928;box-shadow:none}
+.hero-subtitle{color:#14264a;font-weight:700}
+.landing-actions button,.landing-actions .action-link{color:var(--ink);font-weight:700}
+.landing-actions button:not(:disabled):hover,.landing-actions .action-link:hover{color:var(--ink);text-decoration:underline;text-decoration-color:#ffc928;text-decoration-thickness:3px;text-underline-offset:6px}
+/* 자료실 첫 화면 */
+.v2{background:#fff}
+.eyebrow{color:var(--muted)}
+.v2-top h1 em,.lib-hero h1 em{color:inherit;background:var(--mark)}
+.v2-search input{border:2px solid var(--ink);box-shadow:none;background:#fff}
+.v2-search input:focus{border-color:var(--ink);box-shadow:0 0 0 4px rgba(255,201,40,.45)}
+.v2-search input::placeholder{color:#6b727c}
+.v2-pop button{border:0;background:var(--soft);color:var(--ink)}
+.v2-pop button:hover{background:#ffc928;color:var(--ink)}
+.v2-chips{background:rgba(255,255,255,.95);border-bottom-color:var(--paper-line)}
+.v2-chips a{color:var(--ink);font-weight:700}
+.v2-chips a:hover{background:var(--soft)}
+.v2-chips a.on{background:var(--ink);color:#fff}
+.v2-rhead,.v2-rhead b,.v2-none{color:var(--ink)}
+.v2-none{background:var(--soft)}
+.v2-rlist a{border:1px solid var(--paper-line)}
+.v2-rlist a:hover{background:var(--soft)}
+.sh-title h2{color:var(--ink);font-weight:900}
+.sh-title p{color:var(--muted)}
+.sh-count{color:var(--ink);border-color:transparent;background:var(--soft)}
+.sh-cover{box-shadow:4px 6px 14px rgba(34,38,44,.22)}
+.sh-card{box-shadow:0 0 0 1px var(--paper-line) inset,0 6px 14px rgba(34,38,44,.08)}
+.sh-img,.sh-term{border:1px solid var(--paper-line);box-shadow:0 5px 12px rgba(34,38,44,.07)}
+.sh-row{scrollbar-color:#c3c8cf transparent}
+.sh-ledge{background:linear-gradient(#4a505a 0 4px,#22262c 4px);box-shadow:0 8px 14px rgba(34,38,44,.16)}
+.sh-nav{background:var(--ink);color:#fff;border:0;box-shadow:0 5px 14px rgba(34,38,44,.28)}
+.sh-nav:hover{background:#ffc928;color:var(--ink)}
+.sh-more{color:var(--ink);border:1px dashed #c3c8cf}
+.sh-page{background:var(--soft);border-left:0}
+.sh-soon,.sh-soon .sh-t,.sh-soon .sh-l,.v2-note{color:var(--muted)}
+/* 글 페이지 머리 */
+.lib-hero{background:#fff;border-bottom:1px solid var(--paper-line)}
+.lib-hero::before{display:none}
+.lib-lead{color:#3a404a;font-weight:500}
+.crumb,.facts,.progress-label{color:var(--muted)}
+.crumb:hover{color:var(--ink)}
+.facts b,.progress-label b,.ez-stats b{color:var(--ink);font-weight:700}
+.term-hero h1 .en,.wdp-aka{color:var(--muted)}
+.promise li,.jump a,.gjump a{color:var(--ink);background:var(--soft);border-color:transparent}
+.jump a:hover,.gjump a:hover{background:#ffc928}
+.progress{background:var(--soft)}
+.glass{background:#fff}
+.ez-stats{color:var(--muted)}
+/* 상자 */
+.gpanel,.gstep,.ex-card,.ez-card,.ez-want,.ez-wchips a,.skill .sk-tried,.skhow,.skill .sk-box,.ez-how{background:#fff;border-color:var(--paper-line);box-shadow:none}
+.skill .sk-glance{background:var(--soft);border-color:transparent}
+.tldr{border:0;background:var(--soft)}
+.copy-say:hover,.code .copy:hover{color:#ffc928}
+/* 작업 */
+[data-t=t-work],[data-t=t-card]{--ink:#fff;--ivory:#22262c;--gold:#14264a;--gold-deep:#d9dce1;--line:#d9dce1;--muted:#5c636d;--ink2:#22262c;background:#fff;color:#22262c}
+[data-t=t-work] .wordmark,[data-t=t-work] h1,[data-t=t-card] h1,[data-t=t-work] .dx-footer__mark,[data-t=t-card] .dx-footer__mark,[data-t] .dx-footer__nav .dx-footer__privacy{color:#22262c}
+[data-t=t-work] .hero h1 em,[data-t=t-card] h1 em{color:inherit;background:var(--mark)}
+[data-t=t-work] h2,[data-t=t-card] .who b{font-weight:900;letter-spacing:-.04em}
+[data-t=t-work] dt{color:#22262c;font-weight:700}
+[data-t=t-work] dd{color:#3a404a}
+[data-t=t-work] .shot.flow{background:#f1f2f4}
+[data-t=t-work] .flow li{background:#22262c;border-color:#22262c;color:#fff}
+[data-t=t-work] .flow li.arrow{background:none;color:#5c636d}
+[data-t=t-work] .flow li.human,[data-t] .btn.solid{background:#ffc928;border-color:#ffc928;color:#22262c;font-weight:700}
+[data-t=t-work] .go,[data-t=t-card] .more a{border-bottom:2px solid #ffc928}
+[data-t] .btn:not(.solid){color:#22262c}
+[data-t=t-card] .mark{background:#22262c;color:#fff;border:0}
+[data-t=t-card] .do li{background:#f1f2f4;border:0}
+[data-t=t-card] .do b,[data-t=t-card] .btn{font-weight:700}
+[data-t=t-lib] .ex-dl .btn{color:#fff}
+/* 창 */
+.notice h2,.consult-heading h2{font-weight:900}
+.v2-pop{max-width:760px}
+[data-t=t-work] .hero .eyebrow{font-size:12px;margin-bottom:16px}
+[data-t=t-lib] .grade.g-low{background:#d9dce1;color:#4a505a}

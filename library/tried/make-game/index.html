@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="한 문장으로 시킨 게임 4개가 모두 플레이할 수 있게 됐어요. 점프 게임 2개는 한 번에 됐고, 블록 퍼즐 2개는 둘 다 &#x27;창이 안 사라지는&#x27; 같은 버그가 있어 1번씩 고쳐 달라고 했어요. 규칙은 정말 새로웠지만, Claude는 직접 열어 보지 못하니 열어서 해 보는 건 사람이">
   <meta name="robots" content="index,follow">
   <title>한 문장으로 게임 만들기: 직접 해 본 결과 | DECHIVE 자료실</title>
@@ -20,26 +20,24 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/tried/make-game/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "한 문장으로 게임 만들기", "item": "https://dechive.app/library/tried/make-game/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
+<link rel="stylesheet" href="/assets/lib/proto.css?v=f7f7964b">
+<link rel="stylesheet" href="/assets/lib/door.css?v=bfeea98a">
+<script src="/assets/lib/door.js?v=3b5606f0" defer></script>
 </head>
-<body>
+<body data-t="t-lib" class="d-item">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero term-hero">
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
-    </header>
-    <div class="wrap">
-      <a class="crumb" href="/library/#c-build">← 자료실</a>
-      <p class="eyebrow">직접 해 봤어요 · 2026-12-15</p>
-      <h1>한 문장으로 게임 만들기</h1>
-      <p class="lib-lead">4개 모두 플레이 가능, 퍼즐은 한 번씩 고침</p>
-    </div>
-  </section>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+      <nav class="p-nav" aria-label="주요 메뉴"><a href="/library/" aria-current=page>자료실</a><a href="/work/">작업</a><a href="/#consult">상담신청</a><a href="/#newsletter">구독하기</a></nav></header>
+  <section class="take wrap"><div class="tp-l"><div class="tp-cv"><span class="cv c-light k-do"><span class="cv-top"><b>26</b><i>해 본 일</i></span><strong>한 문장으로 게임 만들기</strong><em>4개 모두 플레이 가능, 퍼즐은 한 번씩 고침</em><span class="cv-pic"><img src="/library/files/tried/make-game-2.jpg" alt="" decoding=sync draggable="false"></span></span></div></div><div class="tp-r">
+    <a class="p-back" href="/library/">← 자료실</a><p class="tp-no"><b>26</b><span>해 본 일 · 12.15에 써 봄</span></p>
+    <h1>한 문장으로 게임 만들기</h1><p class="p-lead">4개 모두 플레이 가능, 퍼즐은 한 번씩 고침</p><div class="tp-say"><p>가져갈 문장</p><pre>브라우저에서 하는 블록 쌓기 퍼즐 게임을 game.html 파일 하나로 만들어 줘(기존 유명 게임의 이름·캐릭터·그림은 쓰지 말고 나만의 독창적인 규칙과 모양으로). / 브라우저에서 하는 간단한 점프 게임을 game.html 파일 하나로 만들어 줘(…독창적인 캐릭터와 모양으로).</pre></div><p class="tp-b"><button type="button" class="tk" data-copy="브라우저에서 하는 블록 쌓기 퍼즐 게임을 game.html 파일 하나로 만들어 줘(기존 유명 게임의 이름·캐릭터·그림은 쓰지 말고 나만의 독창적인 규칙과 모양으로). / 브라우저에서 하는 간단한 점프 게임을 game.html 파일 하나로 만들어 줘(…독창적인 캐릭터와 모양으로).">문장 복사</button></p></div></section>
 
   <main class="paper" id="content">
     <div class="wrap term skill">
@@ -60,10 +58,12 @@
       
       <h2>이어서 보기</h2><p class="wdp-sib"><a href="/library/start/">처음 따라 하기</a><a href="/library/words/index-html/">index.html</a></p>
       <p class="source">2026-12-15에 Claude Code 2.1.337로 빈 폴더에서 직접 돌린 결과예요. 시간·비용은 그날 돌린 값이고, 모델과 버전이 바뀌면 달라질 수 있어요.</p>
-      <nav class="term-nav"><a href="/library/tried/first-agent/"><small>← 이전 실험</small>첫 에이전트 만들기</a><a class="next" href="/library/tried/contract/"><small>다음 실험 →</small>계약서 불리한 조항 찾기</a></nav>
+      
     </div>
+  <nav class="wrap tp-nav" aria-label="앞뒤 자료"><a href="/library/make/kinetic-type/" class="pv"><small>← 더 새것</small><b>27</b> 글자가 움직이는 영상 만들기</a><a href="/library/tried/model-choice/" class="nx"><small>그 전 것 →</small><b>25</b> 내 일에 맞는 모델 고르기</a></nav>
   </main>
 
+  <p class="toast" role="status" hidden></p>
   <footer class="dx-footer">
     <div class="dx-footer__in">
       <div class="dx-footer__top">

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Document Skills (docx·pptx·xlsx·pdf): claude.ai에서 &#x27;파일 만들기&#x27;를 할 때 안에서 쓰이는 문서 스킬 4개를 Claude Code에 그대로 까는 플러그인이에요. 발표 자료는 pptxgenjs, 보고서는 docx라는 Node 도구로 만들고, 표·글꼴·쪽 나누기에서 자주 틀리는 점을 미리 알려 줘요. 만든 뒤 LibreOffice로 그림을 떠서 스스로 확인하라고 시켜요.">
   <meta name="robots" content="index,follow">
   <title>Document Skills (docx·pptx·xlsx·pdf) — Claude가 Word·PowerPoint·Excel·PDF 파일을 만들고 고칠 때 쓰는 Anthropic 공식 문서 스킬 묶음 | DECHIVE 스킬 사전</title>
@@ -20,26 +20,24 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/document-skills/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "Document Skills (docx·pptx·xlsx·pdf)", "item": "https://dechive.app/library/skills/document-skills/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
+<link rel="stylesheet" href="/assets/lib/proto.css?v=f7f7964b">
+<link rel="stylesheet" href="/assets/lib/door.css?v=bfeea98a">
+<script src="/assets/lib/door.js?v=3b5606f0" defer></script>
 </head>
-<body>
+<body data-t="t-lib" class="d-item">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero term-hero">
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
-    </header>
-    <div class="wrap">
-      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
-      <p class="eyebrow">SKILL · 글쓰기</p>
-      <h1>Document Skills (docx·pptx·xlsx·pdf)</h1>
-      <p class="lib-lead">Claude가 Word·PowerPoint·Excel·PDF 파일을 만들고 고칠 때 쓰는 Anthropic 공식 문서 스킬 묶음</p>
-    </div>
-  </section>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+      <nav class="p-nav" aria-label="주요 메뉴"><a href="/library/" aria-current=page>자료실</a><a href="/work/">작업</a><a href="/#consult">상담신청</a><a href="/#newsletter">구독하기</a></nav></header>
+  <section class="take wrap"><div class="tp-l"><div class="tp-cv"><span class="cv c-sky k-sk"><span class="cv-top"><b>42</b><i>스킬 · 조건부</i></span><strong>워드, PPT, 엑셀, PDF 만들기</strong><em>Document Skills</em><span class="cv-pic"><img src="/library/files/skills/document-skills-1.jpg" alt="" decoding=sync draggable="false"></span></span></div></div><div class="tp-r">
+    <a class="p-back" href="/library/">← 자료실</a><p class="tp-no"><b>42</b><span>스킬 · 조건부 · 12.15에 써 봄</span></p>
+    <h1>워드, PPT, 엑셀, PDF 만들기</h1><p class="p-lead">Claude가 Word·PowerPoint·Excel·PDF 파일을 만들고 고칠 때 쓰는 Anthropic 공식 문서 스킬 묶음</p><p class="tp-b"><a class="tk" href="#install">설치 방법</a></p></div></section>
 
   <main class="paper" id="content">
     <div class="wrap term skill">
@@ -71,10 +69,12 @@
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>docx</b></td><td>Word 문서 만들기·고치기. 표, 머리글, 쪽 번호, 변경 내용 추적까지 다뤄요.</td></tr><tr><td><b>pptx</b></td><td>발표 자료 만들기·고치기. 아이콘, 색 테마, 발표자 노트를 넣고 슬라이드를 그림으로 떠서 확인해요.</td></tr><tr><td><b>xlsx</b></td><td>엑셀 표 만들기·고치기. 수식과 서식을 다뤄요. (이번엔 시험 안 함)</td></tr><tr><td><b>pdf</b></td><td>PDF 읽기·합치기·나누기·양식 채우기. (이번엔 시험 안 함)</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 플러그인을 설치해요.</li><li>&quot;이 메모로 5장짜리 pptx 만들어 줘&quot;처럼 파일 형식을 말하며 부탁해요.</li><li>Claude가 알아서 docx·pptx 스킬을 불러 파일을 만들어요.</li><li>만들어진 파일을 PowerPoint·Word(또는 Keynote·Pages)로 열어 확인해요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>같은 메모로 스킬 없이 물어도 5장짜리 pptx와 1쪽 docx가 나왔어요. 스킬을 켜면 슬라이드마다 아이콘과 발표자 노트가 들어가고, 색 테마가 파일 안에 저장돼요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>claude.ai·Claude 데스크톱 앱을 쓰면 거의 같은 docx·pptx 스킬이 이미 들어 있어요. 그런 분은 따로 깔 필요가 거의 없어요.</li><li>스킬 글은 &#x27;pptxgenjs가 이미 깔려 있다&#x27;고 가정해요. 보통 컴퓨터에는 없어서 매번 npm 패키지 약 150MB를 내려받았어요.</li><li>LibreOffice가 없으면 슬라이드를 그림으로 떠서 확인하는 단계를 못 해요. 이번엔 표지 말고는 확인하지 못한 채 끝났어요.</li><li>글꼴을 &#x27;맑은 고딕&#x27;으로 정해요. 맥에는 이 글꼴이 없어서 빠른 보기에서 명조체 비슷한 글꼴로 바뀌어 보였어요.</li><li>같은 플러그인 저장소에 다른 예시 스킬도 많아요. document-skills만 깔면 문서 스킬 4개만 들어와요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/anthropics/skills" rel="noopener">github.com/anthropics/skills</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
-      <nav class="term-nav"><a href="/library/skills/graphify/"><small>← 이전</small>Graphify</a><a class="next" href="/library/skills/frontend-slides/"><small>다음 →</small>Frontend Slides</a></nav>
+      
     </div>
+  <nav class="wrap tp-nav" aria-label="앞뒤 자료"><a href="/library/tried/card-news/" class="pv"><small>← 더 새것</small><b>43</b> 카드뉴스 7장 만들기</a><a href="/library/skills/obsidian-skills/" class="nx"><small>그 전 것 →</small><b>41</b> 옵시디언 노트 쓰게 하기</a></nav>
   </main>
 
+  <p class="toast" role="status" hidden></p>
   <footer class="dx-footer">
     <div class="dx-footer__in">
       <div class="dx-footer__top">

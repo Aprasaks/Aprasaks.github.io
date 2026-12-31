@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="DeepPaperNote: 논문 PDF나 제목·arXiv 번호를 주면, 본문 전체를 읽고 논문 종류(방법·벤치마크·리뷰 등 10가지)에 맞는 틀로 노트를 써요. 그림과 표는 PDF에서 잘라 해당 설명 바로 옆에 넣고, 숫자는 논문 본문에서 그대로 가져와요. 저장하기 전에 근거 검사, 형식 검사, 따로 도는 품질 검토를 거치고, 통과하지 못하면 고쳐서 다시 검사해요. 노트는 옵시디언 속성(분야·방법·데이터셋 등)을 달아 저장돼서 나중에 Base로 모아 볼 수 있어요.">
   <meta name="robots" content="index,follow">
   <title>DeepPaperNote — 논문 한 편을 끝까지 읽고, 그림·표를 잘라 넣은 깊이 있는 옵시디언 노트로 만들어 주는 플러그인 | DECHIVE 스킬 사전</title>
@@ -20,26 +20,24 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/deeppapernote/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "DeepPaperNote", "item": "https://dechive.app/library/skills/deeppapernote/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
+<link rel="stylesheet" href="/assets/lib/proto.css?v=f7f7964b">
+<link rel="stylesheet" href="/assets/lib/door.css?v=bfeea98a">
+<script src="/assets/lib/door.js?v=3b5606f0" defer></script>
 </head>
-<body>
+<body data-t="t-lib" class="d-item">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero term-hero">
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
-    </header>
-    <div class="wrap">
-      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
-      <p class="eyebrow">SKILL · 공부·조사</p>
-      <h1>DeepPaperNote</h1>
-      <p class="lib-lead">논문 한 편을 끝까지 읽고, 그림·표를 잘라 넣은 깊이 있는 옵시디언 노트로 만들어 주는 플러그인</p>
-    </div>
-  </section>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+      <nav class="p-nav" aria-label="주요 메뉴"><a href="/library/" aria-current=page>자료실</a><a href="/work/">작업</a><a href="/#consult">상담신청</a><a href="/#newsletter">구독하기</a></nav></header>
+  <section class="take wrap"><div class="tp-l"><div class="tp-cv"><span class="cv c-cream k-sk"><span class="cv-top"><b>28</b><i>스킬 · 조건부</i></span><strong>논문을 노트로 정리하기</strong><em>DeepPaperNote</em><span class="cv-pic"><img src="/library/files/skills/deeppapernote-1.jpg" alt="" decoding=sync draggable="false"></span></span></div></div><div class="tp-r">
+    <a class="p-back" href="/library/">← 자료실</a><p class="tp-no"><b>28</b><span>스킬 · 조건부 · 12.15에 써 봄</span></p>
+    <h1>논문을 노트로 정리하기</h1><p class="p-lead">논문 한 편을 끝까지 읽고, 그림·표를 잘라 넣은 깊이 있는 옵시디언 노트로 만들어 주는 플러그인</p><p class="tp-b"><a class="tk" href="#install">설치 방법</a></p></div></section>
 
   <main class="paper" id="content">
     <div class="wrap term skill">
@@ -71,10 +69,12 @@
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>deeppapernote</b></td><td>핵심. 논문 한 편을 깊게 읽고 그림이 들어간 노트를 저장해요.</td></tr><tr><td><b>research-memory</b></td><td>내 연구 방향을 기록해 두고, 노트의 &#x27;시사점&#x27;을 거기에 맞춰 쓰게 해요.</td></tr><tr><td><b>organize-wiki</b></td><td>쌓인 논문 노트의 분야 폴더와 태그를 정리해요.</td></tr><tr><td><b>paper-glossary</b></td><td>논문의 핵심 개념을 용어 노트로 만들고 본문에 연결해요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 플러그인을 설치하고 PyMuPDF를 깔아요.</li><li>&quot;이 논문으로 DeepPaperNote 노트 만들어 줘&quot;라고 PDF·제목·arXiv 번호를 줘요.</li><li>처음 한 번은 노트 언어(영어·중국어)와 저장 위치(현재 폴더·옵시디언 보관함)를 물어요.</li><li>몇 분 기다리면 DeepPaperNote_output/&lt;분야&gt;/&lt;논문 제목&gt;/ 아래에 노트와 images 폴더가 생겨요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>GELU 논문(10쪽)으로 시험하니 그냥 정리한 답은 약 5천 자 요약이었고, DeepPaperNote는 2만 4천~2만 8천 자 노트에 논문 그림 7개와 표 1개를 잘라 넣고, 한계를 6가지(오차 막대 없음, 작은 모델만 실험 등)로 따로 짚었어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>노트 언어는 영어와 중국어 두 가지만 돼요. 한국어 노트는 안 돼요.</li><li>논문 한 편에 평균 약 $4.6, 8분 반이 걸렸어요. 그냥 &quot;이 PDF 정리해 줘&quot;(약 $0.40, 30초)의 11배쯤이에요.</li><li>작업 파일을 홈 폴더 ~/.deeppapernote/runs 에 만들어요. 쓰고 나서 지워도 돼요.</li><li>명령을 하나하나 허락받는 설정에서는 중간 단계가 여러 번 막혀서 처음부터 다시 진행하기도 했어요. 스크립트를 많이 돌리는 플러그인이에요.</li><li>한국어로 물었는데 답 첫머리에 중국어(笔记已完成)가 섞여 나온 적이 있어요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/917Dhj/DeepPaperNote" rel="noopener">github.com/917Dhj/DeepPaperNote</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
-      <nav class="term-nav"><a href="/library/skills/obsidian-skills/"><small>← 이전</small>Obsidian Skills</a><a class="next" href="/library/skills/book-to-skill/"><small>다음 →</small>Book to Skill</a></nav>
+      
     </div>
+  <nav class="wrap tp-nav" aria-label="앞뒤 자료"><a href="/library/skills/avoid-ai-writing/" class="pv"><small>← 더 새것</small><b>29</b> AI 티 나는 곳 찾기</a><a href="/library/make/kinetic-type/" class="nx"><small>그 전 것 →</small><b>27</b> 글자가 움직이는 영상 만들기</a></nav>
   </main>
 
+  <p class="toast" role="status" hidden></p>
   <footer class="dx-footer">
     <div class="dx-footer__in">
       <div class="dx-footer__top">

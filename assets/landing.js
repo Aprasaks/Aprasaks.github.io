@@ -68,4 +68,6 @@
       }
     });
   });
+  const fromMenu={'#consult':'consult','#newsletter':'newsletter'}[location.hash];
+  if(fromMenu)document.querySelector(`[data-destination=${fromMenu}]`)?.click();
 })();

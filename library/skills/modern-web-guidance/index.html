@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Modern Web Guidance: Chrome·Edge·Firefox·MDN 팀이 함께 관리하는 웹 개발 안내서 모음이에요. 깔아 두면 Claude가 웹페이지를 만들기 전에 &#x27;모달&#x27;, &#x27;FAQ&#x27;, &#x27;날짜 표시&#x27; 같은 걸 먼저 검색해 최신 권장 방식을 읽고, 그대로 만들어요. 그래서 코드가 짧아지고 접근성(누구나 쓰기 쉬움)도 챙겨요.">
   <meta name="robots" content="index,follow">
   <title>Modern Web Guidance — AI가 옛날식 긴 자바스크립트 대신 브라우저 기본 기능으로 웹페이지를 만들게 해 주는 안내서 | DECHIVE 스킬 사전</title>
@@ -20,26 +20,24 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/modern-web-guidance/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "Modern Web Guidance", "item": "https://dechive.app/library/skills/modern-web-guidance/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
+<link rel="stylesheet" href="/assets/lib/proto.css?v=f7f7964b">
+<link rel="stylesheet" href="/assets/lib/door.css?v=bfeea98a">
+<script src="/assets/lib/door.js?v=3b5606f0" defer></script>
 </head>
-<body>
+<body data-t="t-lib" class="d-item">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero term-hero">
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
-    </header>
-    <div class="wrap">
-      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
-      <p class="eyebrow">SKILL · 디자인</p>
-      <h1>Modern Web Guidance</h1>
-      <p class="lib-lead">AI가 옛날식 긴 자바스크립트 대신 브라우저 기본 기능으로 웹페이지를 만들게 해 주는 안내서</p>
-    </div>
-  </section>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+      <nav class="p-nav" aria-label="주요 메뉴"><a href="/library/" aria-current=page>자료실</a><a href="/work/">작업</a><a href="/#consult">상담신청</a><a href="/#newsletter">구독하기</a></nav></header>
+  <section class="take wrap"><div class="tp-l"><div class="tp-cv"><span class="cv c-blue k-sk"><span class="cv-top"><b>3</b><i>스킬 · 조건부</i></span><strong>요즘 방식으로 웹 만들기</strong><em>Modern Web Guidance</em><span class="cv-pic"><img src="/library/files/skills/modern-web-guidance-1.jpg" alt="" decoding=sync draggable="false"></span></span></div></div><div class="tp-r">
+    <a class="p-back" href="/library/">← 자료실</a><p class="tp-no"><b>3</b><span>스킬 · 조건부 · 12.13에 써 봄</span></p>
+    <h1>요즘 방식으로 웹 만들기</h1><p class="p-lead">AI가 옛날식 긴 자바스크립트 대신 브라우저 기본 기능으로 웹페이지를 만들게 해 주는 안내서</p><p class="tp-b"><a class="tk" href="#install">설치 방법</a></p></div></section>
 
   <main class="paper" id="content">
     <div class="wrap term skill">
@@ -73,10 +71,12 @@
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>modern-web-guidance 스킬</b></td><td>웹 작업이면 먼저 켜져서 안내서를 검색·읽게 하는 짧은 지시문(약 205토큰)</td></tr><tr><td><b>안내서 215개</b></td><td>접근성, CSS, 폼, HTML, JS, 성능, 보안, 화면 부품(모달·아코디언 등), 화면 동작, 브라우저 내장 AI 등 17개 분류</td></tr><tr><td><b>search · retrieve 명령</b></td><td>짧은 영어로 검색해 맞는 안내서를 찾고, 그 안내서를 통째로 읽어 와요. 검색은 내 컴퓨터 안에서 해요.</td></tr><tr><td><b>legacy-scan 명령</b></td><td>이미 있는 코드에서 옛날식 코드를 찾아 줘요(전체 안내서의 약 20%만 검사).</td></tr><tr><td><b>chrome-extensions 스킬</b></td><td>크롬 확장 프로그램 만들기·스토어 등록 안내(같이 깔림)</td></tr><tr><td><b>.mwgrc 설정 파일</b></td><td>실험 중인 기능 허용, 사용 기록 끄기 같은 프로젝트 설정</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>웹페이지를 부탁하면 스킬이 먼저 켜져요.</li><li>Claude가 부탁을 &#x27;모달&#x27;, &#x27;FAQ&#x27;, &#x27;날짜&#x27;처럼 기능별로 나눠 안내서를 검색해요.</li><li>맞는 안내서를 읽어 와서(이번엔 5개), 권장 방식과 옛 브라우저 대비 방법을 확인해요.</li><li>그 방식대로 페이지를 만들고, 끝에 &#x27;이 안내서를 따랐다&#x27;고 한 줄 알려 줘요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>같은 &#x27;회사 공지 페이지&#x27; 부탁에서 스킬 없이 만든 쪽은 자바스크립트 149줄, 스킬 있는 쪽은 49줄이었어요. 스킬 쪽은 &#x27;자세히 보기&#x27; 버튼에 속성 두 개만 달아 스크립트 없이 모달을 열었어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>안내서 검색 명령을 허락하지 않으면(파일 쓰기만 허락한 상태) 스킬이 제 역할을 못 해요.</li><li>기본으로 Google에 익명 사용 기록(검색어·안내서 번호)을 보내요. DISABLE_TELEMETRY=1 로 끌 수 있어요.</li><li>옛 브라우저 대비로 외부 사이트(unpkg·jsdelivr)의 보조 파일을 불러오게 짜는 경우가 있어요.</li><li>요즘 모델은 기본기를 이미 알아서, 간단한 페이지에선 차이가 &#x27;조금 더 새 방식, 더 짧은 코드&#x27; 정도예요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/GoogleChrome/modern-web-guidance" rel="noopener">github.com/GoogleChrome/modern-web-guidance</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
-      <nav class="term-nav"><a href="/library/skills/awesome-design-md/"><small>← 이전</small>awesome-design-md</a><a class="next" href="/library/skills/impeccable/"><small>다음 →</small>Impeccable</a></nav>
+      
     </div>
+  <nav class="wrap tp-nav" aria-label="앞뒤 자료"><a href="/library/skills/impeccable/" class="pv"><small>← 더 새것</small><b>4</b> 명령어로 디자인 다듬기</a><a href="/library/skills/awesome-design-md/" class="nx"><small>그 전 것 →</small><b>2</b> 유명 사이트처럼 꾸미기</a></nav>
   </main>
 
+  <p class="toast" role="status" hidden></p>
   <footer class="dx-footer">
     <div class="dx-footer__in">
       <div class="dx-footer__top">

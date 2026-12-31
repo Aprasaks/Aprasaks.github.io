@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Obsidian Skills: 옵시디언(Obsidian)은 내 컴퓨터의 마크다운 파일로 노트를 쓰고 서로 연결하는 앱이에요. 이 묶음을 깔면 Claude가 옵시디언 전용 문법을 정확히 알고 써요. [[위키링크]]와 콜아웃 상자, 화이트보드 같은 캔버스(.canvas), 노트를 표처럼 모아 보는 Base(.base), 옵시디언 앱을 명령어로 다루는 Obsidian CLI, 웹 글을 깔끔한 마크다운으로 가져오는 Defuddle까지 스킬 7개가 들어 있어요.">
   <meta name="robots" content="index,follow">
   <title>Obsidian Skills — Obsidian 회사가 직접 만든, Claude에게 옵시디언 노트·캔버스·Base 문법과 Obsidian CLI 쓰는 법을 알려 주는 스킬 묶음 | DECHIVE 스킬 사전</title>
@@ -20,26 +20,24 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/obsidian-skills/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "Obsidian Skills", "item": "https://dechive.app/library/skills/obsidian-skills/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
+<link rel="stylesheet" href="/assets/lib/proto.css?v=f7f7964b">
+<link rel="stylesheet" href="/assets/lib/door.css?v=bfeea98a">
+<script src="/assets/lib/door.js?v=3b5606f0" defer></script>
 </head>
-<body>
+<body data-t="t-lib" class="d-item">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero term-hero">
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
-    </header>
-    <div class="wrap">
-      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
-      <p class="eyebrow">SKILL · 공부·조사</p>
-      <h1>Obsidian Skills</h1>
-      <p class="lib-lead">Obsidian 회사가 직접 만든, Claude에게 옵시디언 노트·캔버스·Base 문법과 Obsidian CLI 쓰는 법을 알려 주는 스킬 묶음</p>
-    </div>
-  </section>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+      <nav class="p-nav" aria-label="주요 메뉴"><a href="/library/" aria-current=page>자료실</a><a href="/work/">작업</a><a href="/#consult">상담신청</a><a href="/#newsletter">구독하기</a></nav></header>
+  <section class="take wrap"><div class="tp-l"><div class="tp-cv"><span class="cv c-ink k-sk"><span class="cv-top"><b>41</b><i>스킬 · 효과 작음</i></span><strong>옵시디언 노트 쓰게 하기</strong><em>Obsidian Skills</em><span class="cv-pic"><img src="/library/files/skills/obsidian-skills-1.jpg" alt="" decoding=sync draggable="false"></span></span></div></div><div class="tp-r">
+    <a class="p-back" href="/library/">← 자료실</a><p class="tp-no"><b>41</b><span>스킬 · 효과 작음 · 12.15에 써 봄</span></p>
+    <h1>옵시디언 노트 쓰게 하기</h1><p class="p-lead">Obsidian 회사가 직접 만든, Claude에게 옵시디언 노트·캔버스·Base 문법과 Obsidian CLI 쓰는 법을 알려 주는 스킬 묶음</p><p class="tp-b"><a class="tk" href="#install">설치 방법</a></p></div></section>
 
   <main class="paper" id="content">
     <div class="wrap term skill">
@@ -71,10 +69,12 @@
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>obsidian-markdown</b></td><td>위키링크, 콜아웃 상자, 속성(frontmatter), 태그 같은 옵시디언식 마크다운 문법</td></tr><tr><td><b>json-canvas</b></td><td>캔버스(.canvas) 파일의 카드·그룹·화살표 구조(JSON)를 올바르게 쓰는 법</td></tr><tr><td><b>obsidian-bases</b></td><td>Base(.base) 파일의 필터·수식·표/카드/칸반 보기 문법</td></tr><tr><td><b>obsidian-cli</b></td><td>켜져 있는 옵시디언 앱을 명령어로 다루기(노트 찾기·만들기·속성 바꾸기 등)</td></tr><tr><td><b>obsidian-headless</b></td><td>앱 없이 명령줄로 Obsidian Sync·Publish 쓰기(유료 서비스)</td></tr><tr><td><b>defuddle</b></td><td>웹 페이지에서 광고·메뉴를 빼고 본문만 마크다운으로 가져오기</td></tr><tr><td><b>knap</b></td><td>템플릿과 JSON·CSV 데이터로 노트 여러 개를 한꺼번에 만들기</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>Claude Code에서 플러그인을 설치해요(노트 폴더에서 project 범위 추천).</li><li>새 대화를 열고 평소처럼 &quot;이 노트들 연결해 줘&quot;, &quot;캔버스 만들어 줘&quot;라고 말해요.</li><li>Claude가 필요한 스킬(markdown·canvas·bases)을 스스로 불러 와서 문법에 맞게 파일을 써요.</li><li>옵시디언에서 그 폴더를 보관함으로 열어 결과를 확인해요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>같은 강의 노트 3개로 스킬을 켠 쪽은 용어 노트 14개, 그룹 4개짜리 캔버스, 수식과 카드 보기가 들어간 Base를 만들었고, 스킬 없는 쪽은 용어 노트 13개와 표 보기 2개짜리 Base를 만들었어요. 둘 다 옵시디언 문법은 맞았어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>이번 시험에서는 스킬 없이도 Claude가 옵시디언 문법을 거의 똑같이 잘 썼어요. 위키링크·캔버스·Base 모두 양쪽 다 문법 오류가 0이었어요.</li><li>스킬 규칙 글을 3개(markdown·canvas·bases) 읽어 들이느라 비용이 약 20% 더 나왔어요.</li><li>캔버스가 노트를 &#x27;notes/광합성.md&#x27;처럼 폴더 경로로 가리켜서, notes 폴더만 보관함으로 열면 캔버스의 노트 칸이 깨져요. 결과를 만든 폴더를 통째로 보관함으로 여는 게 안전해요.</li><li>옵시디언에서 Base를 처음 열면 잠깐 &#x27;0개 결과&#x27;로 보였다가 색인이 끝나면 14개가 나왔어요. 처음에 비어 보여도 기다려 보세요.</li><li>강의 노트에 없던 설명(예: 발효 위치 &#x27;세포질&#x27;)을 일반 지식으로 채우기도 했어요. 공부 노트라면 한 번 훑어보세요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/obsidianmd/obsidian-skills" rel="noopener">github.com/obsidianmd/obsidian-skills</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
-      <nav class="term-nav"><a href="/library/skills/minimalist-entrepreneur/"><small>← 이전</small>Minimalist Entrepreneur</a><a class="next" href="/library/skills/deeppapernote/"><small>다음 →</small>DeepPaperNote</a></nav>
+      
     </div>
+  <nav class="wrap tp-nav" aria-label="앞뒤 자료"><a href="/library/skills/document-skills/" class="pv"><small>← 더 새것</small><b>42</b> 워드, PPT, 엑셀, PDF 만들기</a><a href="/library/skills/academic-research-skills/" class="nx"><small>그 전 것 →</small><b>40</b> 논문을 단계별로 쓰기</a></nav>
   </main>
 
+  <p class="toast" role="status" hidden></p>
   <footer class="dx-footer">
     <div class="dx-footer__in">
       <div class="dx-footer__top">

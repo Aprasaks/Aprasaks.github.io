@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="grill-me: 계획서나 아이디어를 주면 빈 곳을 찾아 질문을 던져요. 질문마다 &quot;제 추천은 이거예요&quot;를 함께 주기 때문에 &quot;네&quot;만 해도 넘어가요. 답을 받으면 숫자를 다시 계산하고 다음 질문으로 가요. 마지막에는 합의한 내용으로 계획서를 고쳐 써요. 원래는 개발자 Matt Pocock이 기능 설계를 다지려고 만든 스킬인데, 가게 계획에도 똑같이 쓸 수 있었어요.">
   <meta name="robots" content="index,follow">
   <title>grill-me — 계획을 주면 질문을 하나씩 던지고, 질문마다 추천 답을 붙여서 결정까지 끌고 가는 스킬 | DECHIVE 스킬 사전</title>
@@ -20,26 +20,24 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/grill-me/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "grill-me", "item": "https://dechive.app/library/skills/grill-me/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
+<link rel="stylesheet" href="/assets/lib/proto.css?v=f7f7964b">
+<link rel="stylesheet" href="/assets/lib/door.css?v=bfeea98a">
+<script src="/assets/lib/door.js?v=3b5606f0" defer></script>
 </head>
-<body>
+<body data-t="t-lib" class="d-item">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero term-hero">
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
-    </header>
-    <div class="wrap">
-      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
-      <p class="eyebrow">SKILL · 글쓰기</p>
-      <h1>grill-me</h1>
-      <p class="lib-lead">계획을 주면 질문을 하나씩 던지고, 질문마다 추천 답을 붙여서 결정까지 끌고 가는 스킬</p>
-    </div>
-  </section>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+      <nav class="p-nav" aria-label="주요 메뉴"><a href="/library/" aria-current=page>자료실</a><a href="/work/">작업</a><a href="/#consult">상담신청</a><a href="/#newsletter">구독하기</a></nav></header>
+  <section class="take wrap"><div class="tp-l"><div class="tp-cv"><span class="cv c-ink k-sk"><span class="cv-top"><b>47</b><i>스킬 · 조건부</i></span><strong>내 계획의 빈틈 찾기</strong><em>grill-me</em><span class="cv-pic"><img src="/library/files/skills/grill-me-1.jpg" alt="" decoding=sync draggable="false"></span></span></div></div><div class="tp-r">
+    <a class="p-back" href="/library/">← 자료실</a><p class="tp-no"><b>47</b><span>스킬 · 조건부 · 12.16에 써 봄</span></p>
+    <h1>내 계획의 빈틈 찾기</h1><p class="p-lead">계획을 주면 질문을 하나씩 던지고, 질문마다 추천 답을 붙여서 결정까지 끌고 가는 스킬</p><p class="tp-b"><a class="tk" href="#install">설치 방법</a></p></div></section>
 
   <main class="paper" id="content">
     <div class="wrap term skill">
@@ -71,10 +69,12 @@
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>grill-me</b></td><td>계획을 받아 질문을 몇 개씩 묶어 던져요. 질문마다 ➡️ 추천 답이 붙어요.</td></tr><tr><td><b>grilling</b></td><td>질문을 어떻게 고르고, 언제 멈출지 정한 바탕 규칙이에요. grill-me가 이걸 불러 써요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>계획을 plan.md 같은 파일로 저장해요. 몇 줄짜리 메모여도 괜찮아요.</li><li>&quot;/grill-me plan.md&quot; 로 불러요.</li><li>질문에 답해요. 추천대로 할 거면 &quot;네&quot;만 쓰고, 숫자(가격·수량·사람)는 직접 적어요.</li><li>질문이 안 나올 때까지 이어서 답해요. 우리는 4번 만에 끝났어요.</li><li>&quot;plan.md 고쳐 줘&quot;라고 하면 확정안으로 바꿔 써요(고치기 허락 필요).</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>빵 450개를 굽겠다는 계획에 가격과 원가를 알려 주자 &quot;목표 매출 50만 원을 달성해도 재료비에서 13만 원 손해&quot;라고 계산하고, 210개로 줄이자고 추천했어요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>빈틈을 &quot;찾는 것&quot;만 원하면 스킬 없이 &quot;빈틈 다 찾아 줘&quot;로 충분해요. 우리 시험에서 숨긴 빈틈 10개를 그냥 질문도 다 찾았어요.</li><li>대신 그냥 질문은 목록만 주고 끝나요. grill-me는 하나씩 결정하게 만들고 계획서까지 고쳐요.</li><li>비용이 약 7배 들었어요($0.20 → $1.45). 답도 4번 해야 해요.</li><li>추천 답을 무조건 &quot;네&quot; 하지 마세요. 가격·원가처럼 내 숫자는 직접 넣어야 계산이 맞아요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/mattpocock/skills" rel="noopener">github.com/mattpocock/skills</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
-      <nav class="term-nav"><a href="/library/skills/translate-book/"><small>← 이전</small>Translate Book</a><a class="next" href="/library/skills/minimalist-entrepreneur/"><small>다음 →</small>Minimalist Entrepreneur</a></nav>
+      
     </div>
+  <nav class="wrap tp-nav" aria-label="앞뒤 자료"><a href="/library/skills/minimalist-entrepreneur/" class="pv"><small>← 더 새것</small><b>48</b> 사업 아이디어 검증하기</a><a href="/library/make/bar-chart/" class="nx"><small>그 전 것 →</small><b>46</b> 막대가 자라는 영상 만들기</a></nav>
   </main>
 
+  <p class="toast" role="status" hidden></p>
   <footer class="dx-footer">
     <div class="dx-footer__in">
       <div class="dx-footer__top">

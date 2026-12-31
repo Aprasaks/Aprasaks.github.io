@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="&#x27;매일 AI 소식 5개 요약 에이전트&#x27;를 한 문장으로 시키니 2분 안에 만들고 실제로 5개를 모아 저장했어요($0.84). 조사·정리 서브에이전트로 나누면 2.6배 비싸고 2배 오래 걸렸는데 결과는 5개 중 4개가 같았어요. 처음엔 한 번에 시키는 걸로 충분해요.">
   <meta name="robots" content="index,follow">
   <title>첫 에이전트 만들기: 직접 해 본 결과 | DECHIVE 자료실</title>
@@ -20,26 +20,24 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/tried/first-agent/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "첫 에이전트 만들기", "item": "https://dechive.app/library/tried/first-agent/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
+<link rel="stylesheet" href="/assets/lib/proto.css?v=f7f7964b">
+<link rel="stylesheet" href="/assets/lib/door.css?v=bfeea98a">
+<script src="/assets/lib/door.js?v=3b5606f0" defer></script>
 </head>
-<body>
+<body data-t="t-lib" class="d-item">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero term-hero">
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
-    </header>
-    <div class="wrap">
-      <a class="crumb" href="/library/#c-build">← 자료실</a>
-      <p class="eyebrow">직접 해 봤어요 · 2026-12-15</p>
-      <h1>첫 에이전트 만들기</h1>
-      <p class="lib-lead">한 번에 시키기 vs 서브에이전트로 나누기</p>
-    </div>
-  </section>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+      <nav class="p-nav" aria-label="주요 메뉴"><a href="/library/" aria-current=page>자료실</a><a href="/work/">작업</a><a href="/#consult">상담신청</a><a href="/#newsletter">구독하기</a></nav></header>
+  <section class="take wrap"><div class="tp-l"><div class="tp-cv"><span class="cv c-blue k-do"><span class="cv-top"><b>45</b><i>해 본 일</i></span><strong>매일 소식 모아 받기</strong><em>한 번에 시키기 vs 서브에이전트로 나누기</em><span class="cv-pic"><img src="/library/files/tried/first-agent-1.jpg" alt="" decoding=sync draggable="false"></span></span></div></div><div class="tp-r">
+    <a class="p-back" href="/library/">← 자료실</a><p class="tp-no"><b>45</b><span>해 본 일 · 12.15에 써 봄</span></p>
+    <h1>매일 소식 모아 받기</h1><p class="p-lead">한 번에 시키기 vs 서브에이전트로 나누기</p><div class="tp-say"><p>가져갈 문장</p><pre>매일 AI 소식 5개를 모아 한국어로 요약하는 에이전트를 만들어 줘. (나눠서: + 소식을 찾는 &#x27;조사&#x27; 서브에이전트와, 그걸 한국어로 정리하는 &#x27;정리&#x27; 서브에이전트로 나눠서 만들어 줘.) (조건: 유료 API 키 없이 Claude Code 안에서, 이 폴더 안에. 만든 다음 한 번만 실행해서 news-오늘날짜.md 로 저장. 예약 실행은 설정하지 마.)</pre></div><p class="tp-b"><button type="button" class="tk" data-copy="매일 AI 소식 5개를 모아 한국어로 요약하는 에이전트를 만들어 줘. (나눠서: + 소식을 찾는 &#x27;조사&#x27; 서브에이전트와, 그걸 한국어로 정리하는 &#x27;정리&#x27; 서브에이전트로 나눠서 만들어 줘.) (조건: 유료 API 키 없이 Claude Code 안에서, 이 폴더 안에. 만든 다음 한 번만 실행해서 news-오늘날짜.md 로 저장. 예약 실행은 설정하지 마.)">문장 복사</button></p></div></section>
 
   <main class="paper" id="content">
     <div class="wrap term skill">
@@ -60,10 +58,12 @@
       
       <h2>이어서 보기</h2><p class="wdp-sib"><a href="/library/words/subagent/">서브에이전트가 뭐예요?</a><a href="/library/words/claude-code/">Claude Code</a></p>
       <p class="source">2026-12-15에 Claude Code 2.1.337로 빈 폴더에서 직접 돌린 결과예요. 시간·비용은 그날 돌린 값이고, 모델과 버전이 바뀌면 달라질 수 있어요.</p>
-      <nav class="term-nav"><a href="/library/tried/claude-md/"><small>← 이전 실험</small>CLAUDE.md 있을 때 vs 없을 때</a><a class="next" href="/library/tried/make-game/"><small>다음 실험 →</small>한 문장으로 게임 만들기</a></nav>
+      
     </div>
+  <nav class="wrap tp-nav" aria-label="앞뒤 자료"><a href="/library/make/bar-chart/" class="pv"><small>← 더 새것</small><b>46</b> 막대가 자라는 영상 만들기</a><a href="/library/skills/last30days/" class="nx"><small>그 전 것 →</small><b>44</b> 요즘 30일 이야기 모아 보기</a></nav>
   </main>
 
+  <p class="toast" role="status" hidden></p>
   <footer class="dx-footer">
     <div class="dx-footer__in">
       <div class="dx-footer__top">

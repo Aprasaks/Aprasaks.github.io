@@ -1,0 +1,14 @@
+/* Shared DECHIVE header, pinned to the top of every page. --bar is its height; sticky rows below use it. */
+:root { --bar:66px; }
+html { scroll-padding-top:var(--bar); }
+:has(>.site-header) { padding-top:var(--bar); }
+/* The hero is its own layer, so lift it whole or page content would slide over the bar. */
+.lib-hero:has(>.site-header) { z-index:50; }
+.site-header { position:fixed; top:0; left:0; right:0; z-index:60; background:#22262c; color:#f7f8f9; display:flex; align-items:center; justify-content:space-between; height:var(--bar);
+  padding:0 clamp(25px,6.5vw,110px); border-bottom:1px solid rgba(245,232,209,.16); }
+.wordmark { display:inline-block; font:600 clamp(18px,1.55vw,25px)/1 var(--sans); letter-spacing:.23em; white-space:nowrap; }
+@media(max-width:760px) {
+  :root { --bar:60px; }
+  .site-header { padding:0 22px; }
+  .wordmark { font-size:18px; }
+}

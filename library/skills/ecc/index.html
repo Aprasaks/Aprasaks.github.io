@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="ECC (Everything Claude Code): 에이전트와 스킬을 아주 많이 한 번에 넣어 주는 큰 묶음이에요. 개발용으로 만들어졌지만 시장조사·글쓰기 같은 스킬도 들어 있어요. 양이 많으니 안내 설치(--guided)로 필요한 것만 고르는 게 좋아요.">
   <meta name="robots" content="index,follow">
   <title>ECC (Everything Claude Code) — 계획·검토·보안 점검 같은 &#x27;직원&#x27; 에이전트와 스킬을 한꺼번에 넣어 주는 묶음 | DECHIVE 스킬 사전</title>
@@ -20,26 +20,24 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "@id": "https://dechive.app/library/skills/ecc/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "DECHIVE", "item": "https://dechive.app/"}, {"@type": "ListItem", "position": 2, "name": "자료실", "item": "https://dechive.app/library/"}, {"@type": "ListItem", "position": 3, "name": "스킬 사전", "item": "https://dechive.app/library/skills/"}, {"@type": "ListItem", "position": 4, "name": "ECC (Everything Claude Code)", "item": "https://dechive.app/library/skills/ecc/"}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/library.css?v=20261218c">
-  <link rel="stylesheet" href="/assets/site-header.css">
-  <link rel="stylesheet" href="/assets/site-footer.css?v=20261219c">
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/lib/library.css?v=f5d2de39">
+  <link rel="stylesheet" href="/assets/lib/site-header.css?v=46ce943d">
+  <link rel="stylesheet" href="/assets/lib/site-footer.css?v=27864c46">
   <script src="/assets/library.js?v=20261218c" defer></script>
+<link rel="stylesheet" href="/assets/lib/theme.css?v=52c1b7b2">
+<link rel="stylesheet" href="/assets/lib/proto.css?v=f7f7964b">
+<link rel="stylesheet" href="/assets/lib/door.css?v=bfeea98a">
+<script src="/assets/lib/door.js?v=3b5606f0" defer></script>
 </head>
-<body>
+<body data-t="t-lib" class="d-item">
   <a class="skip-link" href="#content">본문으로 바로가기</a>
 
-  <section class="lib-hero term-hero">
-    <header class="site-header">
-      <a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
-    </header>
-    <div class="wrap">
-      <a class="crumb" href="/library/skills/">← 스킬 사전</a>
-      <p class="eyebrow">SKILL · 만들기</p>
-      <h1>ECC (Everything Claude Code)</h1>
-      <p class="lib-lead">계획·검토·보안 점검 같은 &#x27;직원&#x27; 에이전트와 스킬을 한꺼번에 넣어 주는 묶음</p>
-    </div>
-  </section>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="DECHIVE 첫 화면">DECHIVE</a>
+      <nav class="p-nav" aria-label="주요 메뉴"><a href="/library/" aria-current=page>자료실</a><a href="/work/">작업</a><a href="/#consult">상담신청</a><a href="/#newsletter">구독하기</a></nav></header>
+  <section class="take wrap"><div class="tp-l"><div class="tp-cv"><span class="cv c-navy k-sk"><span class="cv-top"><b>1</b><i>스킬 · 조건부</i></span><strong>에이전트 한 묶음 갖추기</strong><em>ECC</em><span class="cv-pic"><img src="/library/files/skills/ecc-result.jpg" alt="" decoding=sync draggable="false"></span></span></div></div><div class="tp-r">
+    <a class="p-back" href="/library/">← 자료실</a><p class="tp-no"><b>1</b><span>스킬 · 조건부 · 12.13에 써 봄</span></p>
+    <h1>에이전트 한 묶음 갖추기</h1><p class="p-lead">계획·검토·보안 점검 같은 &#x27;직원&#x27; 에이전트와 스킬을 한꺼번에 넣어 주는 묶음</p><p class="tp-b"><a class="tk" href="#install">설치 방법</a></p></div></section>
 
   <main class="paper" id="content">
     <div class="wrap term skill">
@@ -71,10 +69,12 @@
       <div id="more"><section class="sk-inside"><h2>안에 들어 있는 것</h2><table class="compare"><tbody><tr><td><b>/ecc:plan</b></td><td>새 기능을 만들기 전에 실행 계획(설계도)을 먼저 세워요.</td></tr><tr><td><b>tdd-workflow</b></td><td>테스트를 먼저 쓰게 하는 스킬이에요. 버그 고칠 때도 실패하는 테스트부터 써요.</td></tr><tr><td><b>/code-review</b></td><td>새 눈(새 대화 맥락)으로 방금 쓴 코드를 검토해요.</td></tr><tr><td><b>/build-fix</b></td><td>빌드(프로그램 만들기)가 깨졌을 때 고쳐요.</td></tr><tr><td><b>/security-scan</b></td><td>보안 약점을 찾아요 (AgentShield 검사 포함).</td></tr><tr><td><b>/save-session, /resume-session</b></td><td>긴 작업을 저장해 두고 나중에 이어서 해요.</td></tr><tr><td><b>/context-budget</b></td><td>대화 기억 공간(컨텍스트)이 얼마나 찼는지 확인해요.</td></tr></tbody></table></section><section class="sk-how"><h2>쓰는 순서</h2><ol><li>npx ecc-universal@2.2.3 setup 으로 안내형 설치를 해요. (또는 Claude Code 안에서 /plugin marketplace add https://github.com/affaan-m/ECC 후 /plugin install ecc@ecc)</li><li>전체 목록을 다 보지 말고, 지금 할 일에 맞는 명령 하나부터 써요.</li><li>새 기능이면 /ecc:plan &quot;기능 설명&quot; 으로 계획을 세우고 tdd-workflow 스킬로 만들어요.</li><li>다 만들면 /code-review 로 검토해요.</li><li>작업을 마칠 땐 /save-session, 다시 시작할 땐 /resume-session 을 써요.</li></ol></section><section class="sk-ex"><h2>이런 결과가 나와요</h2><p>새 기능을 만들 때: /ecc:plan &quot;Add user authentication with OAuth&quot; → planner가 구현 설계도를 만들고 → tdd-workflow가 테스트 먼저 쓰게 하고 → /code-review가 결과를 점검하는 흐름을 README에서 보여줘요.</p></section><section class="sk-watch"><h2>알아 둘 점</h2><ul><li>설치 방법을 겹쳐 쓰지 마세요. 같은 도구에 두 번 깔면 스킬·명령·훅이 중복돼요.</li><li>공식 경로(GitHub 저장소, npm 패키지 ecc-universal 등)로만 설치하세요. 다른 사람이 올린 복사본은 악성코드가 있을 수 있다고 경고해요.</li><li>도구마다 되는 기능이 달라요. Claude Code 말고 다른 도구에서는 기능이 똑같다고 생각하면 안 돼요.</li></ul></section></div>
       <p class="status-note"><span class="badge tried">써 봄</span> 우리가 따로 만든 실험 폴더에서 직접 설치해 돌려 봤어요. 결과는 위 "직접 돌려 봤어요"에 있어요. 시간·비용은 그날 한 번 돌린 값이에요.</p>
       <p class="source">공식 저장소: <a href="https://github.com/affaan-m/ECC" rel="noopener">github.com/affaan-m/ECC</a> · 별·라이선스는 2026-12-15 기준이에요. 설치 전에 저장소를 한 번 보고, 모르는 스킬은 <a href="/library/skills/skillspector/">SkillSpector</a>로 검사하세요.</p>
-      <nav class="term-nav"><a href="/library/skills/superpowers/"><small>← 이전</small>Superpowers</a><a class="next" href="/library/skills/pixel-agents/"><small>다음 →</small>Pixel Agents</a></nav>
+      
     </div>
+  <nav class="wrap tp-nav" aria-label="앞뒤 자료"><a href="/library/skills/awesome-design-md/" class="pv"><small>← 더 새것</small><b>2</b> 유명 사이트처럼 꾸미기</a></nav>
   </main>
 
+  <p class="toast" role="status" hidden></p>
   <footer class="dx-footer">
     <div class="dx-footer__in">
       <div class="dx-footer__top">
